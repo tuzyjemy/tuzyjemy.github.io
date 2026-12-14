@@ -4,7 +4,7 @@ description: 'Wyrok C‑254/25 dotyczy ochrony przed opóźnieniami w sprawach s
 date: 2026-11-12
 draft: false
 material_kind: aktualnosci
-tematy: ['Droga sądowa', 'Przewlekłość postępowań']
+tematy: [Analizy]
 lata: ['2026']
 autor: Tu Żyjemy
 ---

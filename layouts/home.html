@@ -18,11 +18,12 @@
       <p>{{ .intro }}</p>
     </div>
     {{ with $featured }}
-      {{ $dateParts := partial "date-parts.html" (dict "date" .Date "lang" $.Language.Lang) }}
+      {{ $displayDate := time.AsTime (.Params.event_date | default .Date) }}
+      {{ $dateParts := partial "date-parts.html" (dict "date" $displayDate "lang" $.Language.Lang) }}
       <section class="campaign-meeting" aria-labelledby="meeting-heading">
         <div class="meeting-date">
-          <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "02.01" }}</time>
-          <span>{{ $dateParts.weekday }} · {{ .Date.Format "2006" }}</span>
+          <time datetime="{{ $displayDate.Format "2006-01-02" }}">{{ $displayDate.Format "02.01" }}</time>
+          <span>{{ $dateParts.weekday }} · {{ $displayDate.Format "2006" }}</span>
         </div>
         <div>
           <div class="kicker">{{ i18n "latest_publications" }}</div>

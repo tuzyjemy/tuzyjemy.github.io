@@ -4,7 +4,7 @@ description: 'Рішення C‑254/25 стосується захисту ві
 date: 2026-11-12
 draft: false
 material_kind: aktualnosci
-tematy: ['Droga sądowa', 'Przewlekłość postępowań']
+tematy: [Analizy]
 lata: ['2026']
 autor: Tu Żyjemy
 ---
