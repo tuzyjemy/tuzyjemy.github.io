@@ -1,11 +1,20 @@
 ---
 title: "Privacy"
 url: "/en/privacy/"
-description: "What data tuzyjemy.pl collects, and what it doesn't."
-lastmod: 2026-11-01
+description: "How we use data on tuzyjemy.pl and our social media accounts, and how to ask us to delete your data."
+date: 2026-11-01
+lastmod: 2026-12-14
 ---
 
 tuzyjemy.pl does not use cookies, does not store anything in your browser and does not show ads. We don't ask for consent to tracking, because we don't track anyone.
+
+## How we use personal data {#personal-data}
+
+You can read all the content on our static website without creating an account or signing in through social media.
+
+We use our own account IDs and credentials to manage our official Facebook, Instagram and Threads profiles. These details let us sign in, publish and manage posts, and view aggregate statistics.
+
+We do not compile our own databases of followers’ personal information or track individual activity. Each social media platform’s privacy policy applies when you use that platform.
 
 ## Visit statistics
 
@@ -33,6 +42,10 @@ Fonts and all other parts of the site load from our own domain, not from third-p
 ## External links and translations
 
 The site contains links to other services — public authorities, media, Telegram, Google Translate. Once you follow them, that service's privacy rules apply. "Translate" links open the page through Google Translate, so Google sees that connection.
+
+## How to request deletion of your data {#data-deletion}
+
+To find out what personal data we process about you or to ask us to delete it, email [contact@tuzyjemy.pl](mailto:contact@tuzyjemy.pl). Tell us which data you mean and where it appears. If your request concerns a specific post, you can include a link.
 
 ## Contact
 

@@ -1,11 +1,20 @@
 ---
 title: "Prywatność"
 url: "/prywatnosc/"
-description: "Jakie dane zbiera strona tuzyjemy.pl, a jakich nie zbiera."
-lastmod: 2026-11-01
+description: "Jak korzystamy z danych na stronie tuzyjemy.pl i na naszych profilach społecznościowych. Jak poprosić o usunięcie danych."
+date: 2026-11-01
+lastmod: 2026-12-14
 ---
 
 Strona tuzyjemy.pl nie używa ciasteczek (cookies), nie zapisuje niczego w Twojej przeglądarce i nie wyświetla reklam. Nie prosimy o zgodę na śledzenie, bo nikogo nie śledzimy.
+
+## Przetwarzanie danych osobowych {#przetwarzanie-danych}
+
+Serwis tuzyjemy.pl to statyczna strona informacyjna. Możesz czytać wszystkie materiały bez zakładania konta i logowania przez media społecznościowe.
+
+Do prowadzenia oficjalnych profili na Facebooku, Instagramie i Threads używamy identyfikatorów naszych kont i danych logowania. Dzięki nim możemy publikować materiały, zarządzać wpisami i sprawdzać zbiorcze statystyki.
+
+Nie tworzymy własnych baz danych osobowych obserwujących ani nie śledzimy aktywności poszczególnych osób. Gdy korzystasz z serwisów społecznościowych, obowiązują w nich zasady prywatności danej platformy.
 
 ## Statystyki odwiedzin
 
@@ -33,6 +42,10 @@ Czcionki i pozostałe elementy strony ładują się z naszej domeny, nie z serwe
 ## Odnośniki zewnętrzne i tłumaczenia
 
 Strona zawiera odnośniki do innych serwisów — urzędów, mediów, Telegramu, Tłumacza Google. Po przejściu do nich obowiązują zasady prywatności danego serwisu. Odnośniki „przetłumacz” otwierają stronę przez Tłumacza Google, więc Google widzi wtedy to połączenie.
+
+## Usuwanie danych osobowych {#usuwanie-danych}
+
+Jeśli chcesz dowiedzieć się, jakie Twoje dane przetwarzamy, lub poprosić o ich usunięcie, napisz na [contact@tuzyjemy.pl](mailto:contact@tuzyjemy.pl). Wskaż, o jakie dane chodzi i gdzie się znajdują. Jeśli sprawa dotyczy konkretnego wpisu, możesz dołączyć link.
 
 ## Kontakt
 
