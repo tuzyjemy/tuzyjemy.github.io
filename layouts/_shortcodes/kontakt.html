@@ -14,8 +14,5 @@
     <li><span>{{ i18n "contact_phone" }}</span>
       <a href="{{ $phoneLink | safeURL }}">{{ . }}</a></li>
   {{ end }}
-  {{ with .Site.Params.telegram }}
-    <li><span>Telegram</span>
-      <a href="{{ . }}" rel="noopener">@{{ path.Base . }}</a></li>
-  {{ end }}
 </ul>
+{{ partial "social-links.html" .Page }}

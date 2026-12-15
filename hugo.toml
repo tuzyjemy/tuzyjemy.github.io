@@ -64,6 +64,23 @@ summaryLength = 30
   # Włącz, gdy repozytorium jest publiczne — dodaje link "edytuj tę stronę"
   repoEdycji = ""
 
+  [[params.social]]
+    name = "Facebook"
+    account = "Tu Żyjemy"
+    url = "https://www.facebook.com/profile.php?id=61595772372789"
+  [[params.social]]
+    name = "Instagram"
+    account = "@tuzyjemy"
+    url = "https://www.instagram.com/tuzyjemy/"
+  [[params.social]]
+    name = "Threads"
+    account = "@tuzyjemy"
+    url = "https://www.threads.com/@tuzyjemy"
+  [[params.social]]
+    name = "X"
+    account = "@tu_zyjemy"
+    url = "https://x.com/tu_zyjemy"
+
 # ---------------------------------------------------------------------------
 # Języki
 # ---------------------------------------------------------------------------
