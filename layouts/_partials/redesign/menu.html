@@ -1,0 +1,8 @@
+{{- $home := cond .IsHome "" .Site.Home.RelPermalink -}}
+{{- $sections := dict "publikacje" "publikacje" "pomoc" "wiedza" "o-nas" "o-nas" -}}
+<a href="{{ $home }}#dzialania">{{ hugo.Data.homepage.pl.actions }}</a>
+{{ range hugo.Data.navigation.main }}
+  {{ $href := partial "href.html" (printf "/%s/" .) }}
+  {{ with index $sections . }}{{ $href = printf "%s#%s" $home . }}{{ end }}
+  <a href="{{ $href }}">{{ i18n (printf "menu_%s" .) }}</a>
+{{ end }}

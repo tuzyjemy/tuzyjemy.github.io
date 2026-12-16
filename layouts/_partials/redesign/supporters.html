@@ -1,0 +1,19 @@
+<section class="support wrap" id="supporters">
+  <h2>{{ i18n "supporters_title" }}</h2>
+  <ul class="partners">
+    {{ range hugo.Data.supporters.items }}
+      <li class="partner">
+        <a class="identity" href="{{ .url }}">
+          <img loading="lazy" src="{{ .logo | relURL }}" alt="">
+          <span>{{ partial "redesign/text.html" .name }}</span>
+        </a>
+        {{ if eq .scope "protest_2026_09_07" }}
+          <a class="scope" href="{{ partial "href.html" "/publikacje/protest-7-09-2026-rezultaty/" }}">{{ i18n "supporters_protest_2026" }}</a>
+        {{ end }}
+      </li>
+    {{ end }}
+  </ul>
+  <a class="link" href="{{ partial "href.html" "/dolacz/#organizations" }}">
+    <span>{{ hugo.Data.campaign.pl.calls.organisation.linkTitle }}</span>{{ partial "redesign/arrow.html" "right" }}
+  </a>
+</section>

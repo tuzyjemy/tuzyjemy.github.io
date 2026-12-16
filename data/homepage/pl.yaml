@@ -1,0 +1,37 @@
+actions: Nasze działania
+welcome: Tu Żyjemy to oddolna inicjatywa obywatelska mieszkańców Polski. Wspólnie działamy na rzecz zmian w sprawach, które dotyczą nas na co dzień.
+drawing: Czworo mieszkańców przy wspólnym stole. Kobieta po lewej mówi z otwartą dłonią zwróconą ku górze. Mężczyzna w niebieskim swetrze patrzy na nią z uśmiechem. Mężczyzna w okularach notuje, a kobieta po prawej słucha.
+issue:
+  label: Czym się zajmujemy?
+  title: Sprawna legalizacja pobytu
+  text: Trudno planować przyszłość, gdy latami czeka się na decyzję w sprawie pobytu. Sprawnie działające urzędy i przejrzyste procedury leżą we wspólnym interesie mieszkańców, pracodawców i administracji.
+  links:
+    - title: Poznaj nasze postulaty
+      path: /publikacje/postulaty-protestu-7-wrzesnia-2026/
+    - title: Zobacz nasze działania
+      path: /publikacje/
+knowledge:
+  title: Wiedza, z której możesz skorzystać
+  items:
+    - title: Poradniki
+      text: Dowiedz się, jak załatwić swoją sprawę krok po kroku.
+      image: book
+      path: /poradniki/
+    - title: Wzory pism
+      text: Znajdź wzór pisma do urzędu lub sądu.
+      image: envelope
+      path: /wzory/
+    - title: Orzeczenia sądów
+      text: Zobacz, jak sądy rozpatrywały podobne sprawy.
+      image: court
+      path: /orzeczenia/
+    - title: Statystyki i analizy
+      text: Porównaj dane o czasie oczekiwania i pracy urzędów.
+      image: analysis
+      topic: Analizy
+news: Co u nas słychać?
+invitation: Możesz pomóc w tłumaczeniach, przygotowaniu materiałów lub organizacji spotkań.
+about:
+  title: Kim jesteśmy?
+  text: Zaczęło się od problemów, których sami doświadczyliśmy. Poznaliśmy innych ludzi w podobnej sytuacji i postanowiliśmy działać razem. Tak powstało Tu Żyjemy — niezależna, oddolna inicjatywa mieszkańców Polski. Obecnie działamy na rzecz usprawnienia procesu legalizacji pobytu.
+  more: Więcej o nas

@@ -1,0 +1,12 @@
+{{- /* Only publish the responsive derivatives, never the full print source. */ -}}
+{{- $image := resources.Get (printf "images/home/%s.png" .name) -}}
+{{- $srcset := slice -}}
+{{- $src := "" -}}
+{{- range .widths -}}
+  {{- $resized := $image.Resize (printf "%dx webp q95 lanczos" .) -}}
+  {{- $srcset = $srcset | append (printf "%s %dw" $resized.RelPermalink $resized.Width) -}}
+  {{- if not $src }}{{ $src = $resized.RelPermalink }}{{ end -}}
+{{- end -}}
+<img src="{{ $src }}" {{ printf "srcset=%q" (delimit $srcset ", ") | safeHTMLAttr }} sizes="{{ .sizes }}"
+     width="{{ $image.Width }}" height="{{ $image.Height }}" alt="{{ .alt | default "" }}"
+     {{ if .priority }}fetchpriority="high"{{ else }}loading="lazy"{{ end }}>

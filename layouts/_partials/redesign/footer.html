@@ -1,0 +1,30 @@
+<footer>
+  <div class="wrap foot">
+    <div class="foot-row">
+      <div class="reach">
+        {{ partial "redesign/brand.html" . }}
+        <div class="contact">
+          <b>{{ i18n "footer_contact" }}</b>
+          {{ with .Site.Params.email }}<a href="mailto:{{ . }}">{{ . }}</a>{{ end }}
+          {{ with .Site.Params.phone }}
+            <a href="tel:{{ replaceRE "[^0-9+]" "" . }}">{{ . }}</a>
+          {{ end }}
+        </div>
+      </div>
+      <div class="networks">
+        {{ with .Site.Params.telegram }}<a href="{{ . }}">Telegram</a>{{ end }}
+        {{ range .Site.Params.social }}<a href="{{ .url }}">{{ .name }}</a>{{ end }}
+      </div>
+    </div>
+    <div class="foot-row">
+      <nav aria-label="Nawigacja w stopce">
+        {{ partial "redesign/menu.html" . }}
+        <a href="{{ if not .IsHome }}{{ .Site.Home.RelPermalink }}{{ end }}#udzial">{{ i18n "join" }}</a>
+      </nav>
+      <div class="legal">
+        <a href="{{ partial "href.html" "/prywatnosc/" }}">{{ i18n "footer_privacy" }}</a>
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="license" title="{{ i18n "footer_license" }}">Treści CC BY-SA 4.0</a>
+      </div>
+    </div>
+  </div>
+</footer>

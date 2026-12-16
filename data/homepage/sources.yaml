@@ -1,0 +1,7 @@
+# Optional primary documents keyed by the publication file name without language or extension.
+petycja-sejm-komisja-1-12-2026:
+  label: Zapis posiedzenia
+  url: https://orka.sejm.gov.pl/zapisy10.nsf/0/8476950C381C4BEFC1258EC8003F6C28/%24File/0396610.pdf#page=19
+odpowiedz-wojewoda-pomorski-30-11-2026:
+  label: Pismo urzędu (PDF)
+  url: https://www.gov.pl/attachment/57cdcc04-bf31-493a-a25d-9925dc7d570f

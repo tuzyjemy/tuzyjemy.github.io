@@ -54,6 +54,16 @@
 
 <link rel="icon" href="{{ "favicon.svg" | relURL }}" type="image/svg+xml">
 
+{{ if partial "redesign/enabled.html" . }}
+  {{ range slice "Onest" "Lora" }}
+    {{ with resources.Get (printf "fonts/%s.ttf" .) | fingerprint }}
+      <link rel="preload" href="{{ .RelPermalink }}" as="font" type="font/ttf" crossorigin>
+    {{ end }}
+  {{ end }}
+  {{ with resources.Get "css/redesign.css" | resources.ExecuteAsTemplate "css/redesign.css" . | minify | fingerprint }}
+    <link rel="stylesheet" href="{{ .RelPermalink }}" integrity="{{ .Data.Integrity }}">
+  {{ end }}
+{{ else }}
 {{- /* Krój Inter jest na naszym serwerze (zob. @font-face w main.css).
        Podzbiór łaciński potrzebny jest na każdej stronie, więc ładujemy
        go od razu, nie czekając na arkusz stylów. */ -}}
@@ -61,4 +71,5 @@
 
 {{ with resources.Get "css/main.css" | minify | fingerprint }}
   <link rel="stylesheet" href="{{ .RelPermalink }}" integrity="{{ .Data.Integrity }}">
+{{ end }}
 {{ end }}

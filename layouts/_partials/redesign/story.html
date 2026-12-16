@@ -1,0 +1,31 @@
+{{ $id := printf "story-%s" .File.ContentBaseName }}
+{{ $category := partial "kind-label.html" (.Params.material_kind | default "aktualnosci") }}
+{{ $read := "Czytaj publikację" }}
+{{ if .Params.event_date }}
+  {{ $category = "Zapowiedź" }}
+  {{ $read = "Czytaj zapowiedź" }}
+{{ else if eq .Params.material_kind "odpowiedzi" }}
+  {{ $category = "Odpowiedź urzędu" }}
+{{ else if in (.Params.tematy | default slice) "Petycje" }}
+  {{ $category = "Petycja" }}
+{{ else if in (.Params.tematy | default slice) "Analizy" }}
+  {{ $category = "Analiza" }}
+{{ end }}
+<article class="story" aria-labelledby="{{ $id }}">
+  <div class="byline">
+    <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "02.01.2006" }}</time>
+    <span>{{ $category }}</span>
+  </div>
+  <h3 id="{{ $id }}"><a href="{{ .RelPermalink }}" lang="{{ .Language.Lang }}">{{ partial "redesign/text.html" .Title }}</a></h3>
+  <p lang="{{ .Language.Lang }}">{{ partial "redesign/text.html" (or .Description (.Summary | plainify)) }}</p>
+  <div class="articlelinks">
+    <a class="link" href="{{ .RelPermalink }}" aria-describedby="{{ $id }}"><span>{{ $read }}</span>{{ partial "redesign/arrow.html" "right" }}</a>
+    {{ with index hugo.Data.homepage.sources .File.ContentBaseName }}
+      <a class="link source" href="{{ .url }}" aria-describedby="{{ $id }}"><span>{{ .label }}</span>{{ partial "redesign/arrow.html" "out" }}</a>
+    {{ end }}
+  </div>
+  {{ with .Params.obrazek }}
+    <img class="story-image" loading="lazy" src="{{ . | relURL }}" alt="{{ $.Params.obrazek_alt | default "" }}"
+      {{ with $.Params.obrazek_width }}width="{{ . }}"{{ end }} {{ with $.Params.obrazek_height }}height="{{ . }}"{{ end }}>
+  {{ end }}
+</article>
