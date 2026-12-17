@@ -7,6 +7,9 @@ material_kind: aktualnosci
 tematy: [Analizy]
 lata: ['2026']
 autor: Tu Żyjemy
+illustration:
+  image: images/study-and-time.webp
+  alt: "Na otwartym podręczniku leży zegarek z żółtym paskiem. Między stronami widać krótki ołówek."
 ---
 
 *12 listopada 2026 r. Trybunał Sprawiedliwości Unii Europejskiej wydał ważny wyrok dla osób oczekujących na zezwolenie na pobyt w Polsce. Sprawa zaczęła się od skargi zagranicznego studenta na bezczynność wojewody. Wnioski Trybunału mają jednak znaczenie także dla innych kategorii wnioskodawców objętych tą samą dyrektywą.*

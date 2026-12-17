@@ -11,6 +11,9 @@ zrodlo: https://mostmedia.io/2026/08/24/platim-nalogi-a-zhdem-godami/
 material_kind: aktualnosci
 aliases:
 - /aktualnosci/protest-warszawa-glos-migranta/
+illustration:
+  image: images/warsaw-rain.webp
+  alt: "Na brzegu niebieskiego parasola zbierają się krople deszczu. Zza parasola wystaje róg kartonowego transparentu."
 ---
 
 24 sierpnia przed Mazowieckim Urzędem Wojewódzkim w Warszawie protestowało — mimo deszczu

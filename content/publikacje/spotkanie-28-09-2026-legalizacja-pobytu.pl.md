@@ -10,6 +10,9 @@ instytucje:
 lata:
 - '2026'
 autor: Tu Żyjemy
+illustration:
+  image: images/before-the-meeting.webp
+  alt: "Kobieta o krótkich, falowanych włosach wkłada czarny notes z ołówkiem do niebieskiej torby na ramię."
 ---
 
 {{< notatka typ="info" >}}

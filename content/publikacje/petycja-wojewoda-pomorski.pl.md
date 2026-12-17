@@ -16,6 +16,9 @@ aliases:
 - /dzialania/petycja-wojewoda-pomorski/
 lastmod: 2026-09-28
 data_odpowiedzi: 24.09.2026
+illustration:
+  image: images/intake-tray.webp
+  alt: "Dłoń unosi róg wierzchniej kartki z niebieskiej tacki na dokumenty."
 ---
 
 Petycja złożona 24 czerwca 2026 r. do Pomorskiego Urzędu Wojewódzkiego. W rejestrze

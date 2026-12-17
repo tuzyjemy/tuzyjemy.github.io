@@ -15,6 +15,9 @@ material_kind: dzialania
 aliases:
 - /dzialania/wystapienie-cyfryzacja/
 lastmod: 2026-09-28
+illustration:
+  image: images/shared-information.webp
+  alt: "Między dwoma monitorami wisi kartka z żółtym, zagiętym rogiem."
 ---
 
 Wystąpienie **w sprawie cyfryzacji i integracji systemów**, skierowane do Ministra

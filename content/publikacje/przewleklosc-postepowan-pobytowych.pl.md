@@ -12,6 +12,9 @@ lata:
 - '2026'
 autor: Tu Żyjemy
 material_kind: statystyki
+illustration:
+  image: images/journey-on-hold.webp
+  alt: "Mężczyzna w koszuli odwiesza klucze i spogląda na otwartą niebieską torbę, z której wystaje sweter."
 ---
 
 Ta inicjatywa powstała z doświadczeń osób, dla których wielomiesięczne lub wieloletnie oczekiwanie na decyzję pobytową stało się przeszkodą w codziennym życiu. Poniżej wyjaśniamy problem, przedstawiamy dane i wskazujemy zmiany, o które zabiegamy.

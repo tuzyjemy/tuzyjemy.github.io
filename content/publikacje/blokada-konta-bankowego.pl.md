@@ -12,6 +12,9 @@ zrodlo: https://mostmedia.io/2026/07/16/belarus-vojuet-polskim-bankom/
 material_kind: skutki
 aliases:
 - /skutki/blokada-konta-bankowego/
+illustration:
+  image: images/card-in-wallet.webp
+  alt: "Z przegródki w czarnym portfelu wystaje niebieska karta płatnicza."
 ---
 
 ## Co się wydarzyło

@@ -11,6 +11,9 @@ zrodlo: https://www.petycjeonline.com/trzy_dokumenty_jeden_pakiet_dziaa_na_rzecz
 material_kind: dzialania
 aliases:
 - /dzialania/zbiorka-podpisow/
+illustration:
+  image: images/online-support.webp
+  alt: "Dłoń trzyma telefon. Kciuk zatrzymuje się tuż przy czerwonym polu na ekranie."
 ---
 
 Przed złożeniem pakietu trzech dokumentów prowadziliśmy publiczną zbiórkę

@@ -14,6 +14,9 @@ instytucje:
 lata:
 - '2026'
 autor: Tu Żyjemy
+illustration:
+  image: images/three-replies.webp
+  alt: "Palec przesuwa środkowy z trzech rozłożonych listów. U góry kartki widać niebieski spinacz."
 ---
 
 Otrzymaliśmy odpowiedzi na czerwcową petycję do Wojewody Pomorskiego i wystąpienie dotyczące cyfryzacji. Publikujemy pisma i wyjaśniamy ich znaczenie dla dalszych działań. Nadal czekamy na odpowiedź na drugą petycję, przekazaną wicewojewodzie 7 września, która będzie podstawą spotkania 28 września. Śledzimy też rozpatrywanie petycji w Sejmie.

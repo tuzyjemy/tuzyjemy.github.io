@@ -16,6 +16,9 @@ lastmod: '2026-09-27'
 instytucje:
 - Pomorski Urząd Wojewódzki
 zrodlo: https://bip.gdansk.pl/urzad-miejski/zgromadzenia-publiczne/Data-07-09-2026r-Czas-trwania-16-30-18-00,a,317325
+illustration:
+  image: images/after-the-gathering.webp
+  alt: "Dwie dłonie zwijają plakat na ławce. Obok leży czerwona gumka."
 ---
 
 Serdecznie dziękujemy wszystkim, którzy przyszli upomnieć się o swoje prawa. Bez Was nic

@@ -13,6 +13,9 @@ material_kind: dzialania
 aliases:
 - /dzialania/petycja-wojewoda-wrzesien-2026/
 lastmod: 2026-09-28
+illustration:
+  image: images/handing-over.webp
+  alt: "Dłoń w żółtym rękawie podaje plik kartek spiętych klipsem. Druga dłoń podpiera kartki od spodu."
 ---
 
 Petycję przekazaliśmy na ręce pierwszego wicewojewody Emila Rojka 7 września 2026 r.,

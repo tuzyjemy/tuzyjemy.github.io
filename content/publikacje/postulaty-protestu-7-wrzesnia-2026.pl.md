@@ -11,6 +11,9 @@ autor: Zespół Tu Żyjemy
 material_kind: dzialania
 aliases:
 - /postulaty/
+illustration:
+  image: images/sorting-proposals.webp
+  alt: "Starsza kobieta przykłada żółtą kartkę do ściany, a młodszy mężczyzna przesuwa białą kartkę obok."
 ---
 
 {{< notatka typ="info" >}}

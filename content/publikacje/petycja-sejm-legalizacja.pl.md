@@ -15,6 +15,9 @@ zrodlo: https://www.sejm.gov.pl/sejm10.nsf/agent.xsp?symbol=PETYCJA&NrPetycji=BK
 material_kind: dzialania
 aliases:
 - /dzialania/petycja-sejm-legalizacja/
+illustration:
+  image: images/open-file.webp
+  alt: "Spomiędzy kartek otwartego segregatora zwisa czerwona wstążka."
 ---
 
 Petycja **w sprawie podjęcia inicjatywy ustawodawczej w zakresie legalizacji pobytu
