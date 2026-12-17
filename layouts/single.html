@@ -1,4 +1,7 @@
 {{ define "main" }}
+{{ if partial "redesign/enabled.html" . }}
+  {{ partial "redesign/publication.html" . }}
+{{ else }}
 <div class="shell">
   {{ partial "breadcrumb.html" . }}
 
@@ -17,30 +20,7 @@
         {{ end }}
       </header>
 
-      {{ if .Params.uwaga_prawna }}
-        <p class="notice">{{ i18n "legal_note" }}</p>
-      {{ end }}
-
-      {{- /*  Odnośniki do Tłumacza Google dla tych języków, w których tej
-          strony jeszcze nie ma. Wersje przetłumaczone pomijamy — do nich
-          prowadzi zwykły przełącznik języka w nagłówku.                */ -}}
-      {{ $p := . }}
-      {{ $have := slice }}
-      {{ range .AllTranslations }}{{ $have = $have | append .Language.Lang }}{{ end }}
-      {{ $missing := slice }}
-      {{ range hugo.Sites }}
-        {{ if not (in $have .Language.Lang) }}{{ $missing = $missing | append .Language.Lang }}{{ end }}
-      {{ end }}
-      {{ with $missing }}
-        <p class="notice notice-info">
-          {{ i18n "no_other_languages" }}
-          {{ i18n "translate_page" }}:
-          {{ range . }}
-            <a class="tag tag-plain" href="{{ partial "gtranslate-url.html" (dict "page" $p "tl" .) }}"
-               target="_blank" rel="noopener">{{ upper . }}</a>
-          {{ end }}
-        </p>
-      {{ end }}
+      {{ partial "article-notices.html" . }}
 
       <div class="prose">
         {{ .Content }}
@@ -81,4 +61,5 @@
     </aside>
   </div>
 </div>
+{{ end }}
 {{ end }}

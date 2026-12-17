@@ -1,0 +1,74 @@
+{{ $catalog := .CurrentSection.RelPermalink }}
+<article class="publication">
+  <header class="publication-head">
+    <div class="trail">
+      <nav aria-label="Ścieżka nawigacji">
+        <a href="{{ .Site.Home.RelPermalink }}">{{ i18n "home" }}</a>
+        <span aria-hidden="true">/</span>
+        <a href="{{ $catalog }}">{{ i18n "menu_publikacje" }}</a>
+      </nav>
+      {{ with .GetTerms "tematy" }}
+        <div class="rubric">{{ partial "topic-tags.html" $ }}</div>
+      {{ end }}
+    </div>
+    <h1>{{ partial "redesign/text.html" .Title }}</h1>
+    {{ with .Description }}<p class="lead">{{ partial "redesign/text.html" . }}</p>{{ end }}
+    <div class="credits">
+      {{ with .Params.autor }}<strong>{{ . }}</strong>{{ end }}
+      {{ if not .Date.IsZero }}
+        <span>{{ i18n "published" }} <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "02.01.2006" }}</time></span>
+      {{ end }}
+      {{ with .Params.event_date }}
+        <span>Wydarzenie <time datetime="{{ . }}">{{ time.Format "02.01.2006" . }}</time></span>
+      {{ end }}
+    </div>
+  </header>
+
+  {{ $source := index hugo.Data.homepage.sources .File.ContentBaseName }}
+  {{ if or .Params.illustration .Params.data_odpowiedzi .Params.sygnatura $source }}
+    <div class="record">
+      <div>
+        {{ with .Params.data_odpowiedzi }}<p><b>{{ i18n "meta_data_odpowiedzi" }}</b> {{ . }}</p>{{ end }}
+        {{ with .Params.sygnatura }}<p>{{ i18n "meta_sygnatura" }} {{ . }}</p>{{ end }}
+        {{ with $source }}
+          <a class="link" href="{{ .url }}"><span>{{ .label }}</span>{{ partial "redesign/arrow.html" "out" }}</a>
+        {{ else }}
+          {{ with .Params.zrodlo }}<a class="link" href="{{ . }}"><span>{{ i18n "meta_zrodlo" }}</span>{{ partial "redesign/arrow.html" "out" }}</a>{{ end }}
+        {{ end }}
+      </div>
+      {{ with .Params.illustration }}
+        {{ $image := resources.Get .image | fingerprint }}
+        <img src="{{ $image.RelPermalink }}" width="{{ $image.Width }}" height="{{ $image.Height }}" alt="{{ .alt }}">
+      {{ end }}
+    </div>
+  {{ end }}
+
+  {{ partial "article-notices.html" . }}
+  {{ if and (ge (len .Fragments.Identifiers) 3) (ge .WordCount 160) }}
+    <details class="contents">
+      <summary>{{ i18n "toc" }}{{ partial "redesign/arrow.html" "down" }}</summary>
+      {{ .TableOfContents }}
+    </details>
+  {{ end }}
+  <div class="prose">
+    {{ replaceRE `(?s)(<table\b.*?</table>)` `<div class="table-wrap">$1</div>` .Content | safeHTML }}
+    {{ partial "correspondence.html" . }}
+  </div>
+  {{ with .Params.pliki }}
+    <div class="download-row">
+      {{ range . }}<a class="btn" href="{{ .url | relURL }}" download>{{ .tytul | default (i18n "download") }}</a>{{ end }}
+    </div>
+  {{ end }}
+  <div class="sharing" hidden>
+    <button type="button" class="btn" data-copy data-copied-label="{{ i18n "copied" }}">
+      <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+        <path d="M10 13.8a5 5 0 0 0 7 0l3-3a5 5 0 0 0-7-7L11.5 5M14 10.2a5 5 0 0 0-7 0l-3 3a5 5 0 0 0 7 7l1.5-1.2"/>
+      </svg>
+      Kopiuj link
+    </button>
+    <button type="button" class="btn" data-share hidden>Udostępnij {{ partial "redesign/arrow.html" "out" }}</button>
+    <span role="status"></span>
+  </div>
+</article>
+
+{{ partial "redesign/related.html" . }}

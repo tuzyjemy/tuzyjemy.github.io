@@ -1,0 +1,64 @@
+{{- /* Reserve existing correspondence first. A follow-up is an explicit,
+       verified connection, never inferred from topics or publication dates.
+       Record each reply separately, with its own author and public source. */ -}}
+{{ $used := slice .RelPermalink }}
+{{ range partial "correspondence-pages.html" . }}{{ $used = $used | append .RelPermalink }}{{ end }}
+{{ $events := slice }}
+{{ range .Params.followups }}
+  {{ if and (eq .confirmed true) .date .kind .actor .description .url }}
+    {{ $url := .url }}
+    {{ $parsed := urls.Parse $url }}
+    {{ if or (hasPrefix $url "/publikacje/") (eq $parsed.Host (urls.Parse $.Site.Home.Permalink).Host) }}
+      {{ $url = printf "%s/" (strings.TrimSuffix "/" $parsed.Path) }}
+    {{ end }}
+    {{ if and (findRE "^https?://[^/]|^/[^/]" .url) (not (in $used $url)) }}
+      {{ $used = $used | append $url }}
+      {{ $events = $events | append . }}
+    {{ end }}
+  {{ end }}
+{{ end }}
+{{ with $events }}
+  <section class="followups" aria-labelledby="followups">
+    <h2 id="followups">Co dalej po spotkaniu?</h2>
+    <ol>
+      {{ range sort . "date" "asc" }}
+        <li>
+          <time datetime="{{ time.Format "2006-01-02" .date }}">{{ time.Format "02.01.2006" .date }}</time>
+          <div>
+            <h3><a href="{{ .url }}">{{ .kind }}</a></h3>
+            <strong>{{ .actor }}</strong>
+            <p>{{ .description }}</p>
+          </div>
+        </li>
+      {{ end }}
+    </ol>
+  </section>
+{{ end }}
+
+{{- /* Prefer the same institutions within the article's topics, newest first. */ -}}
+{{ $close := slice }}
+{{ $others := slice }}
+{{ range .CurrentSection.RegularPages.ByDate.Reverse }}
+  {{ if and (not (in $used .RelPermalink)) (intersect ($.Params.tematy | default slice) (.Params.tematy | default slice)) }}
+    {{ if intersect ($.Params.instytucje | default slice) (.Params.instytucje | default slice) }}
+      {{ $close = $close | append . }}
+    {{ else }}
+      {{ $others = $others | append . }}
+    {{ end }}
+  {{ end }}
+{{ end }}
+<div class="more">
+  <div>
+    {{ with first 3 (append $others $close) }}
+      <h2>Powiązane publikacje</h2>
+      {{ range . }}
+        <a class="next-story" href="{{ .RelPermalink }}">
+          <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "02.01.2006" }}</time>
+          <h3>{{ partial "redesign/text.html" .Title }}</h3>
+          {{ partial "redesign/arrow.html" "right" }}
+        </a>
+      {{ end }}
+    {{ end }}
+    <a class="link all" href="{{ .CurrentSection.RelPermalink }}">Wszystkie publikacje {{ partial "redesign/arrow.html" "right" }}</a>
+  </div>
+</div>

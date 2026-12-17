@@ -12,6 +12,9 @@ data_odpowiedzi: "30.11.2026"
 sygnatura: WSC-IV.142.3.2026.DK
 lata: ['2026']
 autor: Tu Żyjemy
+illustration:
+  image: images/reading-letter.webp
+  alt: "Cztery osoby wspólnie czytają list i robią notatki. Na stole leży otwarta czerwona koperta."
 ---
 
 30 listopada Pomorski Urząd Wojewódzki udzielił odpowiedzi na naszą petycję zawierającą 11 postulatów, którą przekazaliśmy pierwszemu wicewojewodzie pomorskiemu Emilowi Rojkowi podczas protestu 7 września w Gdańsku.

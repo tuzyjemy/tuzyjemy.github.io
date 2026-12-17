@@ -15,8 +15,13 @@
       </summary>
       <nav class="fly languages" aria-label="{{ i18n "lang_label" }}">
         {{ range slice "pl" "ru" "uk" "be" "en" }}
-          {{ range where $.AllTranslations "Language.Lang" . }}
+          {{ $lang := . }}
+          {{ range where $.AllTranslations "Language.Lang" $lang }}
             <a href="{{ .RelPermalink }}" lang="{{ .Language.Lang }}" hreflang="{{ .Language.Lang }}"{{ if eq .Language.Lang $.Language.Lang }} aria-current="page"{{ end }}>{{ .Language.Label }}</a>
+          {{ else }}
+            {{ range where hugo.Sites "Language.Lang" $lang }}
+              <a href="{{ .Home.RelPermalink }}" lang="{{ $lang }}" hreflang="{{ $lang }}">{{ .Language.Label }}</a>
+            {{ end }}
           {{ end }}
         {{ end }}
       </nav>

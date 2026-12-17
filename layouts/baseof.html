@@ -15,6 +15,11 @@
   {{ with resources.Get (cond $redesign "js/redesign.js" "js/site.js") | js.Build (dict "minify" true) | fingerprint }}
     <script src="{{ .RelPermalink }}" integrity="{{ .Data.Integrity }}" defer></script>
   {{ end }}
+  {{ if and $redesign .IsPage }}
+    {{ with resources.Get "js/publication.js" | js.Build (dict "minify" true) | fingerprint }}
+      <script src="{{ .RelPermalink }}" integrity="{{ .Data.Integrity }}" defer></script>
+    {{ end }}
+  {{ end }}
   {{ partial "analytics.html" . }}
 </body>
 </html>

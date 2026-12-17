@@ -3,6 +3,8 @@
 <a href="{{ $home }}#dzialania">{{ hugo.Data.homepage.pl.actions }}</a>
 {{ range hugo.Data.navigation.main }}
   {{ $href := partial "href.html" (printf "/%s/" .) }}
-  {{ with index $sections . }}{{ $href = printf "%s#%s" $home . }}{{ end }}
+  {{ if or $.IsHome (ne . "publikacje") }}
+    {{ with index $sections . }}{{ $href = printf "%s#%s" $home . }}{{ end }}
+  {{ end }}
   <a href="{{ $href }}">{{ i18n (printf "menu_%s" .) }}</a>
 {{ end }}

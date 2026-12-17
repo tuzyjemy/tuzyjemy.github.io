@@ -1,1 +1,3 @@
-{{- return (and .IsHome (eq .Language.Lang "pl")) -}}
+{{- /* Only called by the HTML layouts. Plain documents have a separate base. */ -}}
+{{- $publication := and .IsPage (eq .Section "publikacje") -}}
+{{- return (and (eq .Language.Lang "pl") (or .IsHome $publication)) -}}

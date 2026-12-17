@@ -63,6 +63,11 @@
   {{ with resources.Get "css/redesign.css" | resources.ExecuteAsTemplate "css/redesign.css" . | minify | fingerprint }}
     <link rel="stylesheet" href="{{ .RelPermalink }}" integrity="{{ .Data.Integrity }}">
   {{ end }}
+  {{ if .IsPage }}
+    {{ with resources.Get "css/publication.css" | minify | fingerprint }}
+      <link rel="stylesheet" href="{{ .RelPermalink }}" integrity="{{ .Data.Integrity }}">
+    {{ end }}
+  {{ end }}
 {{ else }}
 {{- /* Krój Inter jest na naszym serwerze (zob. @font-face w main.css).
        Podzbiór łaciński potrzebny jest na każdej stronie, więc ładujemy
