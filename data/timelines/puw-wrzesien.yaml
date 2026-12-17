@@ -1,0 +1,99 @@
+id: puw-wrzesien
+title:
+  pl: Wrześniowa petycja do Wojewody Pomorskiego
+  en: September petition to the Pomeranian Voivode
+  ru: Сентябрьская петиция Поморскому воеводе
+  uk: Вереснева петиція до Поморського воєводи
+  be: Вераснёўская петыцыя да Паморскага ваяводы
+short:
+  pl: PUW · wrzesień
+  en: PUW · September
+  ru: PUW · сентябрь
+  uk: PUW · вересень
+  be: PUW · верасень
+pages:
+- odpowiedz-wojewoda-pomorski-30-11-2026
+- spotkanie-28-09-2026-rezultaty
+- odpowiedzi-na-petycje-wrzesien-2026
+- spotkanie-28-09-2026-legalizacja-pobytu
+- protest-7-09-2026-rezultaty
+- petycja-wojewoda-wrzesien-2026
+- postulaty-protestu-7-wrzesnia-2026
+- protest-7-wrzesnia
+events:
+- id: demands
+  date: '2026-08-25'
+  kind: publication
+  confirmed: true
+  actor: Tu Żyjemy
+  description:
+    pl: Opublikowaliśmy postulaty protestu. Cztery z piętnastu dotyczyły spraw ogólnopolskich.
+    en: We published 15 protest demands. Four concerned national matters.
+    ru: Мы опубликовали 15 требований протеста. Четыре касались общегосударственных вопросов.
+    uk: Ми опублікували 15 вимог протесту. Чотири стосувалися загальнодержавних питань.
+    be: Мы апублікавалі 15 патрабаванняў пратэсту. Чатыры датычылі агульнадзяржаўных пытанняў.
+  sources:
+  - demands
+  current:
+  - postulaty-protestu-7-wrzesnia-2026
+- id: handover
+  date: '2026-09-07'
+  kind: petition
+  confirmed: true
+  actor: Tu Żyjemy
+  description:
+    pl: Podczas protestu w Gdańsku przekazaliśmy wicewojewodzie Emilowi Rojkowi petycję z 11 żądaniami.
+    en: During the Gdańsk protest we handed Deputy Voivode Emil Rojek a petition with 11 demands.
+    ru: На протесте в Гданьске мы передали вице-воеводе Эмилю Роеку петицию с 11 требованиями.
+    uk: На протесті в Гданську ми передали віцевоєводі Емілю Роєку петицію з 11 вимогами.
+    be: На пратэсце ў Гданьску мы перадалі віцэ-ваяводу Эмілю Роеку петыцыю з 11 патрабаваннямі.
+  sources:
+  - september
+  - septemberPost
+  - protest
+  current:
+  - protest-7-09-2026-rezultaty
+  - petycja-wojewoda-wrzesien-2026
+- id: meeting
+  date: '2026-09-28'
+  kind: meeting
+  confirmed: true
+  actor:
+    pl: Tu Żyjemy i urząd
+    en: Tu Żyjemy and the office
+    ru: Tu Żyjemy и управление
+    uk: Tu Żyjemy та управління
+    be: Tu Żyjemy і ўправа
+  description:
+    pl: Na spotkaniu uzgodnionym podczas protestu rozmawialiśmy o kolejności rozpatrywania spraw i przygotowaniu dokumentów.
+    en: At the meeting agreed during the protest we discussed processing order and preparing documents.
+    ru: На встрече, о которой договорились во время протеста, обсудили очерёдность рассмотрения дел и подготовку документов.
+    uk: На зустрічі, про яку домовилися під час протесту, обговорили черговість розгляду справ і підготовку документів.
+    be: На сустрэчы, пра якую дамовіліся падчас пратэсту, абмеркавалі чарговасць разгляду спраў і падрыхтоўку дакументаў.
+  sources:
+  - meeting
+  - agenda
+  current:
+  - spotkanie-28-09-2026-rezultaty
+- id: reply
+  date: '2026-11-30'
+  kind: response
+  confirmed: true
+  actor:
+    pl: Wicewojewoda pomorski
+    en: Deputy Voivode of Pomerania
+    ru: Поморский вице-воевода
+    uk: Поморський віцевоєвода
+    be: Паморскі віцэ-ваявода
+  description:
+    pl: W odpowiedzi na petycję poinformował, że urząd odmówił m.in. publikacji planu likwidacji zaległości i comiesięcznych statystyk.
+    en: The reply stated that the office would not publish a backlog reduction plan or monthly statistics.
+    ru: В ответе указано, что управление не опубликует план ликвидации очереди и ежемесячную статистику.
+    uk: У відповіді зазначено, що управління не опублікує план скорочення черги та щомісячну статистику.
+    be: У адказе пазначана, што ўправа не апублікуе план скарачэння чаргі і штомесячную статыстыку.
+  sources:
+  - letterDoc
+  - review
+  current:
+  - odpowiedz-wojewoda-pomorski-30-11-2026
+reference: WSC-IV.142.3.2026.DK

@@ -1,0 +1,337 @@
+posiedzenie-zespolu-18-12-2026:
+  kind: announcement
+  own: true
+  topics:
+  - Wydarzenia
+  - Współpraca
+  date_label: event
+  alt:
+    en: A couple by a wall calendar
+    ru: Пара у настенного календаря
+    uk: Пара біля настінного календаря
+    be: Пара каля насценнага календара
+petycja-sejm-komisja-1-12-2026:
+  kind: account
+  own: true
+  topics:
+  - Petycje
+  date_label: session
+  event_date: '2026-12-01'
+  source: minutes
+  alt:
+    en: Microphone and petition in a red folder
+    ru: Микрофон и петиция в красной папке
+    uk: Мікрофон і петиція в червоній теці
+    be: Мікрафон і петыцыя ў чырвонай тэчцы
+odpowiedz-wojewoda-pomorski-30-11-2026:
+  kind: reply
+  own: true
+  topics:
+  - Petycje
+  - Odpowiedzi instytucji
+  date_label: letter
+  source: letterDoc
+  alt:
+    en: Four people reading a letter together
+    ru: Четыре человека вместе читают письмо
+    uk: Четверо людей разом читають лист
+    be: Чацвёра людзей разам чытаюць ліст
+wyrok-tsue-c-254-25:
+  kind: analysis
+  own: false
+  topics:
+  - Analizy
+  source: judgment
+  alt:
+    en: Watch on an open textbook
+    ru: Часы на раскрытом учебнике
+    uk: Годинник на розгорнутому підручнику
+    be: Гадзіннік на разгорнутым падручніку
+solidarnosc-z-krakowem:
+  kind: condolences
+  own: false
+  topics:
+  - Solidarność
+  event_date: '2026-11-07'
+  alt:
+    en: A branch with five leaves
+    ru: Ветка с пятью листьями
+    uk: Гілка з п’ятьма листочками
+    be: Галінка з пяццю лістамі
+spotkanie-sterczewski-4-11-2026:
+  kind: account
+  own: true
+  topics:
+  - Wydarzenia
+  - Współpraca
+  event_date: '2026-11-04'
+  caption:
+    pl: Spotkanie z posłem Franciszkiem Sterczewskim
+    en: Meeting with MP Franciszek Sterczewski
+    ru: Встреча с депутатом Францишеком Стерчевским
+    uk: Зустріч із депутатом Францішеком Стерчевським
+    be: Сустрэча з дэпутатам Францішкам Стэрчэўскім
+  alt:
+    en: Meeting participants around a table
+    ru: Участники встречи за столом
+    uk: Учасники зустрічі за столом
+    be: Удзельнікі сустрэчы за сталом
+spotkanie-10-10-2026-rezultaty:
+  kind: account
+  own: true
+  topics:
+  - Wydarzenia
+  - Współpraca
+  event_date: '2026-10-10'
+  teaser:
+    pl: Z dyrektor wydziału rozmawialiśmy o kolejkach, cyfryzacji, przekazywaniu akt do sądu i dalszych pracach nad aplikacją.
+    en: We discussed queues, digitalisation, sending files to court and further work on the app with the department director.
+    ru: С директором отдела обсудили очереди, цифровизацию, передачу дел в суд и дальнейшую работу над приложением.
+    uk: З директоркою відділу обговорили черги, цифровізацію, передачу справ до суду й подальшу роботу над застосунком.
+    be: З дырэктаркай аддзела абмеркавалі чэргі, лічбавізацыю, перадачу спраў у суд і далейшую працу над праграмай.
+  alt:
+    en: Two stacks of files and a blue bookmark
+    ru: Две стопки дел и синяя закладка
+    uk: Два стоси справ і синя закладка
+    be: Два стосы спраў і сіняя закладка
+spotkanie-28-09-2026-rezultaty:
+  kind: account
+  own: true
+  topics:
+  - Wydarzenia
+  - Współpraca
+  event_date: '2026-09-28'
+  alt:
+    en: Sketch of a form in a notebook
+    ru: Эскиз формы в блокноте
+    uk: Ескіз форми в блокноті
+    be: Эскіз формы ў нататніку
+odpowiedzi-na-petycje-wrzesien-2026:
+  kind: summary
+  own: true
+  topics:
+  - Petycje
+  - Odpowiedzi instytucji
+  source: pdfs
+  alt:
+    en: Three unfolded letters
+    ru: Три развёрнутых письма
+    uk: Три розгорнуті листи
+    be: Тры разгорнутыя лісты
+spotkanie-28-09-2026-legalizacja-pobytu:
+  kind: archived
+  own: true
+  topics:
+  - Wydarzenia
+  - Współpraca
+  event_date: '2026-09-28'
+  source: meeting
+  teaser:
+    pl: 28 września spotkaliśmy się z wicewojewodą i dyrektor wydziału. Rozmawialiśmy o organizacji pracy urzędu i terminach rozpatrywania
+      spraw.
+    en: On 28 September we met the Deputy Voivode and the department director to discuss how the office works and how long cases take.
+    ru: 28 сентября мы встретились с вице-воеводой и директором отдела. Обсудили организацию работы управления и сроки рассмотрения
+      дел.
+    uk: 28 вересня ми зустрілися з віцевоєводою та директоркою відділу. Обговорили організацію роботи установи та строки розгляду справ.
+    be: 28 верасня мы сустрэліся з віцэ-ваяводам і дырэктаркай аддзела. Абмеркавалі працу ўстановы і тэрміны разгляду спраў.
+  alt:
+    en: Three people approaching the regional office
+    ru: Трое людей у входа в воеводское управление
+    uk: Троє людей біля входу до воєводського управління
+    be: Трое людзей ля ўвахода ў ваяводскую ўправу
+wspolne-rekomendacje-legalizacja-pobytu:
+  kind: recommendations
+  own: true
+  topics:
+  - Współpraca
+  source: pfm
+  alt:
+    en: Two people editing a document
+    ru: Два человека правят документ
+    uk: Двоє людей редагують документ
+    be: Двое людзей рэдагуюць дакумент
+protest-7-09-2026-rezultaty:
+  kind: account
+  own: true
+  topics:
+  - Wydarzenia
+  - Petycje
+  event_date: '2026-09-07'
+  caption:
+    pl: Gdańsk
+    en: Gdańsk
+    ru: Гданьск
+    uk: Гданськ
+    be: Гданьск
+  credit: mostmedia.io
+  credit_url: https://mostmedia.io/2026/09/08/bolee-200-inostrancev-protestovali-v-gdanske/
+  source: bip
+  alt:
+    en: Protesters with banners outside the office in Gdańsk
+    ru: Участники протеста с плакатами у управления в Гданьске
+    uk: Учасники протесту з плакатами біля управління в Гданську
+    be: Удзельнікі пратэсту з плакатамі каля ўправы ў Гданьску
+petycja-wojewoda-wrzesien-2026:
+  kind: petition
+  own: true
+  topics:
+  - Petycje
+  source: september
+  alt:
+    en: Handing over a bundle of papers
+    ru: Передача документов из рук в руки
+    uk: Передача документів із рук у руки
+    be: Перадача дакументаў з рук у рукі
+pomorskie-malopolska-dolny-slask:
+  kind: analysis
+  own: false
+  topics:
+  - Analizy
+  source: stats
+  alt:
+    en: Bar chart and magnifying glass
+    ru: Столбчатая диаграмма и лупа
+    uk: Стовпчикова діаграма й лупа
+    be: Слупковая дыяграма і лупа
+przewleklosc-postepowan-pobytowych:
+  kind: analysis
+  own: false
+  topics:
+  - Analizy
+  source: stats
+  alt:
+    en: Man hanging up keys beside an open bag
+    ru: Мужчина вешает ключи рядом с открытой сумкой
+    uk: Чоловік вішає ключі біля відкритої сумки
+    be: Мужчына вешае ключы побач з адкрытай торбай
+baza-orzeczen:
+  kind: database
+  own: true
+  topics:
+  - Analizy
+  source: rulings
+  alt:
+    en: Comparing two texts on a laptop
+    ru: Сравнение двух текстов на ноутбуке
+    uk: Порівняння двох текстів на ноутбуці
+    be: Параўнанне двух тэкстаў на ноўтбуку
+postulaty-protestu-7-wrzesnia-2026:
+  kind: demands
+  own: true
+  topics:
+  - Wydarzenia
+  - Petycje
+  event_date: '2026-09-07'
+  source: september
+  alt:
+    en: Two people arranging notes on a wall
+    ru: Двое размещают заметки на стене
+    uk: Двоє розміщують нотатки на стіні
+    be: Двое размяшчаюць нататкі на сцяне
+protest-7-wrzesnia:
+  kind: archived
+  own: true
+  topics:
+  - Wydarzenia
+  event_date: '2026-09-07'
+  source: protest
+  teaser:
+    pl: 7 września 2026 r. w Gdańsku odbył się protest w sprawie legalizacji pobytu. Przekazaliśmy wicewojewodzie petycję z 11 postulatami.
+    en: On 7 September 2026 a protest about residence procedures took place in Gdańsk. We handed the Deputy Voivode a petition with
+      11 demands.
+    ru: 7 сентября 2026 года в Гданьске состоялся протест по вопросам легализации пребывания. Мы передали вице-воеводе петицию с 11
+      требованиями.
+    uk: 7 вересня 2026 року в Гданську відбувся протест щодо легалізації перебування. Ми передали віцевоєводі петицію з 11 вимогами.
+    be: 7 верасня 2026 года ў Гданьску адбыўся пратэст наконт легалізацыі знаходжання. Мы перадалі віцэ-ваяводу петыцыю з 11 патрабаваннямі.
+  alt:
+    en: Megaphone on two leaflets
+    ru: Мегафон на двух листовках
+    uk: Мегафон на двох листівках
+    be: Мегафон на дзвюх улётках
+protest-warszawa-glos-migranta:
+  kind: account
+  own: false
+  topics:
+  - Wydarzenia
+  event_date: '2026-08-24'
+  source: most
+  alt:
+    en: A sign reading 500 DNI BEZ DECYZJI above an umbrella
+    ru: Плакат «500 DNI BEZ DECYZJI» над зонтом
+    uk: Плакат «500 DNI BEZ DECYZJI» над парасолею
+    be: Плакат «500 DNI BEZ DECYZJI» над парасонам
+blokada-konta-bankowego:
+  kind: story
+  own: false
+  topics:
+  - Skutki opóźnień
+  event_date: '2026-07-14'
+  source: bank
+  alt:
+    en: Blue bank card in a wallet
+    ru: Синяя банковская карта в кошельке
+    uk: Синя банківська картка в гаманці
+    be: Сіняя банкаўская картка ў гаманцы
+petycja-sejm-legalizacja:
+  kind: petition
+  own: true
+  topics:
+  - Petycje
+  source: sejm
+  teaser:
+    pl: 24 czerwca złożyliśmy w Sejmie petycję z sześcioma propozycjami zmian. 1 grudnia rozpatrzyła ją Komisja do Spraw Petycji.
+    en: On 24 June we submitted six proposals to the Sejm in a petition. The Petitions Committee considered it on 1 December.
+    ru: 24 июня мы подали в Сейм петицию с шестью предложениями. 1 декабря её рассмотрела комиссия по петициям.
+    uk: 24 червня ми подали до Сейму петицію з шістьма пропозиціями. 1 грудня її розглянула комісія з питань петицій.
+    be: 24 чэрвеня мы падалі ў Сейм петыцыю з шасцю прапановамі. 1 снежня яе разгледзела камісія па петыцыях.
+  alt:
+    en: Red ribbon in an open binder
+    ru: Красная лента в раскрытой папке
+    uk: Червона стрічка в розгорнутій теці
+    be: Чырвоная стужка ў раскрытай тэчцы
+petycja-wojewoda-pomorski:
+  kind: petition
+  own: true
+  topics:
+  - Petycje
+  - Odpowiedzi instytucji
+  source: june
+  alt:
+    en: Hand lifting a sheet from a tray
+    ru: Рука поднимает лист из лотка
+    uk: Рука піднімає аркуш із лотка
+    be: Рука падымае аркуш з латка
+wystapienie-cyfryzacja:
+  kind: appeal
+  own: true
+  topics:
+  - Cyfryzacja
+  - Odpowiedzi instytucji
+  source: submission
+  alt:
+    en: Sheet of paper between two monitors
+    ru: Лист бумаги между мониторами
+    uk: Аркуш паперу між моніторами
+    be: Аркуш паперы паміж маніторамі
+zbiorka-podpisow:
+  kind: signatures
+  own: true
+  topics:
+  - Petycje
+  source: campaign
+  alt:
+    en: Finger over a red box on a phone
+    ru: Палец над красным полем на экране телефона
+    uk: Палець над червоним полем на екрані телефона
+    be: Палец над чырвоным полем на экране тэлефона
+korupcja-pomorski-uw:
+  kind: information
+  own: false
+  topics:
+  - Uczciwość urzędów
+  source: press
+  alt:
+    en: Desk lamp over a closed folder
+    ru: Настольная лампа над закрытой папкой
+    uk: Настільна лампа над закритою текою
+    be: Настольная лямпа над закрытай тэчкай

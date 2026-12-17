@@ -1,0 +1,118 @@
+/* Keep the timeline palette inside the older translated article layout. */
+.article-grid > article {min-width:0;overflow-wrap:anywhere}
+.archive-table {overflow-x:auto}
+.article-grid .case-history {
+  scroll-margin-top:96px;
+  --ink:#1d2332;
+  --accent:#163eb3;
+  --red:#ae321c;
+  --muted:#505865;
+  --sky:#e8effb;
+}
+.article-grid .case-reopen {background:var(--sky);padding:4px 12px}
+.case-history[hidden],.case-history [hidden] {display:none!important}
+.case-history {
+  margin:32px 0;
+  scroll-margin-top:68px;
+  color:var(--ink);
+  overflow-wrap:anywhere;
+  color-scheme:light;
+}
+.catalog .case-history {margin:0 0 24px}
+.case-body {background:var(--sky);padding:24px}
+.catalog .case-body {padding:30px clamp(20px,4.6vw,76px)}
+.case-history button {
+  background:none;
+  padding:0;
+  border:none;
+  font:inherit;
+  font-size:1rem;
+  font-weight:580;
+  text-align:left;
+  color:var(--accent);
+  cursor:pointer;
+  min-height:40px;
+  line-height:1.35;
+}
+.case-history :is(button,a):hover,.case-switch [aria-pressed=true] {
+  text-decoration:underline 2px;
+  text-underline-offset:.25em;
+}
+.case-history :focus-visible {outline:3px solid var(--accent);outline-offset:2px}
+.case-heading {display:flex;align-items:center;justify-content:space-between;gap:12px}
+.case-heading span {
+  color:var(--red);
+  font-size:.735rem;
+  font-weight:740;
+  text-transform:uppercase;
+  letter-spacing:.065em;
+}
+.case-heading .case-close {font-size:1.95rem;text-align:center;min-width:42px;margin:-10px -8px -10px 0}
+.case-switch,.case-history .evidence {display:flex;flex-wrap:wrap;gap:0 21px;align-items:center}
+.case-switch {margin:10px 0}
+.case-switch [aria-pressed=true] {font-weight:700}
+.case-history section {padding:0;border:0;margin:0}
+.case-history section+section {margin-top:24px}
+.case-history section[hidden]+section {margin-top:0}
+.case-history section h2 {
+  margin:7px 24px 6px 0;
+  border:none;
+  padding:0;
+  color:inherit;
+  font-size:clamp(1.45rem,2vw,1.9rem);
+  line-height:1.22;
+}
+.case-history .case-ref,.case-history .case-note {font-size:.89rem;line-height:1.5;color:var(--muted)}
+.case-history .case-note {margin:14px 0 0}
+.case-history ol {list-style:none;padding:0;margin:23px 0 0 6px}
+.case-history ol li {
+  position:relative;
+  display:grid;
+  grid-template-columns:7rem minmax(0,1fr);
+  gap:4px 16px;
+  padding:0 0 14px 26px;
+  margin:0;
+  font-size:1rem;
+  line-height:1.45;
+  max-width:1010px;
+}
+.case-history li:last-child {padding-bottom:0}
+.case-history li:not(:last-child)::before {
+  position:absolute;content:"";top:11px;bottom:-11px;width:1px;background:#95a9d8;left:0
+}
+.case-history li::after {
+  position:absolute;content:"";top:7px;left:-4px;width:9px;height:9px;border-radius:50%;background:var(--accent)
+}
+.case-history li:last-child::after {background:var(--red)}
+.case-history time {font:inherit;font-weight:650;font-variant-numeric:tabular-nums}
+.case-history strong {display:block;font-weight:670}
+.case-history .evidence {font-size:.9rem;font-weight:585}
+.case-history [aria-current] {font-weight:510;color:#505865;margin:5px 0}
+.case-history .evidence a {
+  display:flex;
+  align-items:center;
+  gap:6px;
+  min-height:33px;
+  color:var(--accent);
+  line-height:1.35;
+  text-decoration:none;
+}
+.case-history .evidence a:hover {text-decoration:underline}
+.case-history .arrow {width:1.19em;height:1.19em;flex:none}
+.case-history .out {transform:rotate(-45deg) scale(.93);margin-right:4px}
+.case-sr {position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+@media(max-width:700px) {
+  .case-history {scroll-margin-top:52px}
+  .catalog .case-history {margin:0 calc(-1 * var(--gutter)) 9px}
+  .case-history .case-body {padding:22px 16px}
+  .case-history ol {margin:18px 0 0 5px}
+  .case-history ol li {grid-template-columns:minmax(0,1fr);padding-left:20px;gap:3px;font-size:.96rem}
+  .case-history li:not(:last-child) {padding-bottom:22px}
+  .case-history time {color:var(--accent)}
+  .case-history .evidence {column-gap:15px}
+}
+@media print {
+  .case-history .case-body[hidden],.case-history section[hidden] {display:block!important}
+  .case-history button {display:none}
+  .case-history li {break-inside:avoid}
+}

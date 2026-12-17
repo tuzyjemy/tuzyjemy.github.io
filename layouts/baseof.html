@@ -20,11 +20,16 @@
       <script src="{{ .RelPermalink }}" integrity="{{ .Data.Integrity }}" defer></script>
     {{ end }}
   {{ end }}
+  {{ if eq .Section "publikacje" }}
+    {{ with resources.Get "js/archive.js" | js.Build (dict "minify" true) | fingerprint }}
+      <script src="{{ .RelPermalink }}" integrity="{{ .Data.Integrity }}" defer></script>
+    {{ end }}
+  {{ end }}
   {{ if and .IsSection (eq .Section "orzeczenia") }}
     {{ with resources.Get "js/orzeczenia.js" | js.Build (dict "minify" true) | fingerprint }}
       <script src="{{ .RelPermalink }}" integrity="{{ .Data.Integrity }}" defer></script>
     {{ end }}
-  {{ else }}
+  {{ else if not (and .IsSection (eq .Section "publikacje")) }}
     {{ partial "analytics.html" . }}
   {{ end }}
 </body>

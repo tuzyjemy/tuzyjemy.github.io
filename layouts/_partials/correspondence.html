@@ -1,4 +1,6 @@
-{{ with partial "correspondence-pages.html" . }}
+{{ $related := partial "correspondence-pages.html" . }}
+{{ with partial "archive/covered.html" . }}{{ $related = where $related "RelPermalink" "not in" . }}{{ end }}
+{{ with $related }}
   <section class="correspondence">
     <h2>{{ i18n "correspondence" }}</h2>
     <ul>

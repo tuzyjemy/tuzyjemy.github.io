@@ -1,9 +1,9 @@
 {{- $home := cond .IsHome "" .Site.Home.RelPermalink -}}
-{{- $sections := dict "publikacje" "publikacje" "pomoc" "wiedza" "o-nas" "o-nas" -}}
+{{- $sections := dict "pomoc" "wiedza" "o-nas" "o-nas" -}}
 {{ if eq .Language.Lang "pl" }}<a href="{{ $home }}#dzialania">{{ hugo.Data.homepage.pl.actions }}</a>{{ end }}
 {{ range hugo.Data.navigation.main }}
   {{ $href := partial "href.html" (printf "/%s/" .) }}
-  {{ if and (eq $.Language.Lang "pl") (or $.IsHome (ne . "publikacje")) }}
+  {{ if eq $.Language.Lang "pl" }}
     {{ with index $sections . }}{{ $href = printf "%s#%s" $home . }}{{ end }}
   {{ end }}
   <a href="{{ $href }}"{{ if and $.IsSection (eq $.Section .) }} aria-current="page"{{ end }}>{{ i18n (printf "menu_%s" .) }}</a>

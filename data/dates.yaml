@@ -14,3 +14,11 @@ weekdays:
   ru: [воскресенье, понедельник, вторник, среда, четверг, пятница, суббота]
   uk: [неділя, понеділок, вівторок, середа, четвер, п'ятниця, субота]
   be: [нядзеля, панядзелак, аўторак, серада, чацвер, пятніца, субота]
+
+# Standalone month headings use the nominative case.
+archive:
+  pl: [Styczeń, Luty, Marzec, Kwiecień, Maj, Czerwiec, Lipiec, Sierpień, Wrzesień, Październik, Listopad, Grudzień]
+  en: [January, February, March, April, May, June, July, August, September, October, November, December]
+  ru: [Январь, Февраль, Март, Апрель, Май, Июнь, Июль, Август, Сентябрь, Октябрь, Ноябрь, Декабрь]
+  uk: [Січень, Лютий, Березень, Квітень, Травень, Червень, Липень, Серпень, Вересень, Жовтень, Листопад, Грудень]
+  be: [Студзень, Люты, Сакавік, Красавік, Май, Чэрвень, Ліпень, Жнівень, Верасень, Кастрычнік, Лістапад, Снежань]

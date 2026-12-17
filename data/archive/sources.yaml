@@ -1,0 +1,97 @@
+minutes:
+  label: minutes
+  homepage: petycja-sejm-komisja-1-12-2026
+letterDoc:
+  label: letterDoc
+  homepage: odpowiedz-wojewoda-pomorski-30-11-2026
+judgment:
+  label: judgment
+  url: https://infocuriaws.curia.europa.eu/blob/download-file/329182/PL/html
+pdfs:
+  label: pdfs
+  page: odpowiedzi-na-petycje-wrzesien-2026
+  pdfs: true
+meeting:
+  label: meeting
+  page: spotkanie-28-09-2026-rezultaty
+pfm:
+  label: pfm
+  url: https://forummigracyjne.org/legalizacja-pobytu-jak-uzdrowic-system/
+bip:
+  label: bip
+  url: https://bip.gdansk.pl/urzad-miejski/zgromadzenia-publiczne/Data-07-09-2026r-Czas-trwania-16-30-18-00,a,317325
+september:
+  label: text
+  url: https://docs.google.com/document/d/1kN9GVpEOirV2COjjeGEiDuvmqVJ4B0QA9Rtv8hb4Z_U/
+stats:
+  label: stats
+  url: https://api.sejm.gov.pl/sejm/term10/interpellations/18089/reply/DWDJHZ/body
+rulings:
+  label: rulings
+  section: orzeczenia
+protest:
+  label: protest
+  page: protest-7-09-2026-rezultaty
+most:
+  label: most
+  url: https://mostmedia.io/2026/08/24/platim-nalogi-a-zhdem-godami/
+bank:
+  label: bank
+  url: https://mostmedia.io/2026/07/16/belarus-vojuet-polskim-bankom/
+sejm:
+  label: text
+  url: https://docs.google.com/document/d/1O8zeiE06pPdtiWbEQZr7_zSW-xCb2Eto/edit
+june:
+  label: text
+  url: https://docs.google.com/document/d/14KQVI8lg0ep01cJMPDG7UaixNoM9KaE5/edit
+submission:
+  label: submission
+  url: https://docs.google.com/document/d/1MsmlZ93r7A5SQvh8wMK-K6Pq8ZlbqUbo/edit
+campaign:
+  label: campaign
+  url: https://www.petycjeonline.com/trzy_dokumenty_jeden_pakiet_dziaa_na_rzecz_usprawnienia_procesu_legalizacji_pobytu_cudzoziemcow
+press:
+  label: press
+  url: https://www.trojmiasto.pl/wiadomosci/Kolejni-zatrzymani-ws-korupcji-w-urzedzie-n204364.html
+register:
+  label: register
+  url: https://www.sejm.gov.pl/sejm10.nsf/agent.xsp?symbol=PETYCJA&NrPetycji=BKSP-153-X-1098%2F26
+mc:
+  label: mc
+  url: /pliki/odpowiedz-mc-2026-06-29-publiczna.pdf
+udsc:
+  label: udsc
+  url: /pliki/odpowiedz-udsc-2026-07-20-publiczna.pdf
+juneReply:
+  label: juneReply
+  url: /pliki/odpowiedz-wojewoda-2026-09-24-publiczna.pdf
+review:
+  label: report
+  page: odpowiedz-wojewoda-pomorski-30-11-2026
+agenda:
+  label: agenda
+  page: spotkanie-28-09-2026-legalizacja-pobytu
+collection:
+  label: collection
+  page: zbiorka-podpisow
+demands:
+  label: demands
+  page: postulaty-protestu-7-wrzesnia-2026
+report:
+  label: account
+  page: petycja-sejm-komisja-1-12-2026
+summary:
+  label: summary
+  page: odpowiedzi-na-petycje-wrzesien-2026
+septemberPost:
+  label: aboutPetition
+  page: petycja-wojewoda-wrzesien-2026
+junePost:
+  label: aboutPetition
+  page: petycja-wojewoda-pomorski
+sejmPost:
+  label: aboutPetition
+  page: petycja-sejm-legalizacja
+submissionPost:
+  label: aboutAppeal
+  page: wystapienie-cyfryzacja

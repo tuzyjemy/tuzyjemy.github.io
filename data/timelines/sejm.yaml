@@ -1,0 +1,100 @@
+id: sejm
+title:
+  pl: Petycja do Sejmu w sprawie legalizacji pobytu
+  en: Petition to the Sejm on residence legalisation
+  ru: Петиция в Сейм о легализации пребывания
+  uk: Петиція до Сейму щодо легалізації перебування
+  be: Петыцыя ў Сейм аб легалізацыі знаходжання
+short:
+  pl: Sejm
+  en: Sejm
+  ru: Сейм
+  uk: Сейм
+  be: Сейм
+pages:
+- petycja-sejm-komisja-1-12-2026
+- odpowiedzi-na-petycje-wrzesien-2026
+- petycja-sejm-legalizacja
+- zbiorka-podpisow
+events:
+- id: signatures
+  date: '2026-06-23'
+  kind: collection
+  confirmed: true
+  actor: Tu Żyjemy
+  description:
+    pl: Zakończyliśmy zbieranie podpisów pod pakietem trzech dokumentów.
+    en: We closed the signature drive for a package of three documents.
+    ru: Завершили сбор подписей под пакетом из трёх документов.
+    uk: Завершили збір підписів під пакетом із трьох документів.
+    be: Завяршылі збор подпісаў пад пакетам з трох дакументаў.
+  sources:
+  - collection
+  current:
+  - zbiorka-podpisow
+- id: filing
+  date: '2026-06-24'
+  kind: petition
+  confirmed: true
+  actor: Tu Żyjemy
+  description:
+    pl: Złożyliśmy w Sejmie petycję z sześcioma propozycjami zmian.
+    en: We submitted a petition with six proposed changes to the Sejm.
+    ru: Подали в Сейм петицию с шестью предложениями изменений.
+    uk: Подали до Сейму петицію з шістьма пропозиціями змін.
+    be: Падалі ў Сейм петыцыю з шасцю прапановамі змен.
+  sources:
+  - sejm
+  - sejmPost
+  current:
+  - petycja-sejm-legalizacja
+- id: referral
+  date: '2026-07-15'
+  kind: referral
+  confirmed: true
+  actor: Sejm RP
+  description:
+    pl: Petycja trafiła do Komisji do Spraw Petycji.
+    en: The petition was referred to the Petitions Committee.
+    ru: Петицию направили в комиссию по петициям.
+    uk: Петицію передали до комісії з питань петицій.
+    be: Петыцыю перадалі ў камісію па петыцыях.
+  sources:
+  - register
+- id: extension
+  date: '2026-09-24'
+  kind: extension
+  confirmed: true
+  actor: Sejm RP
+  description:
+    pl: W karcie petycji odnotowano przedłużenie terminu rozpatrzenia.
+    en: The petition record showed an extension of the review period.
+    ru: В карточке петиции отметили продление срока рассмотрения.
+    uk: У картці петиції вказали продовження строку розгляду.
+    be: У картцы петыцыі пазначылі падаўжэнне тэрміну разгляду.
+  sources:
+  - register
+  - summary
+- id: consideration
+  date: '2026-12-01'
+  kind: decision
+  confirmed: true
+  actor:
+    pl: Komisja do Spraw Petycji
+    en: Petitions Committee
+    ru: Комиссия по петициям
+    uk: Комісія з питань петицій
+    be: Камісія па петыцыях
+  description:
+    pl: Po rozpatrzeniu petycji komisja postanowiła wystąpić z dezyderatem do MSWiA o ocenę propozycji. Przepisy na tym etapie się nie
+      zmieniły.
+    en: The committee decided to request an assessment from MSWiA by way of a dezyderat. This did not change the law.
+    ru: Комиссия решила обратиться к MSWiA с запросом об оценке предложений (dezyderat). Само решение не изменило закон.
+    uk: Комісія вирішила звернутися до MSWiA із запитом про оцінку пропозицій (dezyderat). Саме рішення не змінило закон.
+    be: Камісія вырашыла звярнуцца ў MSWiA з запытам аб ацэнцы прапаноў (dezyderat). Само рашэнне не змяніла закон.
+  sources:
+  - minutes
+  - report
+  current:
+  - petycja-sejm-komisja-1-12-2026
+reference: BKSP-153-X-1098/26

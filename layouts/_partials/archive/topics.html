@@ -1,0 +1,4 @@
+{{- $entry := index hugo.Data.archive.entries .File.TranslationBaseName | default dict }}
+{{- range $entry.topics | default .Params.tematy }}
+  <a class="tag {{ partial "topic-class.html" . }}" href="{{ partial "topic-url.html" (dict "page" $ "topic" .) }}">{{ partial "facet-label.html" (dict "facet" "tematy" "value" . "lang" $.Language.Lang) }}</a>
+{{- end }}

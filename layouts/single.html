@@ -10,7 +10,9 @@
       <header class="page-head">
         <h1>{{ .Title }}</h1>
         {{ with .Description }}<p class="lead">{{ . }}</p>{{ end }}
-        {{ with .GetTerms "tematy" }}
+        {{ if eq .Section "publikacje" }}
+          {{ with partial "archive/topics.html" . }}<div class="doc-tags" style="margin-top:16px">{{ . }}</div>{{ end }}
+        {{ else if .GetTerms "tematy" }}
           <div class="doc-tags" style="margin-top:16px">
             {{ partial "topic-tags.html" $ }}
           </div>
@@ -23,7 +25,11 @@
       {{ partial "article-notices.html" . }}
 
       <div class="prose">
-        {{ .Content }}
+        {{ if eq .Section "publikacje" }}
+          {{ replaceRE `(?s)(<table.*?</table>)` `<div class="archive-table" tabindex="0">$1</div>` .Content | safeHTML }}
+        {{ else }}
+          {{ .Content }}
+        {{ end }}
         {{ partial "correspondence.html" . }}
       </div>
 
@@ -35,8 +41,10 @@
         </div>
       {{ end }}
 
-      {{ $related := .Site.RegularPages.Related . | first 4 }}
-      {{ with $related }}
+      {{ if eq .Section "publikacje" }}{{ partial "archive/history.html" . }}{{ end }}
+      {{ $related := .Site.RegularPages.Related . }}
+      {{ with partial "archive/covered.html" . }}{{ $related = where $related "RelPermalink" "not in" . }}{{ end }}
+      {{ with first 4 $related }}
         <h2 style="margin-top:44px;font-size:20px">{{ i18n "meta_powiazane" }}</h2>
         <div class="doc-list" style="margin-top:14px">
           {{ range . }}

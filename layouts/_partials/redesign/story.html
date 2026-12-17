@@ -11,6 +11,9 @@
 {{ else if in (.Params.tematy | default slice) "Analizy" }}
   {{ $category = "Analiza" }}
 {{ end }}
+{{ with index hugo.Data.archive.entries .File.TranslationBaseName }}
+  {{ $category = i18n (print "archive_" .kind) }}
+{{ end }}
 <article class="story" aria-labelledby="{{ $id }}">
   <div class="byline">
     <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "02.01.2006" }}</time>

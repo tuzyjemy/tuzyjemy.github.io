@@ -1,0 +1,55 @@
+{{- $model := partialCached "archive/model.html" . .Language.Lang }}
+{{- $lang := .Language.Lang }}
+{{- $key := "" }}
+{{- $ids := slice }}
+{{- if .IsPage }}
+  {{- $key = .File.TranslationBaseName }}
+  {{- $ids = index $model.members $key }}
+{{- else }}
+  {{- range $id, $_ := $model.cases }}{{ $ids = $ids | append $id }}{{ end }}
+{{- end }}
+{{- if $ids }}
+<div class="case-history" id="historia" data-history{{ if not $key }} hidden{{ end }}>
+  <button class="case-reopen" type="button" aria-controls="case-body" aria-expanded="true" hidden>{{ i18n "archive_history" }} ↓</button>
+  <div id="case-body" class="case-body" tabindex="-1" role="region" aria-label="{{ i18n "archive_history" }}">
+    <div class="case-heading">
+      <span>{{ i18n "archive_history" }}</span>
+      <button class="case-close" type="button" aria-label="{{ i18n "archive_close" }}" aria-controls="case-body" aria-expanded="true" hidden>×</button>
+    </div>
+    <div class="case-switch" role="group" aria-label="{{ i18n "archive_choose" }}" hidden>
+      {{ range $ids }}
+        <button type="button" data-select="{{ . }}" aria-controls="case-{{ . }}">{{ index (index $model.cases .).info.short $lang }}</button>
+      {{ end }}
+    </div>
+    {{ range $ids }}
+      {{ $id := . }}
+      {{ $case := index $model.cases . }}
+      <section id="case-{{ . }}" data-case="{{ . }}" aria-labelledby="case-name-{{ . }}">
+        <h2 id="case-name-{{ . }}">{{ index $case.info.title $lang }}</h2>
+        {{ with $case.info.reference }}<span class="case-ref">{{ . }}</span>{{ end }}
+        <ol>
+          {{ range $i, $e := $case.events }}
+            <li data-event="{{ .id }}">
+              <time datetime="{{ .date }}">{{ time.Format "02.01.2006" .date }}
+                {{ if eq (add $i 1) (len $case.events) }}<span class="case-sr">{{ i18n "archive_latest" }}</span>{{ end }}
+              </time>
+              <div>
+                <strong>{{ if reflect.IsMap .actor }}{{ index .actor $lang }}{{ else }}{{ .actor }}{{ end }}</strong>
+                {{ index .description $lang }}
+                <div class="evidence">
+                  {{ if and $key (in (.current | default slice) $key) }}<span aria-current="true">{{ i18n "archive_current" }}</span>{{ end }}
+                  {{ range .sources }}
+                    {{ $src := index $model.sources . }}
+                    {{ if or (not $key) (ne $src.page $key) }}{{ partial "archive/link.html" $src }}{{ end }}
+                  {{ end }}
+                </div>
+              </div>
+            </li>
+          {{ end }}
+        </ol>
+        {{ with $case.info.note }}<p class="case-note">{{ index . $lang }}</p>{{ end }}
+      </section>
+    {{ end }}
+  </div>
+</div>
+{{ end }}

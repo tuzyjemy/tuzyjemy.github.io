@@ -63,7 +63,12 @@
   {{ with resources.Get "css/redesign.css" | resources.ExecuteAsTemplate "css/redesign.css" . | minify | fingerprint }}
     <link rel="stylesheet" href="{{ .RelPermalink }}" integrity="{{ .Data.Integrity }}">
   {{ end }}
-  {{ if eq .Section "orzeczenia" }}
+  {{ if and .IsSection (eq .Section "publikacje") }}
+    <meta name="referrer" content="no-referrer">
+    {{ with resources.Get "css/archive.css" | minify | fingerprint }}
+      <link rel="stylesheet" href="{{ .RelPermalink }}" integrity="{{ .Data.Integrity }}">
+    {{ end }}
+  {{ else if eq .Section "orzeczenia" }}
     <meta name="referrer" content="no-referrer">
     {{ with resources.Get "css/orzeczenia.css" | minify | fingerprint }}
       <link rel="stylesheet" href="{{ .RelPermalink }}" integrity="{{ .Data.Integrity }}">
@@ -82,4 +87,10 @@
 {{ with resources.Get "css/main.css" | minify | fingerprint }}
   <link rel="stylesheet" href="{{ .RelPermalink }}" integrity="{{ .Data.Integrity }}">
 {{ end }}
+{{ end }}
+
+{{ if eq .Section "publikacje" }}
+  {{ with resources.Get "css/history.css" | minify | fingerprint }}
+    <link rel="stylesheet" href="{{ .RelPermalink }}" integrity="{{ .Data.Integrity }}">
+  {{ end }}
 {{ end }}

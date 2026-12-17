@@ -1,0 +1,11 @@
+{{- /* Exclude only the links actually represented in a confirmed timeline. */ -}}
+{{- $urls := slice }}
+{{- if eq .Section "publikacje" }}
+  {{- $model := partialCached "archive/model.html" . .Language.Lang }}
+  {{- range index $model.members .File.TranslationBaseName }}
+    {{- range (index $model.cases .).events }}
+      {{- range .sources }}{{ $urls = $urls | append (index $model.sources .).href }}{{ end }}
+    {{- end }}
+  {{- end }}
+{{- end }}
+{{- return (uniq $urls) -}}

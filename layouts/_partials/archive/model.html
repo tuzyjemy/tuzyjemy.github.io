@@ -1,0 +1,75 @@
+{{- /* Resolve shared data against the actual, language-aware archive once per site. */ -}}
+{{- $pages := partial "collection-pages.html" (dict "ctx" . "collection" "publikacje") -}}
+{{- $map := dict -}}
+{{- range $pages }}
+  {{- $map = merge $map (dict .File.TranslationBaseName .) -}}
+{{- end }}
+{{- $sources := dict }}
+{{- range $key, $src := hugo.Data.archive.sources }}
+  {{- $url := $src.url | default "" }}
+  {{- with $src.homepage }}
+    {{- $url = (index hugo.Data.homepage.sources .).url }}
+  {{- end }}
+  {{- with $src.page }}
+    {{- with index $map . }}
+      {{- $url = .RelPermalink }}
+      {{- if $src.pdfs }}
+        {{- $heading := findRESubmatch `<h2 id="([^"]+)">[^<]*PDF` .Content 1 }}
+        {{- if not $heading }}{{ errorf "No PDF section on %s" .Path }}{{ end }}
+        {{- $url = printf "%s#%s" $url (index $heading 0 1) }}
+      {{- end }}
+    {{- else }}{{ errorf "Missing publication for source %s" $key }}{{ end }}
+  {{- else }}
+    {{- with $src.section }}
+      {{- with site.GetPage (printf "/%s" .) }}{{ $url = .RelPermalink }}{{ else }}{{ errorf "Missing section %s" . }}{{ end }}
+    {{- else }}
+      {{- if hasPrefix $url "/pliki/" }}
+        {{- if or (in $url "..") (not (fileExists (print "static" $url))) }}{{ errorf "Missing public file %s" $url }}{{ end }}
+      {{- else if not (findRE "^https://[^/ ]+/" $url) }}
+        {{- errorf "Invalid archive source %s" $key }}
+      {{- end }}
+    {{- end }}
+  {{- end }}
+  {{- $label := i18n (print "archive_" $src.label) }}
+  {{- if not $label }}{{ errorf "Missing source label %s" $key }}{{ end }}
+  {{- $sources = merge $sources (dict $key (dict "href" $url "label" $label "page" $src.page)) }}
+{{- end }}
+{{- $cases := dict }}
+{{- $members := dict }}
+{{- range $file, $case := hugo.Data.timelines }}
+  {{- if or (ne $file $case.id) (not (findRE "^[a-z0-9-]+$" $file)) }}
+    {{- errorf "Case ID must match its unique filename: %s" $file }}
+  {{- end }}
+  {{- $events := slice }}
+  {{- $ids := slice }}
+  {{- $seen := slice }}
+  {{- range $case.events }}
+    {{- if or (ne (printf "%T" .confirmed) "bool") (not .confirmed) }}{{ continue }}{{ end }}
+    {{- $event := . }}
+    {{- if or (not .id) (in $ids .id) (not .kind) (not .actor) (not .sources) (not (index .description site.Language.Lang)) }}
+      {{- errorf "%s: incomplete event or duplicate ID %v" $file .id }}
+    {{- end }}
+    {{- $ids = $ids | append .id }}
+    {{- if and (reflect.IsMap .actor) (not (index .actor site.Language.Lang)) }}{{ errorf "Missing actor for %s/%s" $file .id }}{{ end }}
+    {{- if ne (time.Format "2006-01-02" .date) .date }}{{ errorf "Invalid date %s/%s" $file .id }}{{ end }}
+    {{- $identity := printf "%s/%s/%v" .date .kind (sort .sources) }}
+    {{- if in $seen $identity }}{{ errorf "Duplicate event %s/%s" $file .id }}{{ end }}
+    {{- $seen = $seen | append $identity }}
+    {{- range .sources }}
+      {{- if not (index $sources .) }}{{ errorf "Unknown source %s in %s" . $file }}{{ end }}
+    {{- end }}
+    {{- range .current }}
+      {{- if not (in $case.pages .) }}{{ errorf "%s is not a member of %s" . $file }}{{ end }}
+    {{- end }}
+    {{- $events = $events | append $event }}
+  {{- end }}
+  {{- if not $events }}{{ continue }}{{ end }}
+  {{- if or (not $case.pages) (not (index $case.title site.Language.Lang)) (not (index $case.short site.Language.Lang)) }}{{ errorf "Incomplete case %s" $file }}{{ end }}
+  {{- $cases = merge $cases (dict $file (dict "info" $case "events" (sort $events "date"))) }}
+  {{- if ne (len $case.pages) (len (uniq $case.pages)) }}{{ errorf "Duplicate publication in %s" $file }}{{ end }}
+  {{- range $case.pages }}
+    {{- if not (index $map .) }}{{ errorf "Missing publication %s for %s" . $file }}{{ end }}
+    {{- $members = merge $members (dict . ((index $members . | default slice) | append $file)) }}
+  {{- end }}
+{{- end }}
+{{- return (dict "pages" $pages "members" $members "cases" $cases "sources" $sources) -}}

@@ -1,0 +1,76 @@
+id: cyfryzacja
+title:
+  pl: Cyfryzacja i integracja systemów
+  en: Digitalisation and system integration
+  ru: Цифровизация и интеграция систем
+  uk: Цифровізація та інтеграція систем
+  be: Лічбавізацыя і інтэграцыя сістэм
+short:
+  pl: Cyfryzacja
+  en: Digitalisation
+  ru: Цифровизация
+  uk: Цифровізація
+  be: Лічбавізацыя
+pages:
+- odpowiedzi-na-petycje-wrzesien-2026
+- wystapienie-cyfryzacja
+- zbiorka-podpisow
+events:
+- id: submission
+  date: '2026-06-24'
+  kind: appeal
+  confirmed: true
+  actor: Tu Żyjemy
+  description:
+    pl: Skierowaliśmy cztery propozycje usprawnień do Ministra Cyfryzacji i Szefa UdSC.
+    en: We sent four proposals to the Minister of Digital Affairs and the Head of UdSC.
+    ru: Направили четыре предложения министру цифровизации и главе UdSC.
+    uk: Надіслали чотири пропозиції міністру цифровізації та голові UdSC.
+    be: Накіравалі чатыры прапановы міністру лічбавізацыі і кіраўніку UdSC.
+  sources:
+  - submission
+  - submissionPost
+  current:
+  - wystapienie-cyfryzacja
+- id: ministry
+  date: '2026-06-29'
+  kind: response
+  confirmed: true
+  actor:
+    pl: Ministerstwo Cyfryzacji
+    en: Ministry of Digital Affairs
+    ru: Министерство цифровизации
+    uk: Міністерство цифровізації
+    be: Міністэрства лічбавізацыі
+  description:
+    pl: Ministerstwo opisało swoją rolę w integracji MOS z usługami identyfikacji elektronicznej.
+    en: The ministry described its role in connecting MOS to electronic identification services.
+    ru: Министерство описало свою роль в интеграции MOS с сервисами электронной идентификации.
+    uk: Міністерство описало свою роль в інтеграції MOS із сервісами електронної ідентифікації.
+    be: Міністэрства апісала сваю ролю ў інтэграцыі MOS з сэрвісамі электроннай ідэнтыфікацыі.
+  sources:
+  - mc
+- id: office
+  date: '2026-07-20'
+  kind: response
+  confirmed: true
+  actor:
+    pl: Urząd do Spraw Cudzoziemców
+    en: Office for Foreigners
+    ru: Управление по делам иностранцев
+    uk: Управління у справах іноземців
+    be: Управа па справах іншаземцаў
+  description:
+    pl: UdSC poparł kierunek wymiany danych i automatyzacji. Nie podał harmonogramu wdrożenia.
+    en: UdSC supported data exchange and automation in principle without setting an implementation schedule.
+    ru: UdSC поддержало направление обмена данными и автоматизации, не указав сроков внедрения.
+    uk: UdSC підтримало обмін даними й автоматизацію, не вказавши строків впровадження.
+    be: UdSC падтрымала абмен данымі і аўтаматызацыю, не пазначыўшы тэрмінаў укаранення.
+  sources:
+  - udsc
+note:
+  pl: Podajemy daty pism. MC wskazało wpływ w 2025 r., a UdSC podał 24.07.2026, datę późniejszą od daty własnego pisma.
+  en: Dates are those on the letters. MC lists receipt in 2025, and UdSC lists 24 July 2026, after its own letter date.
+  ru: Приведены даты писем. MC указало поступление в 2025 году, UdSC — 24.07.2026, позже даты своего письма.
+  uk: Наведено дати листів. MC вказало надходження у 2025 році, UdSC — 24.07.2026, пізніше дати свого листа.
+  be: Пададзены даты лістоў. MC пазначыла паступленне ў 2025 годзе, UdSC — 24.07.2026, пазней за дату свайго ліста.

@@ -22,7 +22,7 @@
       <p>{{ partial "redesign/text.html" .text }}</p>
       <div class="issuelinks">
         {{ range .links }}
-          <a class="link" href="{{ partial "href.html" .path }}"><span>{{ .title }}</span>{{ partial "redesign/arrow.html" "right" }}</a>
+          <a class="link" href="{{ if .topic }}{{ partial "topic-url.html" (dict "page" $ "topic" .topic) }}{{ else }}{{ partial "href.html" .path }}{{ end }}"><span>{{ .title }}</span>{{ partial "redesign/arrow.html" "right" }}</a>
         {{ end }}
       </div>
     {{ end }}

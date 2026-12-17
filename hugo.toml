@@ -9,6 +9,14 @@ enableGitInfo = false
 timeZone = "Europe/Warsaw"
 summaryLength = 30
 
+# Expose the existing static photo originals to Hugo image processing.
+[[module.mounts]]
+  source = "assets"
+  target = "assets"
+[[module.mounts]]
+  source = "static/img"
+  target = "assets/photos"
+
 [pagination]
   pagerSize = 12
 

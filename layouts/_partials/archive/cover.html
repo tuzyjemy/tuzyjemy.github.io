@@ -1,0 +1,36 @@
+{{- $p := .page }}
+{{- $pl := index (where $p.AllTranslations "Language.Lang" "pl") 0 | default $p }}
+{{- $image := "" }}
+{{- $alt := index (.entry.alt | default dict) site.Language.Lang }}
+{{- with $pl.Params.illustration }}
+  {{- $image = resources.Get .image }}
+  {{- if eq site.Language.Lang "pl" }}{{ $alt = .alt }}{{ end }}
+{{- else }}
+  {{- $path := $pl.Params.obrazek }}
+  {{- if not $path }}
+    {{- with findRESubmatch `<figure[^>]*>\s*<img src="(/img/[^"]+)"[^>]*alt="([^"]*)"` $pl.Content 1 }}
+      {{- $path = index . 0 1 }}
+      {{- if eq site.Language.Lang "pl" }}{{ $alt = index . 0 2 }}{{ end }}
+    {{- end }}
+  {{- end }}
+  {{- with $path }}{{ $image = resources.Get (print "photos/" (strings.TrimPrefix "/img/" .)) }}{{ end }}
+  {{- if not $alt }}{{ $alt = $p.Params.obrazek_alt }}{{ end }}
+{{- end }}
+{{- with $image }}
+  {{- $small := .Resize "280x webp q86" }}
+  {{- $medium := .Resize "480x webp q86" }}
+  {{- $large := .Resize "640x webp q86" }}
+  <figure class="art{{ with $.entry.caption }} photo{{ end }}">
+    <a href="{{ $p.RelPermalink }}" aria-labelledby="h-{{ $p.File.TranslationBaseName }}" tabindex="-1">
+      <img src="{{ $medium.RelPermalink }}" width="{{ .Width }}" height="{{ .Height }}"
+        srcset="{{ $small.RelPermalink }} 280w, {{ $medium.RelPermalink }} 480w, {{ $large.RelPermalink }} 640w"
+        sizes="(max-width: 700px) min(90vw, 298px), (max-width: 1050px) 24vw, 280px"
+        alt="{{ $alt | default $p.Title }}" loading="{{ cond $.first "eager" "lazy" }}" decoding="async">
+    </a>
+    {{ with $.entry.caption }}
+      <figcaption>{{ index . site.Language.Lang }}, {{ time.Format "2.01.2006" $.entry.event_date }}
+        {{ with $.entry.credit }} · {{ i18n "archive_photo" }} <a href="{{ $.entry.credit_url }}">{{ . }}</a>{{ end }}
+      </figcaption>
+    {{ end }}
+  </figure>
+{{- end }}

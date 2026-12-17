@@ -1,7 +1,7 @@
 {{- /* Reserve existing correspondence first. A follow-up is an explicit,
        verified connection, never inferred from topics or publication dates.
        Record each reply separately, with its own author and public source. */ -}}
-{{ $used := slice .RelPermalink }}
+{{ $used := (partial "archive/covered.html" .) | append .RelPermalink }}
 {{ range partial "correspondence-pages.html" . }}{{ $used = $used | append .RelPermalink }}{{ end }}
 {{ $events := slice }}
 {{ range .Params.followups }}
@@ -36,10 +36,11 @@
 {{ end }}
 
 {{- /* Prefer the same institutions within the article's topics, newest first. */ -}}
+{{ $topics := (index hugo.Data.archive.entries .File.TranslationBaseName).topics | default .Params.tematy | default slice }}
 {{ $close := slice }}
 {{ $others := slice }}
 {{ range .CurrentSection.RegularPages.ByDate.Reverse }}
-  {{ if and (not (in $used .RelPermalink)) (intersect ($.Params.tematy | default slice) (.Params.tematy | default slice)) }}
+  {{ if and (not (in $used .RelPermalink)) (intersect $topics ((index hugo.Data.archive.entries .File.TranslationBaseName).topics | default .Params.tematy | default slice)) }}
     {{ if intersect ($.Params.instytucje | default slice) (.Params.instytucje | default slice) }}
       {{ $close = $close | append . }}
     {{ else }}

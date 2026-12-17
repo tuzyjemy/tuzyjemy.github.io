@@ -1,0 +1,100 @@
+{{ $model := partialCached "archive/model.html" . .Language.Lang }}
+{{ $lang := .Language.Lang }}
+{{ $primary := hugo.Data.navigation.topics.publikacje }}
+{{ $extra := slice }}
+{{ range $model.pages }}
+  {{ $entry := index hugo.Data.archive.entries .File.TranslationBaseName | default dict }}
+  {{ range $entry.topics | default .Params.tematy }}
+    {{ if not (in $primary .) }}{{ $extra = $extra | append . }}{{ end }}
+  {{ end }}
+{{ end }}
+<div class="catalog wrap" data-archive>
+  <div class="catalog-head">
+    <h1>{{ .Title }}</h1>
+    <form class="finder" role="search" hidden>
+      <svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="10.5" cy="10.5" r="7.5"/><path d="m16 16 6 6"/></svg>
+      <input type="search" aria-label="{{ i18n "archive_search" }}" placeholder="{{ i18n "archive_search" }}" autocomplete="off" id="query" name="q">
+      <button id="emptyQuery" aria-label="{{ i18n "archive_erase" }}" type="button" hidden>×</button>
+    </form>
+  </div>
+  <div class="toolbar" hidden>
+    <div class="filters" role="group" aria-label="{{ i18n "archive_filters" }}" id="filters">
+      <button type="button" data-topic="all">{{ i18n "archive_all" }}</button>
+      {{ $filters := $primary }}
+      {{ range uniq $extra }}{{ $filters = $filters | append . }}{{ end }}
+      {{ range $filters }}
+        <button type="button" data-topic="{{ . }}"{{ if not (in $primary .) }} data-secondary hidden{{ end }}>{{ partial "facet-label.html" (dict "facet" "tematy" "value" . "lang" $lang) }}</button>
+      {{ end }}
+    </div>
+    <div class="summary">
+      <span role="status" aria-atomic="true" id="total" data-results="{{ i18n "archive_results" }}" data-of="{{ i18n "archive_of" }}">{{ if eq $lang "pl" }}{{ len $model.pages }} publikacji{{ else }}{{ i18n "archive_count" }} · {{ len $model.pages }}{{ end }}</span>
+      <button id="reset" hidden>{{ i18n "archive_clear" }}</button>
+    </div>
+  </div>
+  <div id="results">
+    {{ $month := "" }}
+    {{ range $i, $p := $model.pages }}
+      {{ $key := .File.TranslationBaseName }}
+      {{ $entry := index hugo.Data.archive.entries $key | default dict }}
+      {{ $topics := $entry.topics | default .Params.tematy | default slice }}
+      {{ if $entry.own }}{{ $topics = $topics | append "Nasze działania" }}{{ end }}
+      {{ $kind := i18n (print "archive_" ($entry.kind | default "information")) }}
+      {{ $date := or $entry.event_date .Params.event_date .Params.data_odpowiedzi }}
+      {{ $cases := index $model.members $key | default slice }}
+      {{ $terms := slice .Description .Plain .Params.autor .Params.sygnatura .Params.data_wyslania .Params.data_odpowiedzi (.Date.Format "02.01.2006") (time.Format "2 January 2006" .Date) }}
+      {{ with .Params.instytucje }}{{ $terms = $terms | append . }}{{ end }}
+      {{ with $date }}{{ $terms = $terms | append . }}{{ end }}
+      {{ range $topics }}{{ $terms = $terms | append (partial "facet-label.html" (dict "facet" "tematy" "value" . "lang" $lang)) }}{{ end }}
+      {{ range $cases }}
+        {{ range (index $model.cases .).events }}
+          {{ if in (.current | default slice) $key }}
+            {{ $terms = $terms | append .date }}
+            {{ if reflect.IsMap .actor }}
+              {{ $terms = $terms | append (index .actor $lang) }}
+            {{ else }}
+              {{ $terms = $terms | append .actor }}
+            {{ end }}
+          {{ end }}
+        {{ end }}
+      {{ end }}
+      {{ $group := .Date.Format "2006-01" }}
+      {{ if ne $month $group }}
+        {{ if $month }}</section>{{ end }}
+        {{ $month = $group }}
+        <section class="month"><h2>{{ index (index hugo.Data.dates.archive $lang) (sub (int .Date.Month) 1) }} {{ .Date.Year }}</h2>
+      {{ end }}
+      <article class="post chronicle" data-id="{{ $key }}" aria-labelledby="h-{{ $key }}"
+        data-topics="{{ delimit $topics "|" }}" data-search="{{ delimit $terms " " }}">
+        <div class="meta">
+          <div class="stamp">
+            <time datetime="{{ .Date.Format "2006-01-02" }}" aria-label="{{ time.Format "2 January 2006" .Date }}">{{ .Date.Format "02.01" }}</time>
+            <span>{{ $kind }}</span>
+          </div>
+          {{ with $entry.date_label }}
+            <div class="when">{{ i18n (print "archive_" .) }} <span>{{ if eq . "letter" }}{{ $date }}{{ else }}{{ time.Format "02.01.2006" $date }}{{ end }}</span></div>
+          {{ end }}
+        </div>
+        <h3 class="title" id="h-{{ $key }}"><a href="{{ .RelPermalink }}" lang="{{ .Language.Lang }}">{{ partial "redesign/text.html" .Title }}</a></h3>
+        {{ partial "archive/cover.html" (dict "page" . "entry" $entry "first" (eq $i 0)) }}
+        <p class="abstract" lang="{{ .Language.Lang }}">{{ partial "redesign/text.html" (or (index ($entry.teaser | default dict) $lang) .Description (.Summary | plainify)) }}</p>
+        {{ if or $entry.source $cases }}
+          <div class="actions">
+            {{ with $entry.source }}
+              {{ with index $model.sources . }}{{ partial "archive/link.html" . }}{{ else }}{{ errorf "Unknown source %s" . }}{{ end }}
+            {{ end }}
+            {{ with $cases }}
+              <button type="button" class="toggle" hidden data-cases="{{ delimit . " " }}" aria-expanded="false" aria-controls="case-body" aria-describedby="h-{{ $key }}">{{ i18n "archive_history" }} {{ partial "redesign/arrow.html" "down" }}</button>
+              <noscript><a href="{{ $p.RelPermalink }}#historia">{{ i18n "archive_history" }}</a></noscript>
+            {{ end }}
+          </div>
+        {{ end }}
+      </article>
+    {{ end }}
+    {{ if $month }}</section>{{ end }}
+    <div class="no-results" hidden>
+      <h2>{{ i18n "archive_empty" }}</h2><p>{{ i18n "archive_retry" }}</p>
+      <button id="restart">{{ i18n "archive_show" }} {{ partial "redesign/arrow.html" "right" }}</button>
+    </div>
+    {{ partial "archive/history.html" . }}
+  </div>
+</div>
