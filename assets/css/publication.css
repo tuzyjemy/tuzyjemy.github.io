@@ -107,10 +107,16 @@
 }
 .notice-info, .template-box { background: var(--sky) }
 .template-box pre { white-space: pre-wrap; font: inherit; margin: .8em 0 0 }
-.prose figure {
-  width: min(948px, 100vw - 2 * var(--gutter));
-  margin: 1.8em 0 1.6em 50%;
-  transform: translateX(-50%);
+.prose figure { width: 100%; margin: 1.8em 0 1.6em }
+@media screen {
+  .prose figcaption p { text-wrap: balance }
+
+  /* Retain the wider canvas for the existing SVG diagrams. */
+  .prose figure:has(img[src$=".svg" i]) {
+    width: min(948px, 100vw - 2 * var(--gutter));
+    margin-left: 50%;
+    transform: translateX(-50%);
+  }
 }
 figcaption { margin-top: .65em; text-wrap: pretty }
 .correspondence { margin-top: 2em; border-top: 1px solid var(--line) }
@@ -202,7 +208,7 @@ table:has(.woj) td:has(strong) { background: #fff3d4 }
   .credits { gap: 5px 10px }
   .credits > * + * { padding-left: 10px }
   .credits, .lead { margin-top: 16px }
-  .prose figure { width: 100%; margin-block: 1.4em }
+  .prose figure { margin-block: 1.4em }
   .notice { padding: .9em; font-size: 16px }
   .contents { margin-bottom: 22px }
   .record { font-size: 16px; margin-bottom: 22px }
@@ -227,7 +233,7 @@ table:has(.woj) td:has(strong) { background: #fff3d4 }
 }
 @media (max-width: 540px) {
   .record { flex-direction: column-reverse; align-items: start; padding-block: 14px 5px; gap: 14px }
-  .record img { width: 66%; align-self: center }
+  .record img { width: 100%; max-width: none }
 }
 @media (max-width: 369px) {
   .credits > * + * { padding-left: 0; border: 0 }
