@@ -9,6 +9,9 @@ tematy: [Wydarzenia, Współpraca]
 instytucje: [Sejm RP]
 lata: ['2026']
 autor: Tu Żyjemy
+illustration:
+  image: images/planning-together.webp
+  alt: "Kobieta trzyma ołówek przy ściennym kalendarzu i spogląda na mężczyznę, który zakłada niebieską kurtkę."
 ---
 
 Kiedy jedno z małżonków miesiącami, a czasem latami czeka na decyzję w sprawie pobytu, konsekwencje tego oczekiwania odczuwa cała rodzina.

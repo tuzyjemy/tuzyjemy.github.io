@@ -9,6 +9,9 @@ instytucje: [Sejm RP]
 sygnatura: BKSP-153-X-1098/26
 lata: ['2026']
 autor: Tu Żyjemy
+illustration:
+  image: images/petition-microphone.webp
+  alt: "Mikrofon konferencyjny nad petycją w otwartej czerwonej teczce. Róg kartki lekko się unosi."
 ---
 
 Mamy dobrą wiadomość dla wszystkich, którzy latem poparli [naszą petycję dotyczącą usprawnienia procedur legalizacji pobytu cudzoziemców](/publikacje/petycja-sejm-legalizacja/)!

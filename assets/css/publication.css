@@ -49,6 +49,7 @@
   margin-bottom: 28px;
   font-size: 17px;
 }
+.illustration { margin-bottom: clamp(18px, 3vw, 28px) }
 .record img { width: 43%; max-width: 302px }
 .record p + p { font-size: 16px; color: var(--muted) }
 .record .link { margin-top: 6px }
@@ -249,7 +250,7 @@ table:has(.woj) td:has(strong) { background: #fff3d4 }
   .publication-head { margin-bottom: 10pt }
   .credits { margin-top: 8pt }
   .record { padding-block: 6pt; margin-bottom: 10pt; font-size: 10pt }
-  .record img { display: none }
+  .record img, .illustration { display: none }
   .record .link { min-height: 0 }
   .correspondence { margin-top: 12pt; break-inside: avoid }
   .correspondence h2 { margin-top: 8pt }

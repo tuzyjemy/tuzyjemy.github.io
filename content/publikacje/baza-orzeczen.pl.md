@@ -10,6 +10,9 @@ autor: Zespół Tu Żyjemy
 material_kind: dzialania
 aliases:
 - /dzialania/baza-orzeczen/
+illustration:
+  image: images/comparing-rulings.webp
+  alt: "Osoba przed laptopem porównuje dwa teksty. W jednym z nich fragment zaznaczono na żółto."
 ---
 
 Stworzyliśmy publiczną bazę orzeczeń dotyczących bezczynności i przewlekłości postępowań
