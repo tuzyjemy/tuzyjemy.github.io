@@ -13,7 +13,6 @@ aliases:
 - /aktualnosci/protest-warszawa-glos-migranta/
 illustration:
   image: images/warsaw-rain.webp
-  compact: true
   alt: "Nad niebieskim parasolem widać transparent z napisem „500 DNI BEZ DECYZJI”."
 ---
 

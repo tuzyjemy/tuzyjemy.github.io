@@ -24,22 +24,20 @@
     </div>
   </header>
 
+  {{ with .Params.illustration }}
+    {{ $image := resources.Get .image | fingerprint }}
+    <div class="illustration">
+      <img src="{{ $image.RelPermalink }}" width="{{ $image.Width }}" height="{{ $image.Height }}" alt="{{ .alt }}">
+    </div>
+  {{ end }}
+
   {{ $source := index hugo.Data.homepage.sources .File.ContentBaseName | default dict }}
-  {{ $hasRecord := or .Params.data_odpowiedzi .Params.sygnatura $source.url }}
-  {{ if or $hasRecord .Params.illustration }}
-    <div class="{{ if $hasRecord }}record{{ else }}illustration{{ end }}">
-      {{ if $hasRecord }}
-        <div>
-          {{ with .Params.data_odpowiedzi }}<p><b>{{ i18n "meta_data_odpowiedzi" }}</b> {{ . }}</p>{{ end }}
-          {{ with .Params.sygnatura }}<p>{{ i18n "meta_sygnatura" }} {{ . }}</p>{{ end }}
-          {{ with or $source.url .Params.zrodlo }}
-            <a class="link" href="{{ . }}"><span>{{ $source.label | default (i18n "meta_zrodlo") }}</span>{{ partial "redesign/arrow.html" "out" }}</a>
-          {{ end }}
-        </div>
-      {{ end }}
-      {{ with .Params.illustration }}
-        {{ $image := resources.Get .image | fingerprint }}
-        <img{{ if .compact }} class="compact"{{ end }} src="{{ $image.RelPermalink }}" width="{{ $image.Width }}" height="{{ $image.Height }}" alt="{{ .alt }}">
+  {{ if or .Params.data_odpowiedzi .Params.sygnatura $source.url }}
+    <div class="record">
+      {{ with .Params.data_odpowiedzi }}<p><b>{{ i18n "meta_data_odpowiedzi" }}</b> {{ . }}</p>{{ end }}
+      {{ with .Params.sygnatura }}<p>{{ i18n "meta_sygnatura" }} {{ . }}</p>{{ end }}
+      {{ with or $source.url .Params.zrodlo }}
+        <a class="link" href="{{ . }}"><span>{{ $source.label | default (i18n "meta_zrodlo") }}</span>{{ partial "redesign/arrow.html" "out" }}</a>
       {{ end }}
     </div>
   {{ end }}

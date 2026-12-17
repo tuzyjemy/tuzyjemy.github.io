@@ -13,7 +13,6 @@ aliases:
 - /dzialania/zbiorka-podpisow/
 illustration:
   image: images/online-support.webp
-  compact: true
   alt: "Dłoń trzyma telefon. Kciuk zatrzymuje się tuż przy czerwonym polu na ekranie."
 ---
 

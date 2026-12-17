@@ -39,21 +39,23 @@
 .credits strong { color: var(--ink); font-weight: 660 }
 .credits > * + * { border-left: 1px solid var(--line); padding-left: 16px }
 .publication-head { margin-bottom: 30px }
-.record, .contents, .sharing { border-block: 1px solid var(--line) }
-.record {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 12px;
-  padding-block: 18px;
-  margin-bottom: 28px;
-  font-size: 17px;
+.publication .illustration { margin-bottom: clamp(18px, 3vw, 28px) }
+.publication .illustration img {
+  width: 100%;
+  aspect-ratio: 2 / 1;
+  object-fit: contain;
 }
-.illustration { margin-bottom: clamp(18px, 3vw, 28px) }
-.illustration img.compact { max-width: 500px; margin-inline: auto }
-.record img { width: 43%; max-width: 302px }
-.record p + p { font-size: 16px; color: var(--muted) }
-.record .link { margin-top: 6px }
+.publication .record {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px 20px;
+  margin-bottom: clamp(18px, 3vw, 28px);
+  color: var(--muted);
+  font: 450 16px/1.5 var(--sans);
+}
+.publication .record .link { min-height: 32px; font-size: inherit }
+.contents, .sharing { border-block: 1px solid var(--line) }
 .contents { margin-bottom: 30px; font-size: 17px }
 .contents summary {
   display: flex;
@@ -113,11 +115,14 @@
 @media screen {
   .prose figcaption p { text-wrap: balance }
 
-  /* Retain the wider canvas for the existing SVG diagrams. */
-  .prose figure:has(img[src$=".svg" i]) {
-    width: min(948px, 100vw - 2 * var(--gutter));
-    margin-left: 50%;
-    transform: translateX(-50%);
+  .prose figure > a[href$=".svg" i] { display: block; cursor: zoom-in }
+  .prose figure > a[href$=".svg" i]::after {
+    content: "Powiększ schemat";
+    display: block;
+    margin-top: .75em;
+    font: 600 16px/1.5 var(--sans);
+    text-decoration: underline 1px;
+    text-underline-offset: .17em;
   }
 }
 figcaption { margin-top: .65em; text-wrap: pretty }
@@ -213,9 +218,7 @@ table:has(.woj) td:has(strong) { background: #fff3d4 }
   .prose figure { margin-block: 1.4em }
   .notice { padding: .9em; font-size: 16px }
   .contents { margin-bottom: 22px }
-  .record { font-size: 16px; margin-bottom: 22px }
-  .record p + p { font-size: 14px }
-  .record .link { margin: 0 }
+  .publication .record { font-size: 15px; gap: 4px 16px }
   th, td { padding: .65em .55em }
   .table-wrap table:has(th:nth-child(4)):not(:has(.woj)) { min-width: 570px }
   table:has(.woj) :is(td,th) { padding-inline: .33em }
@@ -233,10 +236,6 @@ table:has(.woj) td:has(strong) { background: #fff3d4 }
   .followups li { grid-template-columns: 1fr }
   .followups time, .next-story time { grid-column: 1 / -1; font-size: 14px }
 }
-@media (max-width: 540px) {
-  .record { flex-direction: column-reverse; align-items: start; padding-block: 14px 5px; gap: 14px }
-  .record img { width: 100%; max-width: none }
-}
 @media (max-width: 369px) {
   .credits > * + * { padding-left: 0; border: 0 }
   .credits { flex-direction: column; align-items: start; gap: 1px }
@@ -250,9 +249,9 @@ table:has(.woj) td:has(strong) { background: #fff3d4 }
   .lead { font-size: 13pt; margin-top: 8pt }
   .publication-head { margin-bottom: 10pt }
   .credits { margin-top: 8pt }
-  .record { padding-block: 6pt; margin-bottom: 10pt; font-size: 10pt }
-  .record img, .illustration { display: none }
-  .record .link { min-height: 0 }
+  .publication .record { margin-bottom: 10pt; font-size: 10pt }
+  .publication .record .link { min-height: 0 }
+  .publication .illustration { display: none }
   .correspondence { margin-top: 12pt; break-inside: avoid }
   .correspondence h2 { margin-top: 8pt }
   .prose h2, .prose h3, .followups h2, .followups h3 { font-size: 16pt; break-after: avoid }

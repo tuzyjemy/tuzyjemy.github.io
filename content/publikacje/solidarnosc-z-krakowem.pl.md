@@ -5,6 +5,9 @@ date: 2026-11-08
 draft: false
 material_kind: aktualnosci
 tematy: []
+illustration:
+  image: images/quiet-branch.webp
+  alt: "Delikatnie wygięta gałązka z pięcioma liśćmi na białym tle."
 ---
 
 Z głębokim smutkiem przyjęliśmy wiadomość o tragedii, do której doszło

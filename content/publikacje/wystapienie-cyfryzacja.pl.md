@@ -17,7 +17,6 @@ aliases:
 lastmod: 2026-09-28
 illustration:
   image: images/shared-information.webp
-  compact: true
   alt: "Między dwoma monitorami wisi kartka z żółtym, zagiętym rogiem."
 ---
 

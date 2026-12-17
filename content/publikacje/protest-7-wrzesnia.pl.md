@@ -10,6 +10,9 @@ material_kind: aktualnosci
 aliases:
 - /aktualnosci/protest-7-wrzesnia/
 lastmod: '2026-09-27'
+illustration:
+  image: images/megaphone-and-leaflets.webp
+  alt: "Megafon z niebieskim paskiem leży na dwóch ulotkach."
 ---
 
 {{< notatka typ="info" >}}

@@ -14,7 +14,6 @@ aliases:
 - /skutki/blokada-konta-bankowego/
 illustration:
   image: images/card-in-wallet.webp
-  compact: true
   alt: "Z przegródki w czarnym portfelu wystaje niebieska karta płatnicza."
 ---
 

@@ -13,6 +13,9 @@ autor: Zespół Tu Żyjemy
 aliases:
 - /statystyki/pomorskie-malopolska-dolny-slask/
 material_kind: statystyki
+illustration:
+  image: images/regional-comparison.webp
+  alt: "Kartka z trzema słupkami różnej wysokości, lupa i ołówek."
 ---
 
 Pomorskie należy do dwóch województw o najdłuższych terminach rozpatrywania spraw

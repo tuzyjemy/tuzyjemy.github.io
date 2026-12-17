@@ -15,7 +15,6 @@ aliases:
 - /skutki/korupcja-pomorski-uw/
 illustration:
   image: images/under-review.webp
-  compact: true
   alt: "Czarna lampka biurkowa pochyla się nad zamkniętą szarą teczką."
 ---
 
