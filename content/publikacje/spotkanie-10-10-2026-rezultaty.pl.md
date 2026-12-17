@@ -13,7 +13,7 @@ lata:
 autor: Tu Żyjemy
 illustration:
   image: images/reviewing-case-notes.webp
-  alt: "Jedna osoba przytrzymuje kartkę z notatkami, druga wskazuje ołówkiem miejsce przy niebieskiej zakładce."
+  alt: "Dwa stosy akt. Z wyższego wystaje niebieska zakładka."
 ---
 
 10 października 2026 roku przedstawiciele Tu Żyjemy spotkali się z Panią Dyrektor Wydziału do Spraw Cudzoziemców Pomorskiego Urzędu Wojewódzkiego. Rozmowa trwała około półtorej godziny. Omówiliśmy przebieg rozpatrywania wniosków, systemy informatyczne, sprawy sądowe oraz dalszą współpracę nad usprawnieniem procesu legalizacji pobytu.
