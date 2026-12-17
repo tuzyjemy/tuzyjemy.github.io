@@ -12,7 +12,7 @@ lata:
 autor: Tu Żyjemy
 illustration:
   image: images/paper-prototype.webp
-  alt: "Dłoń kreśli czerwonym ołówkiem prostokąt wokół dwóch kresek w szkicowniku na spirali."
+  alt: "Dłoń szkicuje czerwonym ołówkiem drugie pole formularza w notesie na spirali. Spod notesu wystaje róg dokumentu."
 ---
 
 Przedstawiciele oddolnej inicjatywy obywatelskiej mieszkańców Pomorza Tu Żyjemy spotkali się z wicewojewodą pomorskim Emilem Rojkiem oraz dyrektor Wydziału Spraw Cudzoziemców Żanetą Jentą. Ze strony Tu Żyjemy w spotkaniu uczestniczyli Olga Winnik, Ksenia Naranovich i Walentyn Kariejew. Rozmowa dotyczyła problemów związanych z legalizacją pobytu, organizacji pracy urzędu i możliwych usprawnień.

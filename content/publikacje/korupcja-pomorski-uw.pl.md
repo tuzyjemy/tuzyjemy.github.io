@@ -13,6 +13,9 @@ zrodlo: https://www.trojmiasto.pl/wiadomosci/Na-lewo-legalizowali-cudzoziemcow-Z
 material_kind: skutki
 aliases:
 - /skutki/korupcja-pomorski-uw/
+illustration:
+  image: images/under-review.webp
+  alt: "Czarna lampka biurkowa pochyla się nad zamkniętą szarą teczką."
 ---
 
 ## Co się wydarzyło

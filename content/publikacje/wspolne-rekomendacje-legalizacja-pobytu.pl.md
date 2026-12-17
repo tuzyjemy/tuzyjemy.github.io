@@ -14,7 +14,7 @@ aliases:
 - /aktualnosci/wspolne-rekomendacje-legalizacja-pobytu/
 illustration:
   image: images/shared-draft.webp
-  alt: "Jedna dłoń przytrzymuje pasek papieru na kartce, druga stawia obok niebieską kreskę ołówkiem."
+  alt: "Jedna dłoń wskazuje wiersz tekstu, druga nanosi na jego końcu poprawkę niebieskim ołówkiem."
 ---
 
 Tu Żyjemy uczestniczyło w pracach nad rekomendacjami dotyczącymi poprawy systemu legalizacji pobytu, opublikowanymi 21 września 2026 r. przez Fundację Polskie Forum Migracyjne. Dokument powstał dzięki współpracy szerokiego grona organizacji społecznych, inicjatyw migranckich, ekspertów, środowiska akademickiego, instytucji miejskich oraz przedstawicieli pracodawców i związków zawodowych.

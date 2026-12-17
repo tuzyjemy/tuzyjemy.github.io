@@ -1,8 +1,8 @@
 ---
 title: Petycja do Sejmu o zmianę przepisów o legalizacji pobytu
-description: "24 września 2026 r. w karcie petycji odnotowano przedłużenie terminu rozpatrzenia. Nie wskazano nowej daty końcowej."
+description: "1 grudnia 2026 r. sejmowa Komisja do Spraw Petycji rozpatrzyła naszą petycję dotyczącą legalizacji pobytu."
 date: 2026-06-24
-lastmod: 2026-09-27
+lastmod: 2026-12-17
 instytucje:
 - Sejm RP
 tematy:
@@ -23,6 +23,10 @@ illustration:
 Petycja **w sprawie podjęcia inicjatywy ustawodawczej w zakresie legalizacji pobytu
 cudzoziemców** została złożona do Sejmu 24 czerwca 2026 r.
 
+{{< notatka typ="info" >}}
+**Update:** 1 grudnia 2026 r. sejmowa Komisja do Spraw Petycji postanowiła wystąpić do Ministra Spraw Wewnętrznych i Administracji z dezyderatem o ocenę sześciu propozycji zawartych w naszej petycji. [Przeczytaj relację z posiedzenia komisji](/publikacje/petycja-sejm-komisja-1-12-2026/).
+{{< /notatka >}}
+
 ## Przebieg
 
 | Data | Co się wydarzyło |
@@ -30,12 +34,13 @@ cudzoziemców** została złożona do Sejmu 24 czerwca 2026 r.
 | 24.06.2026 | Petycja złożona do Sejmu |
 | 15.07.2026 | Skierowanie do Komisji do Spraw Petycji |
 | 24.09.2026 | Przedłużenie terminu rozpatrzenia |
-
-Dalszy bieg sprawy zależy od porządku obrad Komisji.
+| 01.12.2026 | [Rozpatrzenie petycji przez komisję](/publikacje/petycja-sejm-komisja-1-12-2026/) |
 
 ### Aktualizacja z 27 września 2026 r.
 
 W [oficjalnej karcie petycji](https://www.sejm.gov.pl/sejm10.nsf/agent.xsp?symbol=PETYCJA&NrPetycji=BKSP-153-X-1098%2F26) 24 września pojawił się wpis **„Przedłużenie terminu”**. Według stanu na 27 września karta nie wskazuje nowej daty końcowej. Wpis nie informuje o merytorycznym rozstrzygnięciu żądań. Nadal śledzimy przebieg sprawy.
+
+Dalszy bieg sprawy zależy od porządku obrad Komisji.
 
 [Wspólne podsumowanie wystąpień i kolejnych kroków](/publikacje/odpowiedzi-na-petycje-wrzesien-2026/).
 
