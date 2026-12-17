@@ -1,8 +1,8 @@
 ---
-title: "Reminder (ponaglenie) for an authority's inaction"
-description: "The letter you file when an office has not decided your case within the statutory deadline. Legal basis: art. 37 of the Code of Administrative Procedure."
+title: "Ponaglenie for a temporary residence permit"
+description: "How to explain why you believe the voivode missed a deadline or took longer than necessary."
 date: 2026-05-12
-lastmod: 2026-08-02
+lastmod: 2026-12-17
 instytucje: ["Wojewoda", "Urząd do Spraw Cudzoziemców"]
 lata: ["2026"]
 uwaga_prawna: true
@@ -11,101 +11,22 @@ tematy:
 - Wzory pism
 ---
 
-{{< notatka typ="info" >}}
-This template concerns the **main residence permit proceedings**. If your matter is the
-seven-day proceeding to issue a certificate, use the
-[reminder about issuing a certificate](/wzory/ponaglenie-zaswiadczenie/).
-{{< /notatka >}}
+*Reviewed on 17.12.2026.*
 
-{{< notatka >}}
-**What art. 100d changes.** Until 4 March 2027, art. 100d of the Act on assistance to
-Ukrainian citizens suspends the deadlines in residence-permit proceedings conducted by a
-voivode ([art. 100d](https://lexlege.pl/ukraina/art-100d/)). It applies to **all foreigners**, not only Ukrainian citizens.
+Waiting for a certificate? [Check the separate letter](/wzory/ponaglenie-zaswiadczenie/). This one covers only an application for a temporary residence permit (**zezwolenie na pobyt czasowy**).
 
-In practice it varies: **some voivodeship offices act on a reminder despite the provision,
-others reply by pointing to the suspension.** It depends on the voivodeship.
+Under [art. 100d ust. 1–4](https://eli.gov.pl/api/acts/DU/2026/1293/text/U/D20261293Lj.pdf#page=55), deadlines are suspended until **04.03.2027** in the listed cases before a voivode, including temporary residence. The provision also restricts remedies for inaction and delay. Keep responding to requests on time. Check the period, your residence category and applicable EU rules before alleging a missed deadline.
 
-How the provision works in detail and what follows from it — [explained in a separate guide](/poradniki/art-100d-zawieszenie-terminow/).
+See [how art. 100d applies](/poradniki/art-100d-zawieszenie-terminow/). Counting from the date you sent your application alone is insufficient.
 
-There is a second reason to file it anyway: a reminder is a **precondition for taking the
-case to an administrative court** ([art. 53 § 2b PPSA](https://lexlege.pl/prawo-o-postepowaniu-przed-sadami-administracyjnymi/art-53/)), and the position before
-the courts is currently more favourable — see the [complaint to the WSA
-template](/wzory/skarga-wsa-przewleklosc/).
-{{< /notatka >}}
+In *podstawa ponaglenia*, give the ground you can support. **Bezczynność** means the applicable deadline, including any new deadline set, passed without resolution. **Przewlekłość** means the case is taking longer than necessary. An early filing before the time under art. 35 or a special rule expires is left unexamined ([art. 37 § 1–3a KPA](https://eli.gov.pl/api/acts/DU/2025/1691/text.pdf)).
 
-A *ponaglenie* is the simplest and most effective step when your case is stuck. You file it
-with the **higher-instance authority**, but **through** the authority handling your case.
+Address the letter to **Szef Urzędu do Spraw Cudzoziemców** and file it through the voivode handling the case ([art. 22 ust. 2](https://eli.gov.pl/api/acts/DU/2025/1079/text/U/D20251079Lj.pdf), [art. 37 § 3 KPA](https://eli.gov.pl/api/acts/DU/2025/1691/text.pdf)). Copy the case reference from correspondence. Date the application, requests, responses and notices, and explain specific gaps.
 
-- For a voivode's decision the higher authority is the **Head of the Office for Foreigners**.
-- The authority has 7 days to forward the reminder together with the file.
-- The higher authority decides within 7 days.
+In your copy, enter the town, date, full name and address. Fill in the brackets in Polish. List only documents you enclose, remove unused fields and sign.
 
-## The letter
+{{< wzor key="residence" />}}
 
-{{< wzor >}}
-[CITY], [DATE]
+## How to file
 
-[FULL NAME]
-[CORRESPONDENCE ADDRESS]
-[CASE NUMBER]
-
-Szef Urzędu do Spraw Cudzoziemców
-ul. Taborowa 33, 02-699 Warszawa
-
-za pośrednictwem:
-[NAME OF THE VOIVODESHIP OFFICE]
-[ADDRESS]
-
-PONAGLENIE
-
-Na podstawie art. 37 § 1 pkt 1 i 2 ustawy z dnia 14 czerwca 1960 r. — Kodeks
-postępowania administracyjnego wnoszę ponaglenie w sprawie o sygnaturze
-[CASE NUMBER], prowadzonej przez [AUTHORITY], dotyczącej udzielenia zezwolenia
-na pobyt czasowy.
-
-UZASADNIENIE
-
-Wniosek w niniejszej sprawie złożyłem/złożyłam w dniu [DATE OF APPLICATION].
-Do dnia sporządzenia niniejszego pisma, tj. [DATE], sprawa nie została załatwiona,
-mimo upływu [NUMBER] dni od dnia wszczęcia postępowania.
-
-Zgodnie z art. 112a ust. 1 ustawy z dnia 12 grudnia 2013 r. o cudzoziemcach decyzję
-w sprawie udzielenia zezwolenia na pobyt czasowy wydaje się w terminie 60 dni.
-
-Organ nie zawiadomił mnie o niezałatwieniu sprawy w terminie ani nie wskazał nowego
-terminu jej załatwienia, czym naruszył art. 36 § 1 KPA.
-
-Przewlekłość postępowania powoduje wobec mnie konkretne skutki:
-[DESCRIBE BRIEFLY: cannot take up employment / cannot travel and return /
-no access to benefits / uncertainty for the family]
-
-Wobec powyższego wnoszę jak na wstępie.
-
-[SIGNATURE]
-
-Załączniki:
-1. Potwierdzenie złożenia wniosku z dnia [DATE].
-2. [ANY CORRESPONDENCE WITH THE AUTHORITY]
-{{< /wzor >}}
-
-{{< notatka typ="info" >}}
-Keep the letter itself in Polish — that is the language of the proceedings. The bracketed
-placeholders are the only parts you change.
-{{< /notatka >}}
-
-{{< notatka >}}
-**When the 60 days start.** Not from filing itself. The clock runs from the latest of:
-filing an application free of formal defects (or remedying them), and submitting the
-documents the voivode requested under art. 106f — or the fruitless expiry of the
-deadline set for them
-([art. 112a of the Act on Foreigners](https://lexlege.pl/ustawa-o-cudzoziemcach/art-112a/)).
-Check whether the office asked you for anything before you count the days.
-{{< /notatka >}}
-
-## How to send it
-
-- **ePUAP / e-Doręczenia** — fastest, with an automatic date confirmation.
-- **Registered post with acknowledgement of receipt** — keep the proof of posting.
-- **In person at the office registry** — ask for a date stamp on your copy.
-
-Always keep a copy. Without proof of the filing date it is hard to demonstrate inaction.
+Check the office address in its public information bulletin (BIP). Hand in a signed letter and get a receipt on your copy or send it by registered post with proof of delivery. Online, use the office’s e-Doręczenia address or the service designated for this procedure. Since 01.01.2026 [ePUAP requires a specific legal basis](https://www.gov.pl/web/e-doreczenia/zmiany-w-komunikacji-elektronicznej-od-1-stycznia-2026-roku). Keep a copy and proof of dispatch and receipt ([art. 63 KPA](https://eli.gov.pl/api/acts/DU/2025/1691/text.pdf)).

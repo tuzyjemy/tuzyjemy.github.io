@@ -1,11 +1,27 @@
-{{/* Kopiowalny blok z treścią wzoru pisma.
-     Użycie w treści:
-       {{< wzor >}}
-       Tekst pisma…
-       {{< /wzor >}}                                                */}}
-{{ $id := printf "wzor-%s" (substr (md5 .Inner) 0 8) }}
+{{- /* Named letters share a Polish source. Keep inline content for other pages. */ -}}
+{{- $text := .Inner | plainify | strings.TrimSpace -}}
+{{- $key := .Get "key" -}}
+{{- with $key -}}
+  {{- $parts := slice -}}
+  {{- with index hugo.Data.letters.templates . -}}
+    {{- range . -}}
+      {{- $name := . -}}
+      {{- with index hugo.Data.letters.parts . -}}
+        {{- $parts = $parts | append . -}}
+      {{- else -}}
+        {{- errorf "Missing letter part %q at %s" $name $.Position -}}
+      {{- end -}}
+    {{- end -}}
+  {{- else -}}
+    {{- errorf "Unknown letter %q at %s" $key $.Position -}}
+  {{- end -}}
+  {{- $text = delimit $parts "\n\n" | string -}}
+{{- end -}}
+{{- $id := printf "wzor-%d" .Ordinal -}}
 <div class="template-box">
   <button class="btn btn-sm copy-btn" type="button" data-copy="#{{ $id }}"
-          data-copied-label="{{ i18n "copied" }}">{{ i18n "copy_text" }}</button>
-  <pre id="{{ $id }}">{{ .Inner | plainify | safeHTML }}</pre>
+          data-copied-label="{{ i18n "copied" }}" data-manual="{{ i18n "copy_manual" }}">
+    {{- i18n "copy_text" }}{{ with .Get "label" }} · {{ . }}{{ end -}}
+  </button>
+  <pre id="{{ $id }}" tabindex="0"{{ if $key }} lang="pl" translate="no" class="notranslate"{{ end }}>{{ $text }}</pre>
 </div>

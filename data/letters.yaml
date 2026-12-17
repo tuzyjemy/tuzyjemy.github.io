@@ -1,0 +1,108 @@
+# Each key produces one complete Polish letter. Blank lines separate parts.
+templates:
+  residence: [sender, residence, closing]
+  court: [court, closing]
+  benefit: [sender, certificate, benefit, closing]
+  other: [sender, certificate, other, closing]
+  reminder: [sender, reminder, closing]
+  petition: [petition]
+
+parts:
+  sender: |-
+    [MIEJSCOWOŚĆ], [DATA]
+    [IMIĘ I NAZWISKO]
+    [ADRES DO KORESPONDENCJI]
+  closing: |-
+    Załączniki: [WYKAZ ZAŁĄCZNIKÓW]
+
+    [PODPIS]
+  residence: |-
+    Do Szefa Urzędu do Spraw Cudzoziemców
+    za pośrednictwem [WOJEWODA PROWADZĄCY SPRAWĘ, ADRES URZĘDU]
+
+    PONAGLENIE
+    w sprawie udzielenia zezwolenia na pobyt czasowy
+    Znak sprawy: [SYGNATURA]
+
+    Na podstawie art. 37 Kodeksu postępowania administracyjnego wnoszę ponaglenie z powodu [PODSTAWA PONAGLENIA]. Proszę o zbadanie przebiegu postępowania i wyznaczenie terminu załatwienia sprawy.
+
+    Uzasadnienie
+    Data złożenia wniosku: [DATA]
+    Przebieg sprawy: [DATY I TREŚĆ CZYNNOŚCI ORGANU, WEZWAŃ, ZAWIADOMIEŃ I MOICH ODPOWIEDZI]
+    Uzasadnienie zarzutu: [WŁAŚCIWE TERMINY, OKRESY ZWŁOKI, PRZEPISY I DOWODY]
+  court: |-
+    [MIEJSCOWOŚĆ], [DATA]
+
+    Wojewódzki Sąd Administracyjny w [MIEJSCOWOŚĆ]
+    za pośrednictwem [WOJEWODA PROWADZĄCY SPRAWĘ]
+
+    Strona skarżąca: [IMIĘ I NAZWISKO]
+    Miejsce zamieszkania i adres: [DANE ADRESOWE]
+    PESEL: [NUMER PESEL]
+    Organ: [WOJEWODA, SIEDZIBA I ADRES]
+    Znak sprawy administracyjnej: [SYGNATURA]
+
+    SKARGA NA PRZEWLEKŁE PROWADZENIE POSTĘPOWANIA
+    w sprawie udzielenia zezwolenia na pobyt czasowy
+
+    Na podstawie art. 3 § 2 pkt 8 i art. 149 Prawa o postępowaniu przed sądami administracyjnymi wnoszę o stwierdzenie przewlekłego prowadzenia przez wskazany organ postępowania w mojej sprawie i zobowiązanie go do wydania decyzji w terminie wyznaczonym przez sąd.
+
+    Naruszenie prawa lub interesu prawnego: [ZARZUT I JEGO PODSTAWA]
+
+    Uzasadnienie
+    Wniosek o zezwolenie: [DATA I PRZEDMIOT WNIOSKU]
+    Ponaglenie: [DATA WNIESIENIA, ADRESAT, SPOSÓB WNIESIENIA, DOWÓD I STAN ROZPOZNANIA]
+    Przebieg postępowania: [DATY, CZYNNOŚCI ORGANU I STRONY, AKTUALNY STAN SPRAWY]
+    Przyczyny, dla których postępowanie trwa dłużej, niż jest to niezbędne: [OKRESY, ARGUMENTY PRAWNE I DOWODY]
+  certificate: |-
+    Do [ORGAN DYSPONUJĄCY DANYMI, ADRES URZĘDU]
+
+    WNIOSEK O WYDANIE ZAŚWIADCZENIA
+    Sprawa pobytowa: [RODZAJ ZEZWOLENIA, DATA WNIOSKU I ZNAK SPRAWY]
+
+    Na podstawie art. 217 i 218 Kodeksu postępowania administracyjnego proszę o wydanie zaświadczenia potwierdzającego następujące fakty lub stan prawny wynikające z danych organu: [ZAKRES POTWIERDZENIA].
+  benefit: |-
+    Zaświadczenie jest potrzebne do uzasadnienia wniosku o świadczenie wychowawcze w Zakładzie Ubezpieczeń Społecznych.
+    Podstawa i uzasadnienie potrzeby urzędowego potwierdzenia: [PRZEPIS, UPRAWNIENIE I ZWIĄZEK Z ŻĄDANYMI DANYMI].
+    Proszę o uwzględnienie art. 2 ust. 1 pkt 1 lit. c oraz pkt 5 ustawy o opłacie skarbowej.
+  other: |-
+    Zaświadczenie jest potrzebne w [NAZWA INSTYTUCJI] w celu [CEL].
+    Podstawa i uzasadnienie potrzeby urzędowego potwierdzenia: [PRZEPIS, PRAWO LUB OBOWIĄZEK I ZWIĄZEK Z ŻĄDANYMI DANYMI].
+  reminder: |-
+    Do [WŁAŚCIWY ORGAN WYŻSZEGO STOPNIA]
+    za pośrednictwem [WOJEWODA ROZPATRUJĄCY WNIOSEK O ZAŚWIADCZENIE, ADRES URZĘDU]
+
+    PONAGLENIE Z POWODU BEZCZYNNOŚCI
+    w sprawie wydania zaświadczenia na wniosek
+
+    Na podstawie art. 37 § 1 pkt 1 w związku z art. 217 § 3 Kodeksu postępowania administracyjnego wnoszę o stwierdzenie bezczynności w sprawie wydania zaświadczenia i wyznaczenie terminu rozpatrzenia wniosku.
+
+    Uzasadnienie
+    Znak sprawy pobytowej: [SYGNATURA]
+    Przedmiot wniosku o zaświadczenie: [ŻĄDANE POTWIERDZENIE]
+    Data nadania lub złożenia wniosku o zaświadczenie: [DATA]
+    Data wpływu do organu: [DATA I DOWÓD]
+    Przebieg sprawy o zaświadczenie: [CZYNNOŚCI, KORESPONDENCJA I DATY]
+    Termin załatwienia sprawy: [DATA I SPOSÓB OBLICZENIA]
+    Aktualny stan sprawy i uzasadnienie zarzutu: [FAKTY I DOWODY]
+  petition: |-
+    [MIEJSCOWOŚĆ], [DATA]
+
+    Podmiot wnoszący petycję:
+    [IMIĘ I NAZWISKO LUB NAZWA, MIEJSCE ZAMIESZKANIA LUB SIEDZIBA]
+    Osoba reprezentująca: [IMIĘ I NAZWISKO]
+    Adres do korespondencji: [ADRES]
+    Adres poczty elektronicznej: [E-MAIL]
+
+    Adresat: [NAZWA I ADRES]
+
+    PETYCJA W INTERESIE PUBLICZNYM
+    w sprawie czasu trwania postępowań pobytowych
+
+    Na podstawie art. 2 ustawy o petycjach zwracam się o [KONKRETNE DZIAŁANIE W ZAKRESIE KOMPETENCJI ADRESATA].
+
+    Uzasadnienie
+    [OPIS PROBLEMU, OKRES, ŹRÓDŁA I UDOKUMENTOWANE SKUTKI]
+    [ZWIĄZEK ŻĄDANIA Z PROBLEMEM I SPODZIEWANY EFEKT]
+
+    [PODPIS]

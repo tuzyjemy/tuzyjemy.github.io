@@ -1,8 +1,8 @@
 ---
-title: "Ponaglenie w sprawie wydania zaświadczenia"
-description: "Pismo składane, gdy minął 7-dniowy termin na wydanie zaświadczenia, a urząd milczy. Podstawa: art. 37 § 1 pkt 1 KPA."
+title: "Ponaglenie po złożeniu wniosku o zaświadczenie (KPA)"
+description: "Jak sprawdzić termin i opisać bezczynność wojewody w sprawie odrębnego zaświadczenia."
 date: 2026-08-28
-lastmod: 2026-08-31
+lastmod: 2026-12-17
 instytucje: ["Wojewoda", "Urząd do Spraw Cudzoziemców"]
 lata: ["2026"]
 uwaga_prawna: true
@@ -12,70 +12,24 @@ tematy:
 - Wzory pism
 ---
 
-{{< notatka typ="info" >}}
-Ten wzór dotyczy **postępowania o wydanie zaświadczenia na podstawie art. 217 KPA**
-(termin 7 dni), a nie głównego postępowania o zezwolenie na pobyt ani zaświadczenia
-wydawanego z urzędu przez MOS na podstawie [art. 108, 206 albo 222a ustawy
-o cudzoziemcach](https://eli.gov.pl/eli/DU/2025/1079/ogl). Dla sprawy pobytowej użyj
-[ponaglenia w sprawie bezczynności organu](/wzory/ponaglenie-bezczynnosc/).
-{{< /notatka >}}
+*Sprawdzono 17.12.2026.*
 
-Stosuj ten wariant, gdy minął termin na wydanie zaświadczenia i urząd pozostaje bezczynny.
-Jeżeli urząd wysłał zawiadomienie z art. 36 KPA albo wezwanie do uzupełnienia braków lub
-opłaty — najpierw sprawdź treść tego pisma; od niej zależy, czy podstawą jest bezczynność,
-czy przewlekłe prowadzenie postępowania.
+**Tylko odrębny wniosek z [art. 217 KPA](https://eli.gov.pl/api/acts/DU/2025/1691/text.pdf).** Termin 7 dni nie dotyczy decyzji pobytowej ani zaświadczenia wydawanego z urzędu przez MOS ([art. 108, 206, 222a](https://eli.gov.pl/api/acts/DU/2025/1079/text/U/D20251079Lj.pdf)). Jeśli brakuje dokumentu w MOS, [sprawdź procedurę](/poradniki/zaswiadczenie-w-sprawie-pobytowej/).
 
-{{< wzor >}}
-[IMIĘ I NAZWISKO]
-[ADRES DO KORESPONDENCJI]
-[DATA URODZENIA / PESEL, JEŻELI ZOSTAŁ NADANY]
-[ADRES DO E-DORĘCZEŃ]
+Na odrębne zaświadczenie urząd ma do **7 dni**, bez zbędnej zwłoki. Licz dni kalendarzowe od dnia po wpływie wniosku do właściwego organu (elektronicznie sprawdź datę wystawienia dowodu otrzymania). Gdy termin kończy się w sobotę lub święto ustawowe, przesuń koniec na pierwszy dzień, który nie jest sobotą ani dniem ustawowo wolnym ([art. 57, 61 i 217 § 3 KPA](https://eli.gov.pl/api/acts/DU/2025/1691/text.pdf)).
 
-Do Szefa Urzędu do Spraw Cudzoziemców
-za pośrednictwem Wojewody Pomorskiego
+Na **wezwanie** odpowiedz w podanym terminie. Przy **zawiadomieniu** sprawdź przyczynę i nowy termin. Gdy urząd milczy, przed zarzutem bezczynności sprawdź doręczenie, braki i okresy niewliczane do terminu ([art. 35–37, 64 i 261 KPA](https://eli.gov.pl/api/acts/DU/2025/1691/text.pdf)).
 
-PONAGLENIE Z POWODU BEZCZYNNOŚCI
-w sprawie wydania zaświadczenia
+**Odmowa** wydania zaświadczenia lub potwierdzenia żądanej treści ma formę *postanowienia*. Sprawdź *pouczenie*. Przysługuje **zażalenie** w ciągu **7 dni** od doręczenia postanowienia, a przy ustnym ogłoszeniu stronie od tego ogłoszenia ([art. 141 § 2 i 219 KPA](https://eli.gov.pl/api/acts/DU/2025/1691/text.pdf)). Ponaglenie go nie zastąpi.
 
-Sygnatura sprawy pobytowej: [NUMER SPRAWY]
-Data złożenia wniosku o zaświadczenie: [DATA]
+Wpisz numer sprawy pobytowej, ale daty nadania i wpływu weź z dowodów dotyczących **wniosku o zaświadczenie**. Podaj żądane fakty, przebieg sprawy i obliczenie terminu. Złóż przez wojewodę rozpatrującego ten wniosek. Ustal organ wyższego stopnia dla zaświadczenia w pouczeniu lub w urzędzie. Nie przepisuj go automatycznie ze sprawy pobytowej ([art. 17 i 37 KPA](https://eli.gov.pl/api/acts/DU/2025/1691/text.pdf)).
 
-Na podstawie art. 37 § 1 pkt 1 Kodeksu postępowania administracyjnego wnoszę ponaglenie
-z powodu bezczynności Wojewody Pomorskiego w sprawie wydania zaświadczenia.
+W kopii wpisz miejscowość, datę, imię i nazwisko oraz adres. Zastąp pola w nawiasach własnymi danymi po polsku. Wymień tylko dołączone dokumenty. Usuń zbędne rubryki i podpisz pismo.
 
-W dniu [DATA] złożyłem/złożyłam wniosek o wydanie zaświadczenia potwierdzającego
-[WSKAŻ ŻĄDANE FAKTY]. Wniosek został doręczony organowi w dniu
-[DATA Z DOR LUB POTWIERDZENIA ODBIORU]. Siedmiodniowy termin określony w art. 217 § 3 KPA
-upłynął w dniu [DATA].
+{{< wzor key="reminder" />}}
 
-Do dnia wniesienia niniejszego ponaglenia nie otrzymałem/otrzymałam zaświadczenia,
-postanowienia o odmowie, wezwania do uzupełnienia braków ani zawiadomienia wskazującego
-nowy termin załatwienia sprawy.
+## Jak złożyć pismo
 
-Wnoszę o:
+Sprawdź adres urzędu w jego BIP. Złóż podpisane pismo osobiście z potwierdzeniem na kopii lub wyślij listem poleconym za potwierdzeniem odbioru. Elektronicznie użyj właściwego adresu e-Doręczeń lub usługi wskazanej dla tej sprawy. Od 01.01.2026 [ePUAP wymaga odrębnej podstawy](https://www.gov.pl/web/e-doreczenia/zmiany-w-komunikacji-elektronicznej-od-1-stycznia-2026-roku). Zachowaj kopię oraz dowody wysłania i otrzymania ([art. 63 KPA](https://eli.gov.pl/api/acts/DU/2025/1691/text.pdf)).
 
-1. stwierdzenie, że organ dopuścił się bezczynności;
-2. ustalenie, czy bezczynność miała miejsce z rażącym naruszeniem prawa;
-3. zobowiązanie organu do załatwienia sprawy w wyznaczonym terminie;
-4. zarządzenie wyjaśnienia przyczyn bezczynności oraz podjęcia środków zapobiegających
-   podobnym naruszeniom.
-
-Załączniki:
-1. kopia wniosku o wydanie zaświadczenia;
-2. DOR albo inne potwierdzenie doręczenia wniosku.
-
-Z poważaniem
-[IMIĘ I NAZWISKO]
-{{< /wzor >}}
-
-## Co dalej
-
-Po wniesieniu ponaglenia skargę na bezczynność można złożyć do WSA za pośrednictwem
-wojewody — nie trzeba czekać na rozpatrzenie ponaglenia. Wpis od skargi na bezczynność
-wynosi obecnie 100 zł.
-
-[Poradnik o zaświadczeniach](/poradniki/zaswiadczenie-w-sprawie-pobytowej/) ·
-[Wzór wniosku o zaświadczenie](/wzory/wniosek-o-zaswiadczenie/) ·
-[Wzór skargi do WSA](/wzory/skarga-wsa-przewleklosc/)
-
-*Stan prawny zweryfikowany 28.08.2026.*
+Jeśli bezczynność trwa, sprawdź możliwość skargi do WSA dotyczącej rozpatrzenia **wniosku o zaświadczenie**. Zachowaj dowód ponaglenia w tej sprawie. Żądanie decyzji pobytowej dotyczy innego postępowania ([art. 3 § 2 pkt 8, 53 § 2b, 54 i 149 PPSA](https://eli.gov.pl/api/acts/DU/2026/143/text.pdf)).

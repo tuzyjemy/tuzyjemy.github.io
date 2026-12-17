@@ -1,7 +1,8 @@
 ---
-title: "Skarga do WSA na przewlekłe prowadzenie postępowania"
-description: "Krok po ponagleniu: skarga do wojewódzkiego sądu administracyjnego. Wpis stały 100 zł."
+title: "Skarga do WSA na przewlekłość w sprawie pobytu czasowego"
+description: "Wzór dla osoby, która po wniesieniu ponaglenia nadal czeka na decyzję wojewody i kwestionuje sposób prowadzenia sprawy."
 date: 2026-05-28
+lastmod: 2026-12-17
 instytucje: ["Wojewódzki Sąd Administracyjny"]
 lata: ["2026"]
 uwaga_prawna: true
@@ -11,85 +12,20 @@ tematy:
 - Wzory pism
 ---
 
-{{< notatka typ="info" >}}
-**Art. 100d a droga sądowa.** Formalnie art. 100d ustawy o pomocy obywatelom Ukrainy
-wyłącza do 4 marca 2027 r. środki prawne dotyczące bezczynności i przewlekłości
-([art. 100d](https://lexlege.pl/ukraina/art-100d/)). Sądy administracyjne podchodzą do tego jednak inaczej niż urzędy.
+*Sprawdzono 17.12.2026.*
 
-W maju i czerwcu 2025 r. NSA — w ramach **rozproszonej kontroli konstytucyjności** —
-odmówił zastosowania przepisu przedłużającego zawieszenie terminów (art. 1 pkt 3 ustawy
-z 15 maja 2024 r., Dz.U. 2024 poz. 854) jako niezgodnego z **art. 45 ust. 1 w zw. z
-art. 31 ust. 3 Konstytucji**. Granica to **30 czerwca 2024 r.** — bezczynność po tej
-dacie sąd może ocenić merytorycznie.
+Wzór dla osoby działającej samodzielnie. Dotyczy **przewlekłości** (zbędnej zwłoki), a nie samej bezczynności, odmowy ani zaświadczenia. Najpierw wnieś [ponaglenie](/wzory/ponaglenie-bezczynnosc/) we właściwym trybie w tej samej sprawie. Skargę złóż potem przez wojewodę do WSA właściwego co do zasady dla jego siedziby ([art. 13, 53 § 2b i 54 PPSA](https://eli.gov.pl/api/acts/DU/2026/143/text.pdf)).
 
-**Powołaj się w uzasadnieniu na:** wyroki NSA z 19 maja 2025 r. (II OSK 2921/24,
-II OSK 2498/24, II OSK 2737/24, II OSK 2926/24), z 28 maja 2025 r. (II OSK 2945/24),
-z 12 czerwca 2025 r. (II OSK 3096/24) oraz z 26 czerwca 2025 r. (II OSK 2234/24,
-II OSK 2243/24).
+[Art. 100d ust. 1–4](https://eli.gov.pl/api/acts/DU/2026/1293/text/U/D20261293Lj.pdf#page=55) do **04.03.2027** wstrzymuje bieg terminów w wymienionych sprawach u wojewody, w tym o pobyt czasowy. Ogranicza też środki przeciw bezczynności i przewlekłości. Nadal odpowiadaj na wezwania. Sprawdź okres, podstawę pobytu i właściwe prawo UE, zanim oprzesz pismo na upływie terminu.
 
-Składanie skargi **pozostaje uzasadnione**, choć wynik zależy od sądu i składu
-orzekającego. Szerzej: [poradnik o art. 100d](/poradniki/art-100d-zawieszenie-terminow/).
+Zobacz [zasady i wyjątki dotyczące art. 100d](/poradniki/art-100d-zawieszenie-terminow/). Sam czas od wysłania wniosku nie wystarczy do oceny sprawy.
 
-Pamiętaj, że warunkiem skargi jest wcześniejsze [ponaglenie](/wzory/ponaglenie-bezczynnosc/).
-{{< /notatka >}}
+Wpisz miejsce zamieszkania i adres, a gdy nie masz miejsca zamieszkania, adres do doręczeń. Podaj PESEL, jeśli masz obowiązek go posiadać lub masz go mimo braku obowiązku. W pozostałych przypadkach usuń rubrykę. Wskaż strony, sąd, sygnaturę urzędu, naruszenie prawa lub interesu prawnego i daty czynności. Dołącz dowód ponaglenia ([art. 46–47 i 57 PPSA](https://eli.gov.pl/api/acts/DU/2026/143/text.pdf)).
 
-Skargę wnosi się **po wcześniejszym złożeniu ponaglenia** — to warunek jej skuteczności
-([art. 53 § 2b PPSA](https://lexlege.pl/prawo-o-postepowaniu-przed-sadami-administracyjnymi/art-53/)). Wpis stały wynosi 100 zł
-(§ 2 ust. 1 pkt 6 rozporządzenia Rady Ministrów z 16 grudnia 2003 r. —
-zob. [zestawienie wpisów WSA w Warszawie](https://bip.warszawa.wsa.gov.pl/133/wpis-sadowy-zasady-dokonywania-wpisu.html));
-przy trudnej sytuacji materialnej można złożyć wniosek o prawo pomocy.
+W kopii wpisz miejscowość, datę, imię i nazwisko oraz adres. Zastąp pola w nawiasach własnymi danymi po polsku. Wymień tylko dołączone dokumenty. Usuń zbędne rubryki i podpisz pismo.
 
-Sąd, uwzględniając skargę, zobowiązuje organ do wydania aktu w wyznaczonym terminie
-i może wymierzyć organowi grzywnę
-([art. 149 PPSA](https://lexlege.pl/prawo-o-postepowaniu-przed-sadami-administracyjnymi/art-149/)).
+{{< wzor key="court" />}}
 
-{{< wzor >}}
-[MIEJSCOWOŚĆ], [DATA]
+## Jak złożyć pismo
 
-Skarżący: [IMIĘ I NAZWISKO], [ADRES]
-Organ: [NAZWA ORGANU], [ADRES]
-
-Wojewódzki Sąd Administracyjny w [MIASTO]
-za pośrednictwem [NAZWA ORGANU]
-
-SKARGA
-na przewlekłe prowadzenie postępowania
-
-Na podstawie art. 3 § 2 pkt 8 w zw. z art. 149 § 1 ustawy z dnia 30 sierpnia 2002 r.
-— Prawo o postępowaniu przed sądami administracyjnymi wnoszę skargę na przewlekłe
-prowadzenie postępowania przez [NAZWA ORGANU] w sprawie [SYGNATURA].
-
-Wnoszę o:
-1. stwierdzenie, że organ dopuścił się przewlekłego prowadzenia postępowania,
-2. stwierdzenie, że przewlekłość miała miejsce z rażącym naruszeniem prawa,
-3. zobowiązanie organu do wydania decyzji w terminie [np. 30] dni,
-4. wymierzenie organowi grzywny na podstawie art. 149 § 2 p.p.s.a.,
-5. zasądzenie kosztów postępowania.
-
-UZASADNIENIE
-
-Wniosek złożyłem/złożyłam [DATA]. Postępowanie trwa [LICZBA] dni.
-W dniu [DATA] wniosłem/wniosłam ponaglenie, które [zostało uwzględnione / nie zostało
-rozpoznane / zostało uznane za bezzasadne — patrz załącznik nr 2].
-Od tego czasu organ nie podjął żadnych czynności zmierzających do załatwienia sprawy.
-
-[OPISZ SKUTKI PRZEWLEKŁOŚCI DLA CIEBIE I RODZINY]
-
-[PODPIS]
-
-Załączniki:
-1. Potwierdzenie złożenia wniosku.
-2. Ponaglenie wraz z dowodem nadania i ewentualnym rozstrzygnięciem.
-3. Dowód uiszczenia wpisu (100 zł) lub wniosek o prawo pomocy.
-4. Odpis skargi dla organu.
-{{< /wzor >}}
-
-{{< notatka >}}
-**Jeśli sąd oddali skargę.** Uzasadnienie wyroku powstaje wtedy tylko na Twój wniosek,
-złożony **w ciągu 7 dni** od ogłoszenia
-([art. 141 § 2 PPSA](https://lexlege.pl/prawo-o-postepowaniu-przed-sadami-administracyjnymi/art-141/)).
-Bez uzasadnienia nie przygotujesz skargi kasacyjnej do NSA. Przy wyroku korzystnym
-uzasadnienie sporządzane jest z urzędu.
-
-Jak często sądy uwzględniają takie skargi — zob. [nasze zestawienie orzeczeń](/orzeczenia/).
-{{< /notatka >}}
+Po **oddaleniu skargi** złóż w WSA wniosek o sporządzenie uzasadnienia w ciągu **7 dni** od ogłoszenia wyroku. Gdy sąd doręcza odpis sentencji, np. po posiedzeniu niejawnym, licz od jego doręczenia. Sprawdź pouczenie ([art. 140–141 § 2 PPSA](https://eli.gov.pl/api/acts/DU/2026/143/text.pdf)).

@@ -1,7 +1,8 @@
 ---
-title: "Заява аб выдачы даведкі аб вядучай вытворчасці"
-description: "Узор заявы аб даведцы, якая пацвярджае дату падачы заявы, нумар справы і тое, што вытворчасць працягваецца. Тэрмін: 7 дзён."
+title: "Заява на выдачу даведкі па справе аб знаходжанні (art. 217 KPA)"
+description: "Два ўзоры для пацвярджэння звестак са справы. Выберыце паводле мэты і праверце, ці трэба плаціць збор."
 date: 2026-08-28
+lastmod: 2026-12-17
 instytucje: ["Wojewoda"]
 lata: ["2026"]
 uwaga_prawna: true
@@ -11,92 +12,28 @@ tematy:
 - Wzory pism
 ---
 
-{{< notatka typ="info" >}}
-Даведка пацвярджае факты, вядомыя ўжонду з ягоных дадзеных. **Яна не стварае падставы
-легальнага знаходжання** і не замяняе візу, карту побыту або штамп. Падрабязней:
-[інструкцыя аб даведках](/poradniki/zaswiadczenie-w-sprawie-pobytowej/).
+*Праверана 17.12.2026.*
 
-**Тэкст ліста пакінуты па-польску** — яго падаюць у польскую ўстанову. Перакладзены толькі
-палі ў дужках, якія трэба запоўніць.
-{{< /notatka >}}
+**Толькі для асобнай заявы паводле [art. 217 KPA](https://eli.gov.pl/api/acts/DU/2025/1691/text.pdf).** Тэрмін 7 дзён не датычыцца рашэння аб знаходжанні ці даведкі, якую ваявода выдае праз MOS без запыту ([art. 108, 206, 222a](https://eli.gov.pl/api/acts/DU/2025/1079/text/U/D20251079Lj.pdf)). Калі дакумента няма ў MOS, [праверце парадак дзеянняў](/poradniki/zaswiadczenie-w-sprawie-pobytowej/).
 
-## Як адправіць праз e-Doręczenia
+Калі трэба пацвердзіць звесткі са справы, напрыклад ці працягваецца разгляд, звярніцеся ў орган, які мае гэтыя звесткі. Назавіце норму, якая патрабуе даведкі, або абгрунтуйце *interes prawny* — сувязь пацвярджэння з канкрэтным правам ці абавязкам ([art. 217–218 KPA](https://eli.gov.pl/api/acts/DU/2025/1691/text.pdf)). Адной просьбы банка можа быць недастаткова.
 
-1. Адкрыйце новае паведамленне ў e-Doręczenia і абярыце **Pomorski Urząd Wojewódzki w Gdańsku** (`AE:PL-69276-68927-JEAHF-27`).
-2. У тэме запішыце: `Wniosek o wydanie zaświadczenia – sygn. [НОМЕР ДЕЛА]`.
-3. Калі сістэма паказвае асобнае поле "numer sprawy", упішыце туды тую ж сігнатуру.
-4. Устаўце тэкст ніжэй у цела паведамлення, абярыце патрэбны варыянт аплаты і запоўніце палі ў дужках.
-5. Абярыце **«Podpisz treść i wyślij»**. Захавайце доказ адпраўкі і атрымання.
+Пазначце від дазволу, дату заявы, нумар справы, патрэбныя факты і мэту. Калі мэта незразумелая, спытайце атрымальніка пра фармулёўку, падставу і прымальныя дакументы. Перад аплатай праверце выключэнні, ільготы і рахунак адпаведнай гміны. Стаўка **17 zł** датычыцца катэгорыі «іншыя даведкі» ([art. 2, 12 і дадатак, cz. II ust. 21](https://eli.gov.pl/api/acts/DU/2026/1395/text.pdf)).
 
-## Асноўны ўзор
+У копіі пазначце населены пункт, дату, імя, прозвішча і адрас. Запоўніце палі ў дужках па-польску. Пералічыце толькі далучаныя дакументы, выдаліце лішнія радкі і падпішыце ліст.
 
-{{< wzor >}}
-[ІМЯ І ПРОЗВІШЧА]
-[АДРАС ДЛЯ КАРЭСПАНДЭНЦЫІ]
-[ДАТА НАРАДЖЭННЯ]
-[PESEL — КАЛІ ПРЫСВОЕНЫ]
-[АДРАС ДЛЯ E-DORĘCZENIA]
+## A · Толькі для абгрунтавання заявы на дапамогу świadczenie wychowawcze ў ZUS
 
-Pomorski Urząd Wojewódzki w Gdańsku
-Wydział Spraw Cudzoziemców
+{{< wzor key="benefit" label="A" />}}
 
-WNIOSEK O WYDANIE ZAŠWIADCZENIA O TOCZĄCYM SIĘ POSTĘPOWANIU
+## B · Іншая мэта, напрыклад для банка
 
-Sygnatura sprawy: [НУМЕР СПРАВЫ]
+{{< wzor key="other" label="B" />}}
 
-Na podstawie art. 217 § 1 i § 2 pkt 2 oraz art. 218 § 1 Kodeksu postępowania
-administracyjnego wnoszę o wydanie zaświadczenia potwierdzającego następujące факты
-wynikające z danych znajdujących się w posiadaniu organu:
+## Як падаць
 
-- data złożenia mojego wniosku пра udzielenie zezwolenia на няшчасце [ВІД ДАЗВОЛУ];
-- sygnaturę prowadzonej sprawy;
-- што на dzień wydania zaświadczenia postępowanie pozostaje w toku.
+Праверце адрас установы ў яе бюлетэні BIP. Падайце падпісаны ліст асабіста з адзнакай на копіі ці дашліце заказным лістом з паведамленнем пра ўручэнне. Анлайн скарыстайцеся адрасам e-Doręczenia або сэрвісам для гэтай працэдуры. З 01.01.2026 для [ePUAP патрэбная асобная прававая падстава](https://www.gov.pl/web/e-doreczenia/zmiany-w-komunikacji-elektronicznej-od-1-stycznia-2026-roku). Захавайце копію і пацвярджэнні адпраўкі і атрымання ([art. 63 KPA](https://eli.gov.pl/api/acts/DU/2025/1691/text.pdf)).
 
-[УСТАЎЦЕ ТУТ ВАРЫЯНТ A АБО ВАРЫЯНТ B]
+На патрабаванне (**wezwanie**) адкажыце ў пазначаны тэрмін. У паведамленні (**zawiadomienie**) праверце прычыну і новы тэрмін. Калі орган маўчыць, перш чым заяўляць пра бяздзейнасць, праверце ўручэнне, недахопы і перыяды, якія не залічваюцца ў тэрмін ([art. 35–37, 64 і 261 KPA](https://eli.gov.pl/api/acts/DU/2025/1691/text.pdf)).
 
-Prosze o doręczenie zaświadczenia elektronicznie на мой адрас у e-Doręczeń:
-[АДРАС ДЛЯ E-DORĘCZENIA].
-
-Z poważaniem
-[ІМЯ І ПРОЗВІШЧА]
-{{< /wzor >}}
-
-## Варыянт A - ZUS або выхаваўчы дапаможнік
-
-{{< wzor >}}
-Zaświadczenie jest mi niezbedne do przedłożenia w Zakładzie Ubezpieczeń Społecznych
-w postępowaniu dotyczącym świadczenia wychowawczego.
-
-Wydanie zaświadczenia ў тым celu не podleга opłacie skarbowej на podstawie art. 2 ust. 1
-pkt 1 lit. c oraz pkt 5 ustawy z dnia 16 Лістапада 2006 r. o opłacie skarbowej.
-
-Załącznik, jeżeli jest dostępny: kopia wezwania lub informacji z ZUS potwierdzającej cel
-uzyskania zaświadczenia.
-{{< /wzor >}}
-
-## Варыянт B - банк, прапіска ці іншая мэта
-
-{{< wzor >}}
-Zaświadczenie jest mi potrzebne do przedłożenia w [НАЗВА УСТАНОВЫ] w celu
-[Кароткі АПІСАННЕ СПРАВЫ].
-
-W załączeniu przekazuję potwierdzenie uiszczenia opłaty skarbowej w wysokości 17 zł
-za wydanie zaświadczenia.
-
-Załącznik: potwierdzenie uiszczenia opłaty skarbowej 17 зл.
-{{< /wzor >}}
-
-{{< notatka >}}
-Пры варыянце B **перад аплатай** праверце, ці не дзейнічае для вашай мэты ўстаноўленае
-законам выключэнне ці вызваленне ад пошліны.
-{{< /notatka >}}
-
-## Калі прайшло 7 дзён
-
-Калі ўжонд не выдаў даведку або пастанову аб адмове, не выклікаў для ліквідацыі
-недахопаў і не апавясціў аб новым тэрміне — падайце панагленне.
-
-[Узор падагрэву па даведцы](/wzory/ponaglenie-zaswiadczenie/) ·
-[Інструкцыя аб даведках](/poradniki/zaswiadczenie-w-sprawie-pobytowej/)
-
-*Прававы стан правераны 28.08.2026.*
+**Адмову** выдаць даведку ці пацвердзіць запытаныя звесткі афармляюць як *postanowienie*. Прачытайце парадак абскарджання (*pouczenie*). На **zażalenie** ёсць **7 дзён** ад уручэння пастановы, а пры вусным абвяшчэнні баку — ад абвяшчэння ([art. 141 § 2 і 219 KPA](https://eli.gov.pl/api/acts/DU/2025/1691/text.pdf)). Ponaglenie яго не заменіць.

@@ -1,8 +1,8 @@
 ---
-title: "Wniosek o wydanie zaświadczenia o toczącym się postępowaniu"
-description: "Wzór wniosku o zaświadczenie potwierdzające datę złożenia wniosku, sygnaturę sprawy i to, że postępowanie jest w toku. Termin: 7 dni."
+title: "Wniosek o zaświadczenie w sprawie pobytowej (art. 217 KPA)"
+description: "Dwa wzory do potwierdzenia danych z akt. Wybierz według celu dokumentu i sprawdź opłatę."
 date: 2026-08-28
-lastmod: 2026-08-31
+lastmod: 2026-12-17
 instytucje: ["Wojewoda"]
 lata: ["2026"]
 uwaga_prawna: true
@@ -12,92 +12,28 @@ tematy:
 - Wzory pism
 ---
 
-{{< notatka typ="info" >}}
-Ten wzór dotyczy zaświadczenia wydawanego na wniosek na podstawie art. 217 KPA.
-Nie służy do uzyskania nowego, bezpłatnego zaświadczenia z [art. 108, 206 albo 222a
-ustawy o cudzoziemcach](https://eli.gov.pl/eli/DU/2025/1079/ogl), które wojewoda wydaje z urzędu przez MOS po spełnieniu
-ustawowych warunków. Zaświadczenie na podstawie KPA potwierdza fakty znane urzędowi
-z jego danych i samo nie tworzy podstawy legalnego pobytu. Szerzej:
-[poradnik o zaświadczeniach](/poradniki/zaswiadczenie-w-sprawie-pobytowej/).
-{{< /notatka >}}
+*Sprawdzono 17.12.2026.*
 
-## Jak wysłać przez e-Doręczenia
+**Tylko odrębny wniosek z [art. 217 KPA](https://eli.gov.pl/api/acts/DU/2025/1691/text.pdf).** Termin 7 dni nie dotyczy decyzji pobytowej ani zaświadczenia wydawanego z urzędu przez MOS ([art. 108, 206, 222a](https://eli.gov.pl/api/acts/DU/2025/1079/text/U/D20251079Lj.pdf)). Jeśli brakuje dokumentu w MOS, [sprawdź procedurę](/poradniki/zaswiadczenie-w-sprawie-pobytowej/).
 
-1. Otwórz nową wiadomość w e-Doręczeniach i wybierz **Pomorski Urząd Wojewódzki w Gdańsku** (`AE:PL-69276-68927-JEAHF-27`).
-2. W temacie wpisz: `Wniosek o wydanie zaświadczenia – sygn. [NUMER SPRAWY]`.
-3. Jeżeli system pokazuje osobne pole „numer sprawy", wpisz w nim tę samą sygnaturę.
-4. Wklej poniższy tekst do treści wiadomości, wybierz właściwy wariant opłaty i uzupełnij pola w nawiasach.
-5. Wybierz **„Podpisz treść i wyślij"**. Zachowaj dowód wysłania i dowód otrzymania.
+Jeśli potrzebujesz potwierdzenia z akt, np. czy sprawa jest w toku, zwróć się do organu, który ma te dane. Wskaż przepis wymagający zaświadczenia lub wykaż interes prawny, czyli związek konkretnego prawa lub obowiązku z żądanym potwierdzeniem ([art. 217–218 KPA](https://eli.gov.pl/api/acts/DU/2025/1691/text.pdf)). Samo życzenie banku może nie wystarczyć.
 
-## Wzór podstawowy
+Wpisz rodzaj zezwolenia, datę wniosku, znak sprawy, żądane fakty i cel. Jeśli cel jest niejasny, zapytaj odbiorcę o dokładną treść, podstawę i akceptowane dokumenty. Przed zapłatą sprawdź wyłączenia, zwolnienia i konto właściwej gminy. Stawka **17 zł** dotyczy „pozostałych zaświadczeń” ([art. 2, 12 i załącznik, cz. II ust. 21](https://eli.gov.pl/api/acts/DU/2026/1395/text.pdf)).
 
-{{< wzor >}}
-[IMIĘ I NAZWISKO]
-[ADRES DO KORESPONDENCJI]
-[DATA URODZENIA]
-[PESEL – JEŻELI ZOSTAŁ NADANY]
-[ADRES DO E-DORĘCZEŃ]
+W kopii wpisz miejscowość, datę, imię i nazwisko oraz adres. Zastąp pola w nawiasach własnymi danymi po polsku. Wymień tylko dołączone dokumenty. Usuń zbędne rubryki i podpisz pismo.
 
-Pomorski Urząd Wojewódzki w Gdańsku
-Wydział Spraw Cudzoziemców
+## A · Tylko do uzasadnienia wniosku o świadczenie wychowawcze w ZUS
 
-WNIOSEK O WYDANIE ZAŚWIADCZENIA O TOCZĄCYM SIĘ POSTĘPOWANIU
+{{< wzor key="benefit" label="A" />}}
 
-Sygnatura sprawy: [NUMER SPRAWY]
+## B · Inny cel, np. dla banku
 
-Na podstawie art. 217 § 1 i § 2 pkt 2 oraz art. 218 § 1 Kodeksu postępowania
-administracyjnego wnoszę o wydanie zaświadczenia potwierdzającego następujące fakty
-wynikające z danych znajdujących się w posiadaniu organu:
+{{< wzor key="other" label="B" />}}
 
-- datę złożenia mojego wniosku o udzielenie zezwolenia na pobyt [RODZAJ ZEZWOLENIA];
-- sygnaturę prowadzonej sprawy;
-- fakt, że na dzień wydania zaświadczenia postępowanie pozostaje w toku.
+## Jak złożyć pismo
 
-[WKLEJ W TYM MIEJSCU WARIANT A ALBO WARIANT B]
+Sprawdź adres urzędu w jego BIP. Złóż podpisane pismo osobiście z potwierdzeniem na kopii lub wyślij listem poleconym za potwierdzeniem odbioru. Elektronicznie użyj właściwego adresu e-Doręczeń lub usługi wskazanej dla tej sprawy. Od 01.01.2026 [ePUAP wymaga odrębnej podstawy](https://www.gov.pl/web/e-doreczenia/zmiany-w-komunikacji-elektronicznej-od-1-stycznia-2026-roku). Zachowaj kopię oraz dowody wysłania i otrzymania ([art. 63 KPA](https://eli.gov.pl/api/acts/DU/2025/1691/text.pdf)).
 
-Proszę o doręczenie zaświadczenia elektronicznie na mój adres do e-Doręczeń:
-[ADRES DO E-DORĘCZEŃ].
+Na **wezwanie** odpowiedz w podanym terminie. Przy **zawiadomieniu** sprawdź przyczynę i nowy termin. Gdy urząd milczy, przed zarzutem bezczynności sprawdź doręczenie, braki i okresy niewliczane do terminu ([art. 35–37, 64 i 261 KPA](https://eli.gov.pl/api/acts/DU/2025/1691/text.pdf)).
 
-Z poważaniem
-[IMIĘ I NAZWISKO]
-{{< /wzor >}}
-
-## Wariant A — ZUS lub świadczenie wychowawcze
-
-{{< wzor >}}
-Zaświadczenie jest mi niezbędne do przedłożenia w Zakładzie Ubezpieczeń Społecznych
-w postępowaniu dotyczącym świadczenia wychowawczego.
-
-Wydanie zaświadczenia w tym celu nie podlega opłacie skarbowej na podstawie art. 2 ust. 1
-pkt 1 lit. c oraz pkt 5 ustawy z dnia 16 listopada 2006 r. o opłacie skarbowej.
-
-Załącznik, jeżeli jest dostępny: kopia wezwania lub informacji z ZUS potwierdzającej cel
-uzyskania zaświadczenia.
-{{< /wzor >}}
-
-## Wariant B — bank, meldunek lub inny cel
-
-{{< wzor >}}
-Zaświadczenie jest mi potrzebne do przedłożenia w [NAZWA INSTYTUCJI] w celu
-[KRÓTKI OPIS SPRAWY].
-
-W załączeniu przekazuję potwierdzenie uiszczenia opłaty skarbowej w wysokości 17 zł
-za wydanie zaświadczenia.
-
-Załącznik: potwierdzenie uiszczenia opłaty skarbowej 17 zł.
-{{< /wzor >}}
-
-{{< notatka >}}
-Przy wariancie B **przed zapłatą** sprawdź, czy ze względu na cel dokumentu nie zachodzi
-ustawowe wyłączenie albo zwolnienie z opłaty.
-{{< /notatka >}}
-
-## Gdy minie 7 dni
-
-Jeżeli urząd nie wydał zaświadczenia ani postanowienia o odmowie, nie wezwał do
-uzupełnienia braków i nie zawiadomił o nowym terminie — złóż ponaglenie.
-
-[Wzór ponaglenia w sprawie zaświadczenia](/wzory/ponaglenie-zaswiadczenie/) ·
-[Poradnik o zaświadczeniach](/poradniki/zaswiadczenie-w-sprawie-pobytowej/)
-
-*Stan prawny zweryfikowany 28.08.2026.*
+**Odmowa** wydania zaświadczenia lub potwierdzenia żądanej treści ma formę *postanowienia*. Sprawdź *pouczenie*. Przysługuje **zażalenie** w ciągu **7 dni** od doręczenia postanowienia, a przy ustnym ogłoszeniu stronie od tego ogłoszenia ([art. 141 § 2 i 219 KPA](https://eli.gov.pl/api/acts/DU/2025/1691/text.pdf)). Ponaglenie go nie zastąpi.

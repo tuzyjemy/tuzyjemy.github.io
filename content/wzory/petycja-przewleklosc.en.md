@@ -1,57 +1,28 @@
 ---
-title: "Petition to restore chronicity protection"
-description: "Sample of a collective petition to the Sejm or an administrative body. Basis: Petitions Act."
+title: "Petition about the length of residence proceedings"
+description: "How to propose a change in the public interest, alone or as a group, and protect personal data."
 date: 2026-06-10
+lastmod: 2026-12-17
 instytucje: ["Sejm RP", "Wojewoda"]
 lata: ["2026"]
 wzor: true
 autor: "Zespół Tu Żyjemy"
+uwaga_prawna: true
 tematy:
 - Wzory pism
 - Petycje
 ---
 
-Anyone can submit a petition - an individual, an informal group, an organization - too
-a person without Polish citizenship ([Article 2 of the Petitions Act](https://lexlege.pl/petycje/art-2/)).
-The recipient has 3 months to consider; in the event of obstacles beyond its control, it may
-extend this deadline, but not more than by another 3 months
-([Article 10 of the Petitions Act](https://lexlege.pl/petycje/art-10/)).
+*Reviewed on 17.12.2026.*
 
-{{< wzor >}}
-[LOCATION], [DATE]
+Use this petition to propose a change in the public interest. Choose a body with power to act. For your own temporary residence case, check the [ponaglenie](/wzory/ponaglenie-bezczynnosc/). A petition does not replace an appeal or pause its deadline.
 
-Petitioner:
-[GROUP NAME / NAME]
-[CORRESPONDENCE ADDRESS]
-[EMAIL ADDRESS]
+For **each petitioner**, give the full name and place of residence or organisation name and registered office. Add a correspondence address. For a group repeat the entry and name its representative. Delete that line if acting alone. Support alone does not make someone a petitioner. Name the recipient, request and verifiable facts. Complete the brackets in Polish.
 
-Addressee:
-[SEJM OF THE REPUBLIC OF POLAND - Committee on Petitions /
-NAME OF THE AUTHORITY]
+The body publishes a scan and the filing date. Publishing the petitioner’s full name or organisation name requires consent. The template gives none. Leave identifying details out of the reasons ([art. 4 and 8 of the Petitions Act](https://eli.gov.pl/api/acts/DU/2018/870/text.html)).
 
-PETITION
+{{< wzor key="petition" />}}
 
-Pursuant to Art. 2 of the Act of 11 July 2014 on petitions, we are submitting a petition
-in the public interest o [DESCRIBE THE REQUEST IN ONE SENTENCE].
+## How to file
 
-JUSTIFICATION
-
-1. Facts.
-[NUMBERS: how many people are affected, how long the proceedings last, in which voivodeships.
-Provide data source.]
-
-2. The effects of the current state.
-[Loss of job, interrupted education, separation of families, inability to leave.]
-
-3. Proposed solution.
-[A specific provision to be changed or a specific organizational action.]
-
-We consent to the disclosure of the entity's data on the recipient's website
-the petitioner. [OR: We do not consent - then delete this sentence and enter an objection.]
-
-[SIGNATURE / SIGNATURES]
-
-Attachments:
-1. Summary of data on case processing time.
-2. List of supporting signatures [IF ANY].
-{{< /wzor >}}
+On paper the petitioner signs, or the representative for a group or organisation. Online include the petitioner’s email. A qualified signature is optional. Missing identification or required address details mean the petition is left unexamined. If the recipient or subject is missing, the body must request corrections within 30 days of filing. You have 14 days to comply or the petition will not be considered ([art. 4 and 7](https://eli.gov.pl/api/acts/DU/2018/870/text.html)).

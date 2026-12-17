@@ -1,8 +1,8 @@
 ---
-title: "Заявление о выдаче справки о рассматриваемом деле"
-description: "Образец заявления о справке, подтверждающей дату подачи заявления, номер дела и то, что его рассмотрение продолжается. Срок: 7 дней."
+title: "Заявление о выдаче справки по делу о пребывании (art. 217 KPA)"
+description: "Два образца для подтверждения сведений из дела. Выберите по цели и проверьте, нужна ли пошлина."
 date: 2026-08-28
-lastmod: 2026-08-31
+lastmod: 2026-12-17
 instytucje: ["Wojewoda"]
 lata: ["2026"]
 uwaga_prawna: true
@@ -12,96 +12,28 @@ tematy:
 - Wzory pism
 ---
 
-{{< notatka typ="info" >}}
-Этот образец относится к справке, выдаваемой по заявлению на основании art. 217 KPA.
-Он не предназначен для получения новой бесплатной справки по [art. 108, 206 или 222a
-Закона об иностранцах](https://eli.gov.pl/eli/DU/2025/1079/ogl): после выполнения установленных законом условий воевода выдаёт
-её автоматически через MOS. Справка по KPA подтверждает известные ужонду факты
-и сама не создаёт основания легального пребывания. Подробнее:
-[инструкция о справках](/poradniki/zaswiadczenie-w-sprawie-pobytowej/).
+*Проверено 17.12.2026.*
 
-**Текст письма оставлен по-польски** — его подают в польское учреждение. Переведены только
-поля в скобках, которые нужно заполнить.
-{{< /notatka >}}
+**Только для отдельного заявления по [art. 217 KPA](https://eli.gov.pl/api/acts/DU/2025/1691/text.pdf).** Срок 7 дней не относится к решению о пребывании или справке, которую воевода выдаёт через MOS без запроса ([art. 108, 206, 222a](https://eli.gov.pl/api/acts/DU/2025/1079/text/U/D20251079Lj.pdf)). Если документа нет в MOS, [проверьте порядок действий](/poradniki/zaswiadczenie-w-sprawie-pobytowej/).
 
-## Как отправить через e-Doręczenia
+Если нужно подтвердить сведения из дела, например что оно ещё рассматривается, обратитесь в орган, у которого есть данные. Укажите норму, требующую справку, либо обоснуйте *interes prawny* — связь подтверждения с конкретным правом или обязанностью ([art. 217–218 KPA](https://eli.gov.pl/api/acts/DU/2025/1691/text.pdf)). Одной просьбы банка может быть недостаточно.
 
-1. Откройте новое сообщение в e-Doręczenia и выберите **Pomorski Urząd Wojewódzki w Gdańsku** (`AE:PL-69276-68927-JEAHF-27`).
-2. В теме укажите: `Wniosek o wydanie zaświadczenia – sygn. [НОМЕР ДЕЛА]`.
-3. Если система показывает отдельное поле «numer sprawy», впишите туда ту же сигнатуру.
-4. Вставьте текст ниже в тело сообщения, выберите нужный вариант оплаты и заполните поля в скобках.
-5. Выберите **«Podpisz treść i wyślij»**. Сохраните доказательство отправки и получения.
+Укажите вид разрешения, дату заявления, номер дела, нужные факты и цель. Если цель неясна, спросите получателя о точной формулировке, основании и допустимых документах. До оплаты проверьте исключения, льготы и счёт нужной гмины. Ставка **17 zł** относится к категории «прочие справки» ([art. 2, 12 и приложение, cz. II ust. 21](https://eli.gov.pl/api/acts/DU/2026/1395/text.pdf)).
 
-## Основной образец
+В копии укажите город, дату, имя, фамилию и адрес. Заполните поля в скобках по-польски. Перечислите только фактические приложения, удалите лишние строки и подпишите письмо.
 
-{{< wzor >}}
-[ИМЯ И ФАМИЛИЯ]
-[АДРЕС ДЛЯ КОРРЕСПОНДЕНЦИИ]
-[ДАТА РОЖДЕНИЯ]
-[PESEL — ЕСЛИ ПРИСВОЕН]
-[АДРЕС ДЛЯ E-DORĘCZENIA]
+## A · Только для обоснования заявления на пособие świadczenie wychowawcze в ZUS
 
-Pomorski Urząd Wojewódzki w Gdańsku
-Wydział Spraw Cudzoziemców
+{{< wzor key="benefit" label="A" />}}
 
-WNIOSEK O WYDANIE ZAŚWIADCZENIA O TOCZĄCYM SIĘ POSTĘPOWANIU
+## B · Другая цель, например для банка
 
-Sygnatura sprawy: [НОМЕР ДЕЛА]
+{{< wzor key="other" label="B" />}}
 
-Na podstawie art. 217 § 1 i § 2 pkt 2 oraz art. 218 § 1 Kodeksu postępowania
-administracyjnego wnoszę o wydanie zaświadczenia potwierdzającego następujące fakty
-wynikające z danych znajdujących się w posiadaniu organu:
+## Как подать
 
-- datę złożenia mojego wniosku o udzielenie zezwolenia na pobyt [ВИД РАЗРЕШЕНИЯ];
-- sygnaturę prowadzonej sprawy;
-- fakt, że na dzień wydania zaświadczenia postępowanie pozostaje w toku.
+Проверьте адрес учреждения в его бюллетене BIP. Подайте подписанное письмо лично с отметкой на копии или заказным письмом с уведомлением о вручении. Для электронной подачи используйте адрес e-Doręczenia или сервис для этой процедуры. С 01.01.2026 для [ePUAP нужно отдельное основание](https://www.gov.pl/web/e-doreczenia/zmiany-w-komunikacji-elektronicznej-od-1-stycznia-2026-roku). Сохраните копию и подтверждения отправки и получения ([art. 63 KPA](https://eli.gov.pl/api/acts/DU/2025/1691/text.pdf)).
 
-[ВСТАВЬТЕ ЗДЕСЬ ВАРИАНТ A ИЛИ ВАРИАНТ B]
+На требование (**wezwanie**) ответьте в указанный срок. В уведомлении (**zawiadomienie**) проверьте причину и новый срок. Если орган молчит, прежде чем заявлять о бездействии, проверьте вручение, недочёты и периоды, не входящие в срок ([art. 35–37, 64 и 261 KPA](https://eli.gov.pl/api/acts/DU/2025/1691/text.pdf)).
 
-Proszę o doręczenie zaświadczenia elektronicznie na mój adres do e-Doręczeń:
-[АДРЕС ДЛЯ E-DORĘCZENIA].
-
-Z poważaniem
-[ИМЯ И ФАМИЛИЯ]
-{{< /wzor >}}
-
-## Вариант A — ZUS или воспитательное пособие
-
-{{< wzor >}}
-Zaświadczenie jest mi niezbędne do przedłożenia w Zakładzie Ubezpieczeń Społecznych
-w postępowaniu dotyczącym świadczenia wychowawczego.
-
-Wydanie zaświadczenia w tym celu nie podlega opłacie skarbowej na podstawie art. 2 ust. 1
-pkt 1 lit. c oraz pkt 5 ustawy z dnia 16 listopada 2006 r. o opłacie skarbowej.
-
-Załącznik, jeżeli jest dostępny: kopia wezwania lub informacji z ZUS potwierdzającej cel
-uzyskania zaświadczenia.
-{{< /wzor >}}
-
-## Вариант B — банк, регистрация места жительства или иная цель
-
-{{< wzor >}}
-Zaświadczenie jest mi potrzebne do przedłożenia w [НАЗВАНИЕ УЧРЕЖДЕНИЯ] w celu
-[КРАТКОЕ ОПИСАНИЕ ДЕЛА].
-
-W załączeniu przekazuję potwierdzenie uiszczenia opłaty skarbowej w wysokości 17 zł
-za wydanie zaświadczenia.
-
-Załącznik: potwierdzenie uiszczenia opłaty skarbowej 17 zł.
-{{< /wzor >}}
-
-{{< notatka >}}
-При варианте B **перед оплатой** проверьте, не действует ли для вашей цели установленное
-законом исключение или освобождение от пошлины.
-{{< /notatka >}}
-
-## Если прошло 7 дней
-
-Если ужонд не выдал справку или постановление об отказе, не потребовал устранить
-недостатки и не уведомил о новом сроке, подайте понагление — официальное требование
-устранить бездействие или затягивание рассмотрения дела.
-
-[Образец понагления по справке](/wzory/ponaglenie-zaswiadczenie/) ·
-[Инструкция о справках](/poradniki/zaswiadczenie-w-sprawie-pobytowej/)
-
-*Правовое состояние проверено 28.08.2026.*
+**Отказ** выдать справку или подтвердить запрошенное содержание оформляется как *postanowienie*. Прочтите порядок обжалования (*pouczenie*). На **zażalenie** даётся **7 дней** с вручения постановления, а при устном объявлении стороне — с объявления ([art. 141 § 2 и 219 KPA](https://eli.gov.pl/api/acts/DU/2025/1691/text.pdf)). Ponaglenie его не заменяет.

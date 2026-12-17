@@ -1,57 +1,28 @@
 ---
-title: "Петиція про відновлення захисту від хронізації"
-description: "Sample of a collective appeal to the Seimas or administrative body. Причина: Закон про петиції."
+title: "Петиція щодо тривалості розгляду справ про перебування"
+description: "Як одній людині чи групі запропонувати зміни в суспільних інтересах і захистити персональні дані."
 date: 2026-06-10
+lastmod: 2026-12-17
 instytucje: ["Sejm RP", "Wojewoda"]
 lata: ["2026"]
 wzor: true
 autor: "Zespół Tu Żyjemy"
+uwaga_prawna: true
 tematy:
 - Wzory pism
 - Petycje
 ---
 
-Anyone can submit a petition: an individual, an informal group, an organization.
-a person without Polish citizenship ([Article 2 of the Law on Petitions](https://lexlege.pl/petycje/art-2/)).
-Одержувач має 3 місяці на розгляд; in the event of obstacles beyond his control, he may
-extend this period, but not more than another 3 months.
-([Article 10 of the Petitions Law](https://lexlege.pl/petycje/art-10/)).
+*Перевірено 17.12.2026.*
 
-{{< wzor >}}
-[МІСЦЕ], [ДАТА]
+Петиція пропонує зміну в суспільних інтересах. Виберіть орган, уповноважений виконати вимогу. Для власної справи про тимчасове перебування перевірте [ponaglenie](/wzory/ponaglenie-bezczynnosc/). Петиція не замінює оскарження й не зупиняє його строку.
 
-Заявник:
-[НАЗВА ГРУПИ / НАЗВА]
-[АДРЕСА ДЛЯ ЛИСТУВАННЯ]
-[ЕЛЕКТРОННА АДРЕСА]
+Для **кожного подавача** вкажіть ім’я та прізвище або назву і місце проживання чи місцезнаходження. Додайте поштову адресу. Для групи повторіть рядок і вкажіть представника. Якщо дієте самостійно, вилучіть рядок представника. Підтримка петиції сама собою не робить людину подавачем. Назвіть адресата, вимогу й перевірні факти. Заповніть дужки польською.
 
-Адресат:
-[SEIJM OF THE REPUBLIC OF POLAND - Committee on Petitions /
-НАЗВА ОРГАНУ]
+Орган публікує скан петиції та дату подання. Для публікації імені й прізвища або назви потрібна згода. Зразок її не містить. Не включайте до обґрунтування дані, за якими можна впізнати людей ([art. 4 і 8 ustawy o petycjach](https://eli.gov.pl/api/acts/DU/2018/870/text.html)).
 
-ПЕТИЦІЯ
+{{< wzor key="petition" />}}
 
-Відповідно до ст. 2 of the Law of July 11, 2014 on petitions, we submit an application.
-in the public interest o [DESCRIBE YOUR REQUEST IN ONE SENTENCE].
+## Як подати
 
-ОБҐРУНТУВАННЯ
-
-1. Факти.
-[FIGURES: how many people are affected, how long the proceedings last, in which voivodeships.
-Будь ласка, вкажіть джерело даних.]
-
-2. Наслідки сучасного стану.
-[Loss of work, interruption of education, separation of families, inability to leave.]
-
-3. Пропоноване рішення.
-[A specific provision to be changed or a specific organizational action.]
-
-We agree to the disclosure of the subject’s data on the recipient’s website
-заявник. [OR: We disagree - then delete this sentence and enter an objection.]
-
-[ПІДПИС / ПІДПИСИ]
-
-Додатки:
-1. Summary data on the time frame for consideration of the case.
-2. Список підписів на підтримку [ЯКЩО Є].
-{{< /wzor >}}
+На папері підписується подавач, за групу чи організацію — представник. При електронному поданні додайте e-mail подавача. Кваліфікований підпис необов’язковий. Без даних про подавачів або обов’язкових адресних даних петицію залишать без розгляду. Якщо немає адресата чи предмета, протягом 30 днів від подання орган вимагатиме доповнити текст за 14 днів, інакше петицію не розглянуть ([art. 4 і 7](https://eli.gov.pl/api/acts/DU/2018/870/text.html)).

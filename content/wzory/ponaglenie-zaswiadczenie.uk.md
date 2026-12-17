@@ -1,7 +1,8 @@
 ---
-title: "Нагнічення у справі про видачу довідки"
-description: "Лист, який подають, коли 7-денний термін на видачу довідки минув, а вженд мовчить. Підстава: art. 37 § 1 pkt 1 KPA."
+title: "Ponaglenie в разі затримки довідки за заявою (KPA)"
+description: "Як перевірити строк і описати бездіяльність воєводи за окремим запитом на довідку."
 date: 2026-08-28
+lastmod: 2026-12-17
 instytucje: ["Wojewoda", "Urząd do Spraw Cudzoziemców"]
 lata: ["2026"]
 uwaga_prawna: true
@@ -11,70 +12,24 @@ tematy:
 - Wzory pism
 ---
 
-{{< notatka typ="info" >}}
-Цей зразок стосується **провадження про видачу довідки** (термін 7 днів), а не основної справи
-про дозвіл на перебування. Для справи про перебування використовуйте
-[Понадіння у зв'язку з бездіяльністю органу](/wzory/ponaglenie-bezczynnosc/).
+*Перевірено 17.12.2026.*
 
-**Текст листа залишено польською мовою** — його подають до польської установи. Перекладено тільки
-поля у дужках.
-{{< /notatka >}}
+**Лише для окремої заяви за [art. 217 KPA](https://eli.gov.pl/api/acts/DU/2025/1691/text.pdf).** Строк 7 днів не стосується рішення про перебування чи довідки, яку воєвода видає через MOS без запиту ([art. 108, 206, 222a](https://eli.gov.pl/api/acts/DU/2025/1079/text/U/D20251079Lj.pdf)). Якщо документа немає в MOS, [перевірте порядок дій](/poradniki/zaswiadczenie-w-sprawie-pobytowej/).
 
-Використовуйте цей варіант, коли термін видачу довідки минув, а уженд не діє. Якщо
-уженд надіслав повідомлення art. 36 KPA або виклик для усунення недоліків або оплати
-спершу перевірте текст цього листа; від нього залежить, чи буде підставою бездіяльність чи
-тяганина.
+Довідку за заявою мають видати без зайвої затримки, щонайбільше за **7 днів**. Рахуйте календарні дні з наступного дня після надходження до компетентного органу (онлайн перевірте дату видачі підтвердження отримання). Якщо останній день — субота чи законодавчо встановлений неробочий день, строк спливає найближчого дня, який не є таким ([art. 57, 61 і 217 § 3 KPA](https://eli.gov.pl/api/acts/DU/2025/1691/text.pdf)).
 
-{{< wzor >}}
-[ІМ'Я І ПРІЗВИЩЕ]
-[АДРЕСА ДЛЯ ЛИСТУВАННЯ]
-[ДАТА НАРОДЖЕННЯ / PESEL, ЯКЩО ПРИСВОЄНИЙ]
-[АДРЕСА ДЛЯ E-DORĘCZENIA]
+На вимогу (**wezwanie**) дайте відповідь у зазначений строк. У повідомленні (**zawiadomienie**) перевірте причину й новий строк. Якщо орган мовчить, перш ніж заявляти про бездіяльність, перевірте вручення, недоліки та періоди, які не враховують ([art. 35–37, 64 і 261 KPA](https://eli.gov.pl/api/acts/DU/2025/1691/text.pdf)).
 
-Do Szefa Urzedu do Spraw Cudzoziemców
-za pośrednictwem Wojewody Pomorskiego
+**Відмову** видати довідку або підтвердити запитані відомості оформлюють як *postanowienie*. Прочитайте порядок оскарження (*pouczenie*). На **zażalenie** є **7 днів** від вручення постанови, а в разі усного оголошення стороні — від оголошення ([art. 141 § 2 і 219 KPA](https://eli.gov.pl/api/acts/DU/2025/1691/text.pdf)). Ponaglenie його не замінить.
 
-PONAGLENIE Z POWODU BEZCZYNNOŚCI
-w sprawie wydania zaświadczenia
+Вкажіть номер справи про перебування, але дати відправлення й отримання візьміть із підтверджень щодо **заяви на довідку**. Опишіть запитані факти, перебіг справи й розрахунок строку. Подайте через воєводу, який розглядає цей запит. З’ясуйте орган вищого рівня саме для довідки в роз’ясненні чи установі. Не переносьте адресата автоматично зі справи про перебування ([art. 17 і 37 KPA](https://eli.gov.pl/api/acts/DU/2025/1691/text.pdf)).
 
-Sygnatura sprawy pobytowej: [НОМЕР СПРАВИ]
-Data złożenia wniosku o zaświadczenie: [ДАТА]
+У копії вкажіть населений пункт, дату, ім’я, прізвище й адресу. Заповніть поля в дужках польською. Перелічіть лише додані документи, вилучіть зайві рядки й підпишіть лист.
 
-Na podstawie art. 37 § 1 pkt 1 Kodeksu postępowania administracyjnego wnoszę ponaglenie
-z powodu bezczynności Wojewody Pomorskiego w sprawie wydania zaświadczenia.
+{{< wzor key="reminder" />}}
 
-W dniu [ДАТА] złożyłem/złożyłam wniosek o wydanie zaświadczenia potwierdzającego
-[ВКАЖІТЬ ФАКТИ, ЩО ЗАПИТУЮТЬСЯ]. Wniosek został doręczony organowi w dniu
-[ДАТА З DOR АБО ПІДТВЕРДЖЕННЯ ОТРИМАННЯ]. Siedmiodniowy termin określony w art. 217 § 3
-KPA upłynął w dniu [ДАТА].
+## Як подати
 
-Do dnia wniesienia niniejszego ponaglenia nie otrzymałem/otrzymałam zaświadczenia,
-postanowienia o odmowie, wezwania do uzupełnienia braków ani zawiadomienia wskazującego
-nowy termin załatwienia sprawy.
+Перевірте адресу установи в її бюлетені BIP. Подайте підписаний лист особисто з відміткою на копії або рекомендованим листом із повідомленням про вручення. Онлайн скористайтеся адресою e-Doręczenia або сервісом для цієї процедури. З 01.01.2026 для [ePUAP потрібна окрема правова підстава](https://www.gov.pl/web/e-doreczenia/zmiany-w-komunikacji-elektronicznej-od-1-stycznia-2026-roku). Збережіть копію та підтвердження відправлення й отримання ([art. 63 KPA](https://eli.gov.pl/api/acts/DU/2025/1691/text.pdf)).
 
-Wnosze o:
-
-1. stwierdzenie, że organ dopuścił się bezczynności;
-2. ustalenie, czy bezczynność miała miejsce z rażącym naruszeniem prawa;
-3. zobowiązanie organu do załatwienia sprawy w wyznaczonym terminie;
-4. zarządzenie wyjaśnienia przyczyn bezczynności oraz podjęcia środków zapobiegających
-   Приблизним нарусеніем.
-
-Załączniki:
-1. kopia wniosku o wydanie zaświadczenia;
-2. DOR або inne potwierdzenie doręczenia wniosku.
-
-Z poważaniem
-[ІМ'Я І ПРІЗВИЩЕ]
-{{< /wzor >}}
-
-## Що далі
-
-Після подання наголошення скаргу на бездіяльність можна подати до WSA через воєводу — чекати
-розгляду нагнення не потрібно. Збір за скаргу на бездіяльність зараз складає 100 злотих.
-
-[Інструкція про довідки](/poradniki/zaswiadczenie-w-sprawie-pobytowej/) ·
-[Зразок заяви про довідку](/wzory/wniosek-o-zaswiadczenie/) ·
-[Зразок скарги до WSA](/wzory/skarga-wsa-przewleklosc/)
-
-*Правовий стан перевірено 28.08.2026.*
+Якщо бездіяльність триває, з’ясуйте можливість скарги до WSA саме щодо **заяви на довідку**. Збережіть доказ подання ponaglenie щодо неї. Вимога ухвалити рішення про перебування стосується іншого провадження ([art. 3 § 2 pkt 8, 53 § 2b, 54 і 149 PPSA](https://eli.gov.pl/api/acts/DU/2026/143/text.pdf)).

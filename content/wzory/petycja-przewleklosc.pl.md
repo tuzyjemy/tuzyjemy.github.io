@@ -1,57 +1,28 @@
 ---
-title: "Petycja o przywrócenie ochrony przed przewlekłością"
-description: "Wzór petycji zbiorowej do Sejmu lub organu administracji. Podstawa: ustawa o petycjach."
+title: "Petycja w sprawie czasu trwania postępowań pobytowych"
+description: "Jak jedna osoba lub grupa może zaproponować zmianę w interesie publicznym i zadbać o prywatność."
 date: 2026-06-10
+lastmod: 2026-12-17
 instytucje: ["Sejm RP", "Wojewoda"]
 lata: ["2026"]
 wzor: true
 autor: "Zespół Tu Żyjemy"
+uwaga_prawna: true
 tematy:
 - Wzory pism
 - Petycje
 ---
 
-Petycję może złożyć każdy — osoba fizyczna, grupa nieformalna, organizacja — także
-osoba bez obywatelstwa polskiego ([art. 2 ustawy o petycjach](https://lexlege.pl/petycje/art-2/)).
-Adresat ma 3 miesiące na rozpatrzenie; w razie przeszkód niezależnych od siebie może
-ten termin przedłużyć, ale nie więcej niż o kolejne 3 miesiące
-([art. 10 ustawy o petycjach](https://lexlege.pl/petycje/art-10/)).
+*Sprawdzono 17.12.2026.*
 
-{{< wzor >}}
-[MIEJSCOWOŚĆ], [DATA]
+Petycja służy zmianie w interesie publicznym. Wybierz organ, który może spełnić żądanie. W swojej sprawie o pobyt czasowy sprawdź [ponaglenie](/wzory/ponaglenie-bezczynnosc/). Petycja nie zastępuje odwołania ani nie zatrzymuje jego terminu.
 
-Podmiot wnoszący petycję:
-[NAZWA GRUPY / IMIĘ I NAZWISKO]
-[ADRES DO KORESPONDENCJI]
-[ADRES E-MAIL]
+Wpisz imię i nazwisko lub nazwę oraz miejsce zamieszkania lub siedzibę **każdego wnoszącego** i adres do korespondencji. Dla grupy powtórz rubrykę i wskaż reprezentanta. Osoba działająca sama usuwa wiersz reprezentanta. Popierający nie stają się przez samo poparcie wnoszącymi. Podaj adresata, żądanie i sprawdzalne fakty. Wypełnij nawiasy po polsku.
 
-Adresat:
-[SEJM RZECZYPOSPOLITEJ POLSKIEJ — Komisja do Spraw Petycji /
-NAZWA ORGANU]
+Organ publikuje skan petycji i datę złożenia. Publikacja imienia i nazwiska lub nazwy wymaga zgody, której wzór nie zawiera. Nie wpisuj do uzasadnienia danych identyfikujących ludzi ([art. 4 i 8 ustawy o petycjach](https://eli.gov.pl/api/acts/DU/2018/870/text.html)).
 
-PETYCJA
+{{< wzor key="petition" />}}
 
-Na podstawie art. 2 ustawy z dnia 11 lipca 2014 r. o petycjach wnosimy petycję
-w interesie publicznym o [OPISZ ŻĄDANIE W JEDNYM ZDANIU].
+## Jak złożyć pismo
 
-UZASADNIENIE
-
-1. Stan faktyczny.
-[LICZBY: ilu osób dotyczy, jak długo trwają postępowania, w których województwach.
-Podaj źródło danych.]
-
-2. Skutki obecnego stanu.
-[Utrata pracy, przerwana edukacja, rozdzielenie rodzin, niemożność wyjazdu.]
-
-3. Proponowane rozwiązanie.
-[Konkretny przepis do zmiany albo konkretne działanie organizacyjne.]
-
-Wyrażamy zgodę na ujawnienie na stronie internetowej adresata danych podmiotu
-wnoszącego petycję. [ALBO: Nie wyrażamy zgody — wtedy usuń to zdanie i wpisz sprzeciw.]
-
-[PODPIS / PODPISY]
-
-Załączniki:
-1. Zestawienie danych o czasie rozpatrywania spraw.
-2. Lista podpisów popierających [JEŚLI JEST].
-{{< /wzor >}}
+Na papierze podpisuje się osoba wnosząca, a za grupę lub organizację jej reprezentant. Elektronicznie podaj także e-mail wnoszącego. Podpis kwalifikowany jest fakultatywny. Brak identyfikacji lub wymaganych danych adresowych oznacza pozostawienie bez rozpatrzenia. Przy braku adresata lub przedmiotu organ wzywa w ciągu 30 dni od złożenia do uzupełnienia w 14 dni pod rygorem nierozpatrzenia ([art. 4 i 7](https://eli.gov.pl/api/acts/DU/2018/870/text.html)).

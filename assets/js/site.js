@@ -172,16 +172,34 @@
 
 
   /* ------------------------------------------------- kopiowanie wzoru */
-  document.querySelectorAll("[data-copy]").forEach(function (btn) {
-    btn.addEventListener("click", function () {
-      var target = document.querySelector(btn.getAttribute("data-copy"));
-      if (!target || !navigator.clipboard) return;
-      navigator.clipboard.writeText(target.innerText).then(function () {
-        var old = btn.textContent;
-        btn.textContent = btn.getAttribute("data-copied-label") || "OK";
-        setTimeout(function () { btn.textContent = old; }, 1800);
-      });
+  document.querySelectorAll(".template-box [data-copy]").forEach(function (btn) {
+    var target = document.querySelector(btn.dataset.copy);
+    if (!target) return;
+    var status = document.createElement("span");
+    status.setAttribute("role", "status");
+    btn.after(status);
+    var pending = false;
+    var timer;
+    btn.addEventListener("click", async function () {
+      if (pending) return;
+      pending = true;
+      clearTimeout(timer);
+      status.textContent = "";
+      try {
+        await navigator.clipboard.writeText(target.textContent);
+        status.textContent = btn.dataset.copiedLabel;
+        timer = setTimeout(function () { status.textContent = ""; }, 3000);
+      } catch {
+        status.textContent = btn.dataset.manual;
+        target.focus({ preventScroll: true });
+        var range = document.createRange();
+        range.selectNodeContents(target);
+        var selection = window.getSelection();
+        selection.removeAllRanges();
+        selection.addRange(range);
+      } finally {
+        pending = false;
+      }
     });
   });
-
 })();

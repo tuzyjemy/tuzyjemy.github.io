@@ -1,7 +1,8 @@
 ---
-title: "Application for a certificate of pending proceedings"
-description: "Template application for a certificate confirming the filing date, the case number and that proceedings are pending. Deadline: 7 days."
+title: "Request for a residence case certificate (art. 217 KPA)"
+description: "Two letters to confirm facts on file. Choose by purpose and check whether stamp duty applies."
 date: 2026-08-28
+lastmod: 2026-12-17
 instytucje: ["Wojewoda"]
 lata: ["2026"]
 uwaga_prawna: true
@@ -11,92 +12,28 @@ tematy:
 - Wzory pism
 ---
 
-{{< notatka typ="info" >}}
-A certificate confirms facts already known to the office from its records. **It does not
-create a basis for lawful residence** and does not replace a visa, a residence card or a
-stamp. More: [guide to certificates](/poradniki/zaswiadczenie-w-sprawie-pobytowej/).
+*Reviewed on 17.12.2026.*
 
-**The letter itself is kept in Polish** — it is filed with a Polish authority. Only the
-bracketed fields you need to complete have been translated.
-{{< /notatka >}}
+**Only for a separate request under [art. 217 KPA](https://eli.gov.pl/api/acts/DU/2025/1691/text.pdf).** The 7-day limit does not cover the residence decision or a certificate issued automatically through MOS after verification ([art. 108, 206, 222a](https://eli.gov.pl/api/acts/DU/2025/1079/text/U/D20251079Lj.pdf)). If the MOS certificate is missing, [check the procedure](/poradniki/zaswiadczenie-w-sprawie-pobytowej/).
 
-## How to send it via e-Doręczenia
+To confirm a fact on file, such as whether the case is pending, apply to the authority holding the records. Identify the rule requiring a certificate or show your *interes prawny*, the link between the confirmation and a specific legal right or duty ([art. 217–218 KPA](https://eli.gov.pl/api/acts/DU/2025/1691/text.pdf)). A bank’s request alone may be insufficient.
 
-1. Open a new message in e-Doręczenia and select **Pomorski Urząd Wojewódzki w Gdańsku** (`AE:PL-69276-68927-JEAHF-27`).
-2. In the subject line write: `Wniosek o wydanie zaświadczenia – sygn. [CASE NUMBER]`.
-3. If the system shows a separate "numer sprawy" field, enter the same reference there.
-4. Paste the text below into the body of the message, choose the right fee variant and fill in the bracketed fields.
-5. Choose **"Podpisz treść i wyślij"** (sign the content and send). Keep the proof of sending and the proof of receipt.
+Give the permit type, application date, case reference, facts needed and purpose. If unsure, ask the recipient about wording, legal basis and acceptable documents. Check exclusions, exemptions and the correct municipality’s account before paying. **17 zł** is the rate for “other certificates” ([art. 2, 12 and annex, cz. II ust. 21](https://eli.gov.pl/api/acts/DU/2026/1395/text.pdf)).
 
-## Base template
+In your copy, enter the town, date, full name and address. Fill in the brackets in Polish. List only documents you enclose, remove unused fields and sign.
 
-{{< wzor >}}
-[FULL NAME]
-[CORRESPONDENCE ADDRESS]
-[DATE OF BIRTH]
-[PESEL — IF ASSIGNED]
-[E-DORĘCZENIA ADDRESS]
+## A · Only to support a ZUS child benefit application (świadczenie wychowawcze)
 
-Pomorski Urząd Wojewódzki w Gdańsku
-Wydział Spraw Cudzoziemców
+{{< wzor key="benefit" label="A" />}}
 
-WNIOSEK O WYDANIE ZAŚWIADCZENIA O TOCZĄCYM SIĘ POSTĘPOWANIU
+## B · Another purpose, such as a bank’s request
 
-Sygnatura sprawy: [CASE NUMBER]
+{{< wzor key="other" label="B" />}}
 
-Na podstawie art. 217 § 1 i § 2 pkt 2 oraz art. 218 § 1 Kodeksu postępowania
-administracyjnego wnoszę o wydanie zaświadczenia potwierdzającego następujące fakty
-wynikające z danych znajdujących się w posiadaniu organu:
+## How to file
 
-- datę złożenia mojego wniosku o udzielenie zezwolenia na pobyt [TYPE OF PERMIT];
-- sygnaturę prowadzonej sprawy;
-- fakt, że na dzień wydania zaświadczenia postępowanie pozostaje w toku.
+Check the office address in its public information bulletin (BIP). Hand in a signed letter and get a receipt on your copy or send it by registered post with proof of delivery. Online, use the office’s e-Doręczenia address or the service designated for this procedure. Since 01.01.2026 [ePUAP requires a specific legal basis](https://www.gov.pl/web/e-doreczenia/zmiany-w-komunikacji-elektronicznej-od-1-stycznia-2026-roku). Keep a copy and proof of dispatch and receipt ([art. 63 KPA](https://eli.gov.pl/api/acts/DU/2025/1691/text.pdf)).
 
-[PASTE VARIANT A OR VARIANT B HERE]
+Respond to a request (**wezwanie**) by its deadline. For a notice (**zawiadomienie**), check the reason and new deadline. If the office is silent, check delivery, missing items and periods excluded from the calculation before alleging inaction ([art. 35–37, 64 and 261 KPA](https://eli.gov.pl/api/acts/DU/2025/1691/text.pdf)).
 
-Proszę o doręczenie zaświadczenia elektronicznie na mój adres do e-Doręczeń:
-[E-DORĘCZENIA ADDRESS].
-
-Z poważaniem
-[FULL NAME]
-{{< /wzor >}}
-
-## Variant A — ZUS or child-raising benefit
-
-{{< wzor >}}
-Zaświadczenie jest mi niezbędne do przedłożenia w Zakładzie Ubezpieczeń Społecznych
-w postępowaniu dotyczącym świadczenia wychowawczego.
-
-Wydanie zaświadczenia w tym celu nie podlega opłacie skarbowej na podstawie art. 2 ust. 1
-pkt 1 lit. c oraz pkt 5 ustawy z dnia 16 listopada 2006 r. o opłacie skarbowej.
-
-Załącznik, jeżeli jest dostępny: kopia wezwania lub informacji z ZUS potwierdzającej cel
-uzyskania zaświadczenia.
-{{< /wzor >}}
-
-## Variant B — bank, residence registration or another purpose
-
-{{< wzor >}}
-Zaświadczenie jest mi potrzebne do przedłożenia w [NAME OF INSTITUTION] w celu
-[BRIEF DESCRIPTION OF THE MATTER].
-
-W załączeniu przekazuję potwierdzenie uiszczenia opłaty skarbowej w wysokości 17 zł
-za wydanie zaświadczenia.
-
-Załącznik: potwierdzenie uiszczenia opłaty skarbowej 17 zł.
-{{< /wzor >}}
-
-{{< notatka >}}
-With variant B, **before paying** check whether a statutory exclusion or exemption applies
-given the purpose of the document.
-{{< /notatka >}}
-
-## Once 7 days have passed
-
-If the office has issued neither the certificate nor a refusal decision, has not asked you
-to remedy defects and has given no new date — file a reminder.
-
-[Template: reminder about a certificate](/wzory/ponaglenie-zaswiadczenie/) ·
-[Guide to certificates](/poradniki/zaswiadczenie-w-sprawie-pobytowej/)
-
-*Legal position verified 28.08.2026.*
+A **refusal** to issue the certificate or confirm the requested content takes the form of a *postanowienie* (order). Read the appeal instructions (*pouczenie*). You have **7 days** to file a **zażalenie** from service of the order or, if announced orally to the party, from that announcement ([art. 141 § 2 and 219 KPA](https://eli.gov.pl/api/acts/DU/2025/1691/text.pdf)). A ponaglenie is no substitute.

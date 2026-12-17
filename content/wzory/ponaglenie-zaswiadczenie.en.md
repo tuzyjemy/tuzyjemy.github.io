@@ -1,7 +1,8 @@
 ---
-title: "Reminder (ponaglenie) about issuing a certificate"
-description: "A letter filed when the 7-day deadline for issuing a certificate has passed and the office is silent. Basis: art. 37 § 1 pkt 1 of the Code of Administrative Procedure."
+title: "Ponaglenie for a delayed certificate requested under the KPA"
+description: "Check the deadline and describe the voivode’s failure to deal with a separate certificate request."
 date: 2026-08-28
+lastmod: 2026-12-17
 instytucje: ["Wojewoda", "Urząd do Spraw Cudzoziemców"]
 lata: ["2026"]
 uwaga_prawna: true
@@ -11,71 +12,24 @@ tematy:
 - Wzory pism
 ---
 
-{{< notatka typ="info" >}}
-This template concerns **proceedings to issue a certificate** (the 7-day deadline), not the
-main residence permit case. For the residence case use the
-[reminder about an authority's inactivity](/wzory/ponaglenie-bezczynnosc/).
+*Reviewed on 17.12.2026.*
 
-**The letter itself is kept in Polish** — it is filed with a Polish authority. Only the
-bracketed fields have been translated.
-{{< /notatka >}}
+**Only for a separate request under [art. 217 KPA](https://eli.gov.pl/api/acts/DU/2025/1691/text.pdf).** The 7-day limit does not cover the residence decision or a certificate issued automatically through MOS after verification ([art. 108, 206, 222a](https://eli.gov.pl/api/acts/DU/2025/1079/text/U/D20251079Lj.pdf)). If the MOS certificate is missing, [check the procedure](/poradniki/zaswiadczenie-w-sprawie-pobytowej/).
 
-Use this variant once the deadline for issuing the certificate has passed and the office is
-inactive. If the office sent a notice under art. 36 of the Code, or a request to remedy
-defects or pay a fee, check that letter first — it determines whether the basis is
-inactivity or undue delay.
+The separate certificate is due without undue delay, within **7 days**. Count calendar days starting the day after the competent authority receives the request (online, check the issue date of the proof of receipt). If the last day is a Saturday or statutory day off, move to the next day that is neither ([art. 57, 61 and 217 § 3 KPA](https://eli.gov.pl/api/acts/DU/2025/1691/text.pdf)).
 
-{{< wzor >}}
-[FULL NAME]
-[CORRESPONDENCE ADDRESS]
-[DATE OF BIRTH / PESEL, IF ASSIGNED]
-[E-DORĘCZENIA ADDRESS]
+Respond to a request (**wezwanie**) by its deadline. For a notice (**zawiadomienie**), check the reason and new deadline. If the office is silent, check delivery, missing items and periods excluded from the calculation before alleging inaction ([art. 35–37, 64 and 261 KPA](https://eli.gov.pl/api/acts/DU/2025/1691/text.pdf)).
 
-Do Szefa Urzędu do Spraw Cudzoziemców
-za pośrednictwem Wojewody Pomorskiego
+A **refusal** to issue the certificate or confirm the requested content takes the form of a *postanowienie* (order). Read the appeal instructions (*pouczenie*). You have **7 days** to file a **zażalenie** from service of the order or, if announced orally to the party, from that announcement ([art. 141 § 2 and 219 KPA](https://eli.gov.pl/api/acts/DU/2025/1691/text.pdf)). A ponaglenie is no substitute.
 
-PONAGLENIE Z POWODU BEZCZYNNOŚCI
-w sprawie wydania zaświadczenia
+Give the residence case reference but take the dispatch and receipt dates from the **certificate request** records. List the facts requested, steps taken and deadline calculation. File through the voivode handling that request. Confirm the higher authority for this certificate from the instructions or with the office. Do not assume it is the one handling residence appeals ([art. 17 and 37 KPA](https://eli.gov.pl/api/acts/DU/2025/1691/text.pdf)).
 
-Sygnatura sprawy pobytowej: [CASE NUMBER]
-Data złożenia wniosku o zaświadczenie: [DATE]
+In your copy, enter the town, date, full name and address. Fill in the brackets in Polish. List only documents you enclose, remove unused fields and sign.
 
-Na podstawie art. 37 § 1 pkt 1 Kodeksu postępowania administracyjnego wnoszę ponaglenie
-z powodu bezczynności Wojewody Pomorskiego w sprawie wydania zaświadczenia.
+{{< wzor key="reminder" />}}
 
-W dniu [DATE] złożyłem/złożyłam wniosek o wydanie zaświadczenia potwierdzającego
-[STATE THE FACTS REQUESTED]. Wniosek został doręczony organowi w dniu
-[DATE FROM THE DOR OR DELIVERY CONFIRMATION]. Siedmiodniowy termin określony
-w art. 217 § 3 KPA upłynął w dniu [DATE].
+## How to file
 
-Do dnia wniesienia niniejszego ponaglenia nie otrzymałem/otrzymałam zaświadczenia,
-postanowienia o odmowie, wezwania do uzupełnienia braków ani zawiadomienia wskazującego
-nowy termin załatwienia sprawy.
+Check the office address in its public information bulletin (BIP). Hand in a signed letter and get a receipt on your copy or send it by registered post with proof of delivery. Online, use the office’s e-Doręczenia address or the service designated for this procedure. Since 01.01.2026 [ePUAP requires a specific legal basis](https://www.gov.pl/web/e-doreczenia/zmiany-w-komunikacji-elektronicznej-od-1-stycznia-2026-roku). Keep a copy and proof of dispatch and receipt ([art. 63 KPA](https://eli.gov.pl/api/acts/DU/2025/1691/text.pdf)).
 
-Wnoszę o:
-
-1. stwierdzenie, że organ dopuścił się bezczynności;
-2. ustalenie, czy bezczynność miała miejsce z rażącym naruszeniem prawa;
-3. zobowiązanie organu do załatwienia sprawy w wyznaczonym terminie;
-4. zarządzenie wyjaśnienia przyczyn bezczynności oraz podjęcia środków zapobiegających
-   podobnym naruszeniom.
-
-Załączniki:
-1. kopia wniosku o wydanie zaświadczenia;
-2. DOR albo inne potwierdzenie doręczenia wniosku.
-
-Z poważaniem
-[FULL NAME]
-{{< /wzor >}}
-
-## What comes next
-
-Once the reminder is filed, a complaint about inactivity can be lodged with the WSA through
-the voivode — you do not have to wait for the reminder to be decided. The court fee for an
-inactivity complaint is currently 100 zł.
-
-[Guide to certificates](/poradniki/zaswiadczenie-w-sprawie-pobytowej/) ·
-[Template: application for a certificate](/wzory/wniosek-o-zaswiadczenie/) ·
-[Template: complaint to the WSA](/wzory/skarga-wsa-przewleklosc/)
-
-*Legal position verified 28.08.2026.*
+If inaction continues, check whether you can complain to the WSA about failure to handle the **certificate request**. Keep proof of a ponaglenie for that request. A demand for a residence decision concerns different proceedings ([art. 3 § 2 pkt 8, 53 § 2b, 54 and 149 PPSA](https://eli.gov.pl/api/acts/DU/2026/143/text.pdf)).

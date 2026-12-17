@@ -727,7 +727,9 @@ h1, h2, h3, h4 { letter-spacing: -0.03em; line-height: 1.18; margin: 0; }
   border: 0;
   padding: 0;
 }
-.copy-btn { position: absolute; top: 12px; right: 12px; }
+.template-box pre, .template-box .copy-btn { overflow-wrap: anywhere; }
+.template-box .copy-btn { margin: 0 0 12px; white-space: normal; max-width: 100%; }
+.template-box [role="status"]:not(:empty) { display: block; margin-bottom: 12px; }
 
 /* ------------------------------------------------------------ pagination */
 .pagination { display: flex; gap: 8px; justify-content: center; margin-top: 32px;

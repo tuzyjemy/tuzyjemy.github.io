@@ -1,7 +1,8 @@
 ---
-title: "Заява про видачу довідки про виробництво"
-description: "Зразок заяви про довідку, що підтверджує дату подання заяви, номер справи та те, що провадження триває. Термін: 7 днів."
+title: "Заява про видачу довідки у справі про перебування (art. 217 KPA)"
+description: "Два зразки для підтвердження даних зі справи. Виберіть за метою і перевірте, чи потрібен збір."
 date: 2026-08-28
+lastmod: 2026-12-17
 instytucje: ["Wojewoda"]
 lata: ["2026"]
 uwaga_prawna: true
@@ -11,92 +12,28 @@ tematy:
 - Wzory pism
 ---
 
-{{< notatka typ="info" >}}
-Довідка підтверджує факти, відомі вженду з його даних. **Вона не створює підстави
-легального перебування** та не замінює візу, карту побуту або штамп. Докладніше:
-[Інструкція про довідки](/poradniki/zaswiadczenie-w-sprawie-pobytowej/).
+*Перевірено 17.12.2026.*
 
-**Текст листа залишено польською мовою** — його подають до польської установи. Перекладено тільки
-поля у дужках, які потрібно заповнити.
-{{< /notatka >}}
+**Лише для окремої заяви за [art. 217 KPA](https://eli.gov.pl/api/acts/DU/2025/1691/text.pdf).** Строк 7 днів не стосується рішення про перебування чи довідки, яку воєвода видає через MOS без запиту ([art. 108, 206, 222a](https://eli.gov.pl/api/acts/DU/2025/1079/text/U/D20251079Lj.pdf)). Якщо документа немає в MOS, [перевірте порядок дій](/poradniki/zaswiadczenie-w-sprawie-pobytowej/).
 
-## Як відправити через e-Doręczenia
+Якщо потрібні дані зі справи, наприклад чи триває розгляд, зверніться до органу, який має ці дані. Вкажіть норму, що вимагає довідки, або обґрунтуйте *interes prawny* — зв’язок підтвердження з конкретним правом чи обов’язком ([art. 217–218 KPA](https://eli.gov.pl/api/acts/DU/2025/1691/text.pdf)). Самого прохання банку може бути замало.
 
-1. Відкрийте нове повідомлення у e-Doręczenia та виберіть **Pomorski Urząd Wojewódzki w Gdańsku** (`AE:PL-69276-68927-JEAHF-27`).
-2. У темі вкажіть: `Wniosek o wydanie zaświadczenia – sygn. [НОМЕР ДЕЛА]`.
-3. Якщо система показує окреме поле "numer sprawy", впишіть туди ту саму сигнатуру.
-4. Вставте текст нижче в тіло повідомлення, виберіть потрібний варіант оплати та заповніть поля у дужках.
-5. Виберіть **«Podpisz treść i wyślij»**. Збережіть доказ надсилання та отримання.
+Вкажіть вид дозволу, дату заяви, номер справи, потрібні факти й мету. Якщо мета незрозуміла, запитайте одержувача про формулювання, підставу й прийнятні документи. Перед оплатою перевірте винятки, пільги й рахунок відповідної гміни. Ставка **17 zł** стосується категорії «інші довідки» ([art. 2, 12 і додаток, cz. II ust. 21](https://eli.gov.pl/api/acts/DU/2026/1395/text.pdf)).
 
-## Основний зразок
+У копії вкажіть населений пункт, дату, ім’я, прізвище й адресу. Заповніть поля в дужках польською. Перелічіть лише додані документи, вилучіть зайві рядки й підпишіть лист.
 
-{{< wzor >}}
-[ІМ'Я І ПРІЗВИЩЕ]
-[АДРЕСА ДЛЯ ЛИСТУВАННЯ]
-[ДАТА НАРОДЖЕННЯ]
-[PESEL — ЯКЩО ПРИСВОЄНИЙ]
-[АДРЕСА ДЛЯ E-DORĘCZENIA]
+## A · Лише для обґрунтування заяви на допомогу świadczenie wychowawcze у ZUS
 
-Pomorski Urząd Wojewódzki w Gdańsku
-Wydział Spraw Cudzoziemców
+{{< wzor key="benefit" label="A" />}}
 
-WNIOSEK O WYDANIE ZAŚWIADCZENIA O TOCZĄCYM SIĘ POSTĘPOWANIU
+## B · Інша мета, наприклад для банку
 
-Sygnatura sprawy: [НОМЕР СПРАВИ]
+{{< wzor key="other" label="B" />}}
 
-Na podstawie art. 217 § 1 i § 2 pkt 2 oraz art. 218 § 1 Kodeksu postępowania
-administracyjnego wnoszę o wydanie zaświadczenia potwierdzającego następujące
-wynikające z danych znajdujących się w posiadaniu organu:
+## Як подати
 
-- date złożenia môjho wniosku o udzielenie zezwolenia на pobyt [ВІД ДОЗВОЛУ];
-- sygnaturę prowadzonej sprawy;
-- що на dzień wydania zaświadczenia postępowanie pozostaje w toku.
+Перевірте адресу установи в її бюлетені BIP. Подайте підписаний лист особисто з відміткою на копії або рекомендованим листом із повідомленням про вручення. Онлайн скористайтеся адресою e-Doręczenia або сервісом для цієї процедури. З 01.01.2026 для [ePUAP потрібна окрема правова підстава](https://www.gov.pl/web/e-doreczenia/zmiany-w-komunikacji-elektronicznej-od-1-stycznia-2026-roku). Збережіть копію та підтвердження відправлення й отримання ([art. 63 KPA](https://eli.gov.pl/api/acts/DU/2025/1691/text.pdf)).
 
-[ВСТАВТЕ ТУТ ВАРІАНТ A АБО ВАРІАНТ B]
+На вимогу (**wezwanie**) дайте відповідь у зазначений строк. У повідомленні (**zawiadomienie**) перевірте причину й новий строк. Якщо орган мовчить, перш ніж заявляти про бездіяльність, перевірте вручення, недоліки та періоди, які не враховують ([art. 35–37, 64 і 261 KPA](https://eli.gov.pl/api/acts/DU/2025/1691/text.pdf)).
 
-Proszę o doręczenie zaświadczenia elektronicznie на мій adries do e-Doręczeń:
-[АДРЕСА ДЛЯ E-DORĘCZENIA].
-
-Z poważaniem
-[ІМ'Я І ПРІЗВИЩЕ]
-{{< /wzor >}}
-
-## Варіант A - ZUS або виховний посібник
-
-{{< wzor >}}
-Zaświadczenie jest mi niezbedne do przedłożenia w Zakładzie Ubezpieczeń Społecznych
-w postępowaniu dotyczącym świadczenia wychowawczego.
-
-Wydanie zaświadczenia w tim celu nie podleга opłacie skarbowej на podstawie art. 2 ust. 1
-pkt 1 lit. c oraz pkt 5 ustawy z dnia 16 listopada 2006 r. o opłacie skarbowej.
-
-Załącznik, jeżeli jest dostępny: kopia wezwania lub informacji z ZUS potwierdzającej cel
-uzyskania zaświadczenia.
-{{< /wzor >}}
-
-## Варіант B - банк, прописка чи інша мета
-
-{{< wzor >}}
-Zaświadczenie jest mi potrzebne do przedłożenia w [НАЗВА УСТАНОВИ] w celu
-[КОРОТКИЙ ОПИС СПРАВИ].
-
-W załączeniu przekazuję potwierdzenie uiszczenia opłaty skarbowej w wysokości 17 zł
-za wydanie zaświadczenia.
-
-Załącznik: potwierdzenie uiszczenia opłaty skarbowej 17 zł.
-{{< /wzor >}}
-
-{{< notatka >}}
-При варіанті B **перед оплатою** перевірте, чи не діє для вашої мети встановлене
-законом виняток чи звільнення від мита.
-{{< /notatka >}}
-
-## Якщо минуло 7 днів
-
-Якщо вженд не видав довідку чи постанову про відмову, не викликав усунення
-недоліків і не повідомив про новий строк — подайте понаглення.
-
-[Зразок понагления по довідці](/wzory/ponaglenie-zaswiadczenie/) ·
-[Інструкція про довідки](/poradniki/zaswiadczenie-w-sprawie-pobytowej/)
-
-*Правовий стан перевірено 28.08.2026.*
+**Відмову** видати довідку або підтвердити запитані відомості оформлюють як *postanowienie*. Прочитайте порядок оскарження (*pouczenie*). На **zażalenie** є **7 днів** від вручення постанови, а в разі усного оголошення стороні — від оголошення ([art. 141 § 2 і 219 KPA](https://eli.gov.pl/api/acts/DU/2025/1691/text.pdf)). Ponaglenie його не замінить.

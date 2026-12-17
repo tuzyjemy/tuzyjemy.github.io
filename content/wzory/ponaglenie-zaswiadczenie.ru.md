@@ -1,8 +1,8 @@
 ---
-title: "Понагление по делу о выдаче справки"
-description: "Письмо, которое подают, когда 7-дневный срок выдачи справки истёк, а ужонд молчит. Основание: ст. 37 § 1 п. 1 KPA."
+title: "Ponaglenie при задержке справки по заявлению (KPA)"
+description: "Как проверить срок и описать бездействие воеводы по отдельному запросу справки."
 date: 2026-08-28
-lastmod: 2026-08-31
+lastmod: 2026-12-17
 instytucje: ["Wojewoda", "Urząd do Spraw Cudzoziemców"]
 lata: ["2026"]
 uwaga_prawna: true
@@ -12,73 +12,24 @@ tematy:
 - Wzory pism
 ---
 
-{{< notatka typ="info" >}}
-Этот образец относится к **производству о выдаче справки по art. 217 KPA** (срок —
-7 дней), а не к основному производству о разрешении на пребывание и не к справке,
-выдаваемой автоматически через MOS по [art. 108, 206 или 222a Закона об иностранцах](https://eli.gov.pl/eli/DU/2025/1079/ogl).
-Для основного дела используйте
-[понагление в связи с бездействием органа](/wzory/ponaglenie-bezczynnosc/).
+*Проверено 17.12.2026.*
 
-**Текст письма оставлен по-польски** — его подают в польское учреждение. Переведены только
-поля в скобках.
-{{< /notatka >}}
+**Только для отдельного заявления по [art. 217 KPA](https://eli.gov.pl/api/acts/DU/2025/1691/text.pdf).** Срок 7 дней не относится к решению о пребывании или справке, которую воевода выдаёт через MOS без запроса ([art. 108, 206, 222a](https://eli.gov.pl/api/acts/DU/2025/1079/text/U/D20251079Lj.pdf)). Если документа нет в MOS, [проверьте порядок действий](/poradniki/zaswiadczenie-w-sprawie-pobytowej/).
 
-Понагление — это официальное требование устранить бездействие или затягивание рассмотрения
-дела. Используйте этот вариант, когда срок выдачи справки истёк, а ужонд бездействует. Если
-ужонд прислал уведомление по ст. 36 KPA либо требование устранить недостатки или внести оплату,
-сначала проверьте текст этого письма; от него зависит, будет ли основанием бездействие или
-затягивание рассмотрения дела.
+Справку по заявлению должны выдать без лишней задержки, максимум за **7 дней**. Считайте календарные дни со следующего дня после поступления в компетентный орган (при электронной подаче проверьте дату выдачи подтверждения получения). Если последний день — суббота или установленный законом нерабочий день, срок переносится на ближайший день, который не относится к ним ([art. 57, 61 и 217 § 3 KPA](https://eli.gov.pl/api/acts/DU/2025/1691/text.pdf)).
 
-{{< wzor >}}
-[ИМЯ И ФАМИЛИЯ]
-[АДРЕС ДЛЯ КОРРЕСПОНДЕНЦИИ]
-[ДАТА РОЖДЕНИЯ / PESEL, ЕСЛИ ПРИСВОЕН]
-[АДРЕС ДЛЯ E-DORĘCZENIA]
+На требование (**wezwanie**) ответьте в указанный срок. В уведомлении (**zawiadomienie**) проверьте причину и новый срок. Если орган молчит, прежде чем заявлять о бездействии, проверьте вручение, недочёты и периоды, не входящие в срок ([art. 35–37, 64 и 261 KPA](https://eli.gov.pl/api/acts/DU/2025/1691/text.pdf)).
 
-Do Szefa Urzędu do Spraw Cudzoziemców
-za pośrednictwem Wojewody Pomorskiego
+**Отказ** выдать справку или подтвердить запрошенное содержание оформляется как *postanowienie*. Прочтите порядок обжалования (*pouczenie*). На **zażalenie** даётся **7 дней** с вручения постановления, а при устном объявлении стороне — с объявления ([art. 141 § 2 и 219 KPA](https://eli.gov.pl/api/acts/DU/2025/1691/text.pdf)). Ponaglenie его не заменяет.
 
-PONAGLENIE Z POWODU BEZCZYNNOŚCI
-w sprawie wydania zaświadczenia
+Укажите номер дела о пребывании, но даты отправки и получения возьмите из подтверждений по **заявлению о справке**. Запишите запрошенные факты, ход дела и расчёт срока. Подайте через воеводу, рассматривающего этот запрос. Уточните вышестоящий орган именно по справке в разъяснении или в учреждении. Не переносите адресата автоматически из дела о пребывании ([art. 17 и 37 KPA](https://eli.gov.pl/api/acts/DU/2025/1691/text.pdf)).
 
-Sygnatura sprawy pobytowej: [НОМЕР ДЕЛА]
-Data złożenia wniosku o zaświadczenie: [ДАТА]
+В копии укажите город, дату, имя, фамилию и адрес. Заполните поля в скобках по-польски. Перечислите только фактические приложения, удалите лишние строки и подпишите письмо.
 
-Na podstawie art. 37 § 1 pkt 1 Kodeksu postępowania administracyjnego wnoszę ponaglenie
-z powodu bezczynności Wojewody Pomorskiego w sprawie wydania zaświadczenia.
+{{< wzor key="reminder" />}}
 
-W dniu [ДАТА] złożyłem/złożyłam wniosek o wydanie zaświadczenia potwierdzającego
-[УКАЖИТЕ ЗАПРАШИВАЕМЫЕ ФАКТЫ]. Wniosek został doręczony organowi w dniu
-[ДАТА ИЗ DOR ИЛИ ПОДТВЕРЖДЕНИЯ ПОЛУЧЕНИЯ]. Siedmiodniowy termin określony w art. 217 § 3
-KPA upłynął w dniu [ДАТА].
+## Как подать
 
-Do dnia wniesienia niniejszego ponaglenia nie otrzymałem/otrzymałam zaświadczenia,
-postanowienia o odmowie, wezwania do uzupełnienia braków ani zawiadomienia wskazującego
-nowy termin załatwienia sprawy.
+Проверьте адрес учреждения в его бюллетене BIP. Подайте подписанное письмо лично с отметкой на копии или заказным письмом с уведомлением о вручении. Для электронной подачи используйте адрес e-Doręczenia или сервис для этой процедуры. С 01.01.2026 для [ePUAP нужно отдельное основание](https://www.gov.pl/web/e-doreczenia/zmiany-w-komunikacji-elektronicznej-od-1-stycznia-2026-roku). Сохраните копию и подтверждения отправки и получения ([art. 63 KPA](https://eli.gov.pl/api/acts/DU/2025/1691/text.pdf)).
 
-Wnoszę o:
-
-1. stwierdzenie, że organ dopuścił się bezczynności;
-2. ustalenie, czy bezczynność miała miejsce z rażącym naruszeniem prawa;
-3. zobowiązanie organu do załatwienia sprawy w wyznaczonym terminie;
-4. zarządzenie wyjaśnienia przyczyn bezczynności oraz podjęcia środków zapobiegających
-   podobnym naruszeniom.
-
-Załączniki:
-1. kopia wniosku o wydanie zaświadczenia;
-2. DOR albo inne potwierdzenie doręczenia wniosku.
-
-Z poważaniem
-[ИМЯ И ФАМИЛИЯ]
-{{< /wzor >}}
-
-## Что дальше
-
-После подачи понагления жалобу на бездействие можно подать в WSA через воеводу — ждать
-рассмотрения понагления не нужно. Сбор за жалобу на бездействие сейчас составляет 100 zł.
-
-[Инструкция о справках](/poradniki/zaswiadczenie-w-sprawie-pobytowej/) ·
-[Образец заявления о справке](/wzory/wniosek-o-zaswiadczenie/) ·
-[Образец жалобы в WSA](/wzory/skarga-wsa-przewleklosc/)
-
-*Правовое состояние проверено 28.08.2026.*
+Если бездействие продолжается, оцените возможность жалобы в WSA именно по **запросу справки**. Сохраните подтверждение ponaglenie по этому запросу. Требование вынести решение о пребывании относится к другому производству ([art. 3 § 2 pkt 8, 53 § 2b, 54 и 149 PPSA](https://eli.gov.pl/api/acts/DU/2026/143/text.pdf)).

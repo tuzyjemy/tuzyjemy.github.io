@@ -1,7 +1,8 @@
 ---
-title: "Complaint to WSA about the lengthy conduct of the proceedings"
-description: "Step after reminder: complaint to the provincial administrative court. Permanent entry PLN 100."
+title: "Complaint to the WSA about delays in a temporary residence case"
+description: "Use this outline if you have filed a ponaglenie and are still waiting for the voivode’s decision."
 date: 2026-05-28
+lastmod: 2026-12-17
 instytucje: ["Wojewódzki Sąd Administracyjny"]
 lata: ["2026"]
 uwaga_prawna: true
@@ -11,85 +12,20 @@ tematy:
 - Wzory pism
 ---
 
-{{< notatka typ="info" >}}
-**Art. 100d and court.** Formally art. 100d of the Act on assistance to citizens of Ukraine
-excludes until March 4, 2027, legal remedies relating to inaction and delay
-([art. 100d](https://lexlege.pl/ukraina/art-100d/)). However, administrative courts approach this differently than offices.
+*Reviewed on 17.12.2026.*
 
-In May and June 2025 NSA - as part of **dispersed constitutional review** -
-refused to apply the provision extending the suspension of deadlines (Article 1, point 3 of the Act
-of May 15, 2024, Journal of Laws 2024 item 854) as inconsistent with **art. 45 section 1 in connection z
-art. 31 section 3 of the Constitution**. The limit is **830June 2024** - inactivity after this
-date, the court may assess the merits.
+For an individual acting in person and alleging **przewlekłość** (unnecessary delay). This does not cover inaction alone, a refusal or a certificate. First file a [ponaglenie](/wzory/ponaglenie-bezczynnosc/) correctly in the same case. Then file through the voivode with the regional administrative court (WSA), normally for the seat of that authority ([art. 13, 53 § 2b and 54 PPSA](https://eli.gov.pl/api/acts/DU/2026/143/text.pdf)).
 
-**Cite in the justification:** judgments NSA of May 19, 2025 (II OSK 2921/24,
-II OSK 2498/24, II OSK 2737/24, II OSK 2926/24), of May 28, 2025 (II OSK 2945/24),
-of June 12, 2025 (II OSK 3096/24) and of June 26, 2025 (II OSK 2234/24,
-II OSK 2243/24).
+Under [art. 100d ust. 1–4](https://eli.gov.pl/api/acts/DU/2026/1293/text/U/D20261293Lj.pdf#page=55), deadlines are suspended until **04.03.2027** in the listed cases before a voivode, including temporary residence. The provision also restricts remedies for inaction and delay. Keep responding to requests on time. Check the period, your residence category and applicable EU rules before alleging a missed deadline.
 
-Filing a complaint **remains justified**, although the result depends on the court and the composition
-adjudicator. More details: [guide about art. 100d](/poradniki/art-100d-zawieszenie-terminow/).
+See [how art. 100d applies](/poradniki/art-100d-zawieszenie-terminow/). Counting from the date you sent your application alone is insufficient.
 
-Remember that the condition for a complaint is a prior [reminder](/wzory/ponaglenie-bezczynnosc/).
-{{< /notatka >}}
+Give your place of residence and address, or a service address if you have no place of residence. Include PESEL if required to have one or if you have one anyway. Otherwise remove the line. Identify the parties, court, administrative reference, infringement of law or legal interest and dates of steps taken. Enclose proof of the ponaglenie ([art. 46–47 and 57 PPSA](https://eli.gov.pl/api/acts/DU/2026/143/text.pdf)).
 
-The complaint must be filed **after submitting a reminder** - this is a condition for its effectiveness
-([Article 53 § 2b PPSA](https://lexlege.pl/prawo-o-postepowaniu-przed-sadami-administracyjnymi/art-53/)). The permanent entry fee is PLN 100
-(§ 2(1)(6) of the Regulation of the Council of Ministers of December 16, 2003 -
-see [list of entries WSA in Warsaw](https://bip.warszawa.wsa.gov.pl/133/wpis-sadowy-zasady-dokonywania-wpisu.html));
-In case of difficult financial situation, you can apply for assistance.
+In your copy, enter the town, date, full name and address. Fill in the brackets in Polish. List only documents you enclose, remove unused fields and sign.
 
-The court, admitting the complaint, obliges the authority to issue an act within a specified period
-and may impose a fine on the authority
-([Article 149 PPSA](https://lexlege.pl/prawo-o-postepowaniu-przed-sadami-administracyjnymi/art-149/)).
+{{< wzor key="court" />}}
 
-{{< wzor >}}
-[LOCATION], [DATE]
+## How to file
 
-Complainant: [NAME AND SURNAME], [ADDRESS]
-Authority: [NAME OF THE AUTHORITY], [ADDRESS]
-
-Provincial Administrative Court in [CITY]
-via [BODY NAME]
-
-COMPLAINT
-for lengthy proceedings
-
-Pursuant to Art. 3 § 2 point 8 in connection with joke. 149 § 1 of the Act of August 30, 2002.
-— Law on proceedings before administrative courts, I am filing a complaint about the length of the proceedings
-conducting proceedings by [NAME OF AUTHORITY] in the case of [SIGNATION].
-
-I request:
-1. stating that the authority has committed excessive length of proceedings,
-2. finding that the delay was in gross violation of the law,
-3. the authority's obligation to issue a decision within the deadline [e.g. 30] days,
-4. imposing a fine on the authority pursuant to Art. 149 § 2 p.p.s.a.,
-5. awarding the costs of the proceedings.
-
-JUSTIFICATION
-
-I submitted the application on [DATE]. The proceedings take [NUMBER] days.
-On [DATE], I submitted a reminder, which [was/was not accepted
-recognized / was found to be unfounded - see Annex 2].
-Since then, the authority has not taken any action to resolve the matter.
-
-[DESCRIBE THE EFFECTS OF CHRONICITY FOR YOU AND YOUR FAMILY]
-
-[SIGNATURE]
-
-Attachments:
-1. Confirmation of application submission.
-2. Collection letter with proof of shipment and possible decision.
-3. Proof of payment of the entry fee (PLN 100) or application for assistance.
-4. Copy of the complaint for the authority.
-{{< /wzor >}}
-
-{{< notatka >}}
-**If the court dismisses the complaint.** The justification of the judgment is then created only at your request,
-submitted **within 7 days** from announcement
-([Article 141 § 2 PPSA](https://lexlege.pl/prawo-o-postepowaniu-przed-sadami-administracyjnymi/art-141/)).
-Without justification, you will not prepare a cassation appeal to NSA. If the verdict is favorable
-the justification is prepared ex officio.
-
-How often the courts take into account such complaints - see [our summary of judgments](/orzeczenia/).
-{{< /notatka >}}
+If the court dismisses the complaint on the merits (**oddalenie skargi**), request written reasons from the WSA within **7 days** of pronouncement. Where the court serves a copy of the operative part (*odpis sentencji*), for example after a closed session, count from service. Check the court’s instructions ([art. 140–141 § 2 PPSA](https://eli.gov.pl/api/acts/DU/2026/143/text.pdf)).
