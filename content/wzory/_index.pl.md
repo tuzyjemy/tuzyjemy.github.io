@@ -1,9 +1,9 @@
 ---
 title: "Wzory pism"
-description: "Gotowe do użycia skargi, ponaglenia, wnioski i petycje. Kopiuj, uzupełnij dane, wyślij."
+description: "Polskie wzory skarg, ponagleń, wniosków i petycji do dostosowania przed złożeniem."
 ---
 
-Pola do uzupełnienia oznaczamy nawiasami kwadratowymi: `[TWOJE IMIĘ]`.
+Sprawdź adresata i podstawę prawną. W swojej kopii zastąp pola w nawiasach kwadratowych, np. [IMIĘ I NAZWISKO], i usuń zbędne rubryki.
 
 {{< notatka >}}
 To materiały informacyjne, a nie porada prawna. W sprawach indywidualnych — zwłaszcza

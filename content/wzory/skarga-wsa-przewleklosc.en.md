@@ -16,11 +16,19 @@ tematy:
 
 For an individual acting in person and alleging **przewlekłość** (unnecessary delay). This does not cover inaction alone, a refusal or a certificate. First file a [ponaglenie](/wzory/ponaglenie-bezczynnosc/) correctly in the same case. Then file through the voivode with the regional administrative court (WSA), normally for the seat of that authority ([art. 13, 53 § 2b and 54 PPSA](https://eli.gov.pl/api/acts/DU/2026/143/text.pdf)).
 
+You need not wait for a response to a properly filed ponaglenie. Check it addressed this delay and was not premature. If a decision has already been issued, stop here. A complaint lodged after the proceedings end may be rejected as inadmissible. Read the appeal instructions on the decision ([III SAB/Gd 149/26](https://orzeczenia.nsa.gov.pl/doc/BFB7F7B81B), [art. 53 § 2b and 58 PPSA](https://eli.gov.pl/api/acts/DU/2026/143/text.pdf)).
+
 Under [art. 100d ust. 1–4](https://eli.gov.pl/api/acts/DU/2026/1293/text/U/D20261293Lj.pdf#page=55), deadlines are suspended until **04.03.2027** in the listed cases before a voivode, including temporary residence. The provision also restricts remedies for inaction and delay. Keep responding to requests on time. Check the period, your residence category and applicable EU rules before alleging a missed deadline.
 
 See [how art. 100d applies](/poradniki/art-100d-zawieszenie-terminow/). Counting from the date you sent your application alone is insufficient.
 
+The EU judgment on study permits [C‑254/25](https://eur-lex.europa.eu/legal-content/PL/TXT/HTML/?uri=CELEX:62025CJ0254) does not automatically settle work or family cases. If relying on EU law, explain why it protects you in this residence category and period.
+
+## What to prepare
+
 Give your place of residence and address, or a service address if you have no place of residence. Include PESEL if required to have one or if you have one anyway. Otherwise remove the line. Identify the parties, court, administrative reference, infringement of law or legal interest and dates of steps taken. Enclose proof of the ponaglenie ([art. 46–47 and 57 PPSA](https://eli.gov.pl/api/acts/DU/2026/143/text.pdf)).
+
+Match the application, requests, replies and notices to delivery dates. Explain which gaps or repeated steps were unnecessary and why. Give the outcome of the ponaglenie if known. This letter seeks a decision without dictating its outcome. The court assesses whether the breach was gross. A fine and a payment to the complainant are discretionary. Justify additional requests separately. Ask for costs in the complaint if you want reimbursement ([art. 149, 200 and 210 PPSA](https://eli.gov.pl/api/acts/DU/2026/143/text.pdf)).
 
 In your copy, enter the town, date, full name and address. Fill in the brackets in Polish. List only documents you enclose, remove unused fields and sign.
 
@@ -28,4 +36,20 @@ In your copy, enter the town, date, full name and address. Fill in the brackets 
 
 ## How to file
 
-If the court dismisses the complaint on the merits (**oddalenie skargi**), request written reasons from the WSA within **7 days** of pronouncement. Where the court serves a copy of the operative part (*odpis sentencji*), for example after a closed session, count from service. Check the court’s instructions ([art. 140–141 § 2 PPSA](https://eli.gov.pl/api/acts/DU/2026/143/text.pdf)).
+**Paper.** File the signed original for the court with the voivode, plus copies of the complaint and attachments for the other parties, including the authority. If the court does not receive an original attachment, add a copy for its file. Keep your own set and proof of filing or posting ([art. 47 and 54 PPSA](https://eli.gov.pl/api/acts/DU/2026/143/text.pdf)).
+
+**Online.** Check the voivode’s electronic submission box (ESP) for WSA complaints in the public information bulletin (BIP). Give your electronic address. Sign the complaint and each electronic attachment with a trusted, personal or qualified signature. Save the receipt. No copies are needed, but printing charges may apply. This is a separate court procedure ([art. 46 § 2a–2b, 47 § 3, 54 § 1a and 235a PPSA](https://eli.gov.pl/api/acts/DU/2026/143/text.pdf)).
+
+## Court fee and legal aid
+
+**The filing fee (wpis) is normally 100 zł.** [§ 2 ust. 1 pkt 6](https://eli.gov.pl/api/acts/DU/2021/535/text.html) names inaction. The NSA applied that rate to a complaint about delay alone in [III FZ 290/22, para 3.2](https://anylawyer.com/orzeczenia-nsa/iii-fz-290-22-postanowienie-nsa-z-2022-07-21--iii-fz-290-22). Pay the competent WSA when filing and attach proof. Failure to pay after a court request leads to rejection ([art. 219–220, 230–231 and 239 PPSA](https://eli.gov.pl/api/acts/DU/2026/143/text.pdf)).
+
+For a residence example see [IV SAB/Wr 747/25](https://orzeczenia.nsa.gov.pl/doc/60597278C3). The court identified this filing fee when awarding costs.
+
+If you cannot afford the costs, apply to the WSA for *prawo pomocy* before or during proceedings using the free [PPF application](https://bip.warszawa.wsa.gov.pl/download/attachment/4996/ppf.pdf?v=1739438972). Disclose assets, income and family circumstances. Show that you can pay nothing or cannot pay in full without sacrificing essential living costs. You can request fee relief or legal representation ([art. 243–247, 252 and 257 PPSA](https://eli.gov.pl/api/acts/DU/2026/143/text.pdf)).
+
+## After the judgment
+
+If the court dismisses the complaint on the merits (**oddalenie skargi**), request written reasons from the WSA within **7 days** of pronouncement. Where the court serves a copy of the operative part (*odpis sentencji*), for example after a closed session, count from service. Check the court’s instructions ([art. 140, art. 141 § 2 PPSA](https://eli.gov.pl/api/acts/DU/2026/143/text.pdf)).
+
+A copy with reasons on such a request carries a separate **100 zł** charge. Check exemptions. There is no charge for service on the court’s own initiative ([art. 234 PPSA](https://eli.gov.pl/api/acts/DU/2026/143/text.pdf), [§ 2 of the regulation](https://eli.gov.pl/api/acts/DU/2019/1090/text.html)). If successful, check what the court ordered and when the deadline starts. *Odrzucenie* is procedural rejection. Follow the instructions in the order.

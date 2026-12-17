@@ -1,6 +1,6 @@
 ---
 title: "Poradniki i wzory"
-description: "Instrukcje krok po kroku i gotowe pisma do wykorzystania w swojej sprawie."
+description: "Jak wybrać procedurę i dostosować polski wzór do swojej sprawy."
 url: "/poradniki-i-wzory/"
 aliases:
 - /pomoc/

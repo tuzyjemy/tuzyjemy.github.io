@@ -1,9 +1,9 @@
 ---
 title: "Letter templates"
-description: "Ready-to-use complaints, reminders, motions and petitions. Copy, fill in your details, send."
+description: "Polish complaints, reminders, applications and petitions to adapt before filing."
 ---
 
-Fields to complete are marked with square brackets: `[YOUR NAME]`.
+Check the recipient and legal basis. In your copy complete the square brackets in Polish, for example [IMIĘ I NAZWISKO] for your full name. Delete unused fields.
 
 {{< notatka >}}
 These are informational materials, not legal advice. In individual matters — especially
