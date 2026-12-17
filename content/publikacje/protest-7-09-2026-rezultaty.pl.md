@@ -16,14 +16,13 @@ lastmod: '2026-09-27'
 instytucje:
 - Pomorski Urząd Wojewódzki
 zrodlo: https://bip.gdansk.pl/urzad-miejski/zgromadzenia-publiczne/Data-07-09-2026r-Czas-trwania-16-30-18-00,a,317325
-illustration:
-  image: images/after-the-gathering.webp
-  alt: "Dwie dłonie zwijają plakat na ławce. Obok leży czerwona gumka."
 ---
 
 Serdecznie dziękujemy wszystkim, którzy przyszli upomnieć się o swoje prawa. Bez Was nic
 by się nie udało. Pod Pomorskim Urzędem Wojewódzkim stawiło się **od 200 do 300 osób** —
 i cieszymy się, że tylu ludzi jest gotowych działać nie na słowach, a w praktyce.
+
+{{< figure src="/img/miting-gdansk-8_result.webp" width="1280" height="960" alt="Uczestnicy protestu z transparentami przed ceglanym budynkiem urzędu przy ul. Chmielnej w Gdańsku." caption="Protest przed Pomorskim Urzędem Wojewódzkim w Gdańsku, 7 września 2026 r." attr="Фота: mostmedia.io" attrlink="https://mostmedia.io/2026/09/08/bolee-200-inostrancev-protestovali-v-gdanske/" >}}
 
 Przyszło nawet więcej osób, niż potwierdziło udział. Tę samą liczbę — ponad 200 osób —
 podają relacje z miejsca; [publikacje zebraliśmy na końcu](#media-o-proteście).

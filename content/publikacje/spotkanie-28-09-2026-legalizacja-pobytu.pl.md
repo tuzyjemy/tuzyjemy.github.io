@@ -12,7 +12,7 @@ lata:
 autor: Tu Żyjemy
 illustration:
   image: images/before-the-meeting.webp
-  alt: "Kobieta o krótkich, falowanych włosach wkłada czarny notes z ołówkiem do niebieskiej torby na ramię."
+  alt: "Dwie kobiety w płaszczach i mężczyzna w kaszkiecie idą obok siebie w stronę wejścia do urzędu. Jedna z kobiet niesie niebieską teczkę."
 ---
 
 {{< notatka typ="info" >}}

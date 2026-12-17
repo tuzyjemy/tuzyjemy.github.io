@@ -13,7 +13,8 @@ aliases:
 - /aktualnosci/protest-warszawa-glos-migranta/
 illustration:
   image: images/warsaw-rain.webp
-  alt: "Na brzegu niebieskiego parasola zbierają się krople deszczu. Zza parasola wystaje róg kartonowego transparentu."
+  compact: true
+  alt: "Nad niebieskim parasolem widać transparent z napisem „500 DNI BEZ DECYZJI”."
 ---
 
 24 sierpnia przed Mazowieckim Urzędem Wojewódzkim w Warszawie protestowało — mimo deszczu

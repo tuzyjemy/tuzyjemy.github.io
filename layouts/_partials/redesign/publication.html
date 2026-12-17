@@ -25,8 +25,7 @@
   </header>
 
   {{ $source := index hugo.Data.homepage.sources .File.ContentBaseName | default dict }}
-  {{/* The fallback URL alone did not open a record on unillustrated pages. */}}
-  {{ $hasRecord := or .Params.data_odpowiedzi .Params.sygnatura $source.url (and .Params.illustration .Params.zrodlo) }}
+  {{ $hasRecord := or .Params.data_odpowiedzi .Params.sygnatura $source.url }}
   {{ if or $hasRecord .Params.illustration }}
     <div class="{{ if $hasRecord }}record{{ else }}illustration{{ end }}">
       {{ if $hasRecord }}
@@ -40,7 +39,7 @@
       {{ end }}
       {{ with .Params.illustration }}
         {{ $image := resources.Get .image | fingerprint }}
-        <img src="{{ $image.RelPermalink }}" width="{{ $image.Width }}" height="{{ $image.Height }}" alt="{{ .alt }}">
+        <img{{ if .compact }} class="compact"{{ end }} src="{{ $image.RelPermalink }}" width="{{ $image.Width }}" height="{{ $image.Height }}" alt="{{ .alt }}">
       {{ end }}
     </div>
   {{ end }}

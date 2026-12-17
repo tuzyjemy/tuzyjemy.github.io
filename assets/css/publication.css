@@ -50,6 +50,7 @@
   font-size: 17px;
 }
 .illustration { margin-bottom: clamp(18px, 3vw, 28px) }
+.illustration img.compact { max-width: 500px; margin-inline: auto }
 .record img { width: 43%; max-width: 302px }
 .record p + p { font-size: 16px; color: var(--muted) }
 .record .link { margin-top: 6px }
