@@ -2,7 +2,7 @@
 title: "Petycja w sprawie czasu trwania postępowań pobytowych"
 description: "Jak jedna osoba lub grupa może zaproponować zmianę w interesie publicznym i zadbać o prywatność."
 date: 2026-06-10
-lastmod: 2026-12-17
+lastmod: 2026-12-18
 instytucje: ["Sejm RP", "Wojewoda"]
 lata: ["2026"]
 wzor: true
@@ -13,19 +13,23 @@ tematy:
 - Petycje
 ---
 
-*Sprawdzono 17.12.2026.*
+*Sprawdzono 18.12.2026.*
 
 Petycja służy zmianie w interesie publicznym. Wybierz organ, który może spełnić żądanie. W swojej sprawie o pobyt czasowy sprawdź [ponaglenie](/wzory/ponaglenie-bezczynnosc/). Petycja nie zastępuje odwołania ani nie zatrzymuje jego terminu.
+
+[Przejdź do treści pisma](#letter)
 
 Polskie obywatelstwo nie jest warunkiem. Jeśli chcesz zmiany ustawy, wskaż Sejm RP, konkretny przepis i proponowaną zmianę. Jeśli chodzi o organizację pracy, możesz np. poprosić wojewodę o comiesięczne publikowanie czasu obsługi spraw według rodzaju zezwolenia. Podaj okres, źródło i sposób pomiaru. Załącz tylko potrzebne, zanonimizowane dowody ([art. 2–3 i 9](https://eli.gov.pl/api/acts/DU/2018/870/text.html)).
 
 ## Kto wnosi petycję i co będzie publiczne
 
-Wpisz imię i nazwisko lub nazwę oraz miejsce zamieszkania lub siedzibę **każdego wnoszącego** i adres do korespondencji. Dla grupy powtórz rubrykę i wskaż reprezentanta. Osoba działająca sama usuwa wiersz reprezentanta. Popierający nie stają się przez samo poparcie wnoszącymi. Podaj adresata, żądanie i sprawdzalne fakty. Wypełnij nawiasy po polsku.
+Podaj dane każdego wnoszącego. Dla grupy wskaż też przedstawiciela. Osoby popierające petycję nie stają się przez to wnoszącymi.
 
 Organ publikuje skan petycji i datę złożenia. Publikacja imienia i nazwiska lub nazwy wymaga zgody, której wzór nie zawiera. Nie wpisuj do uzasadnienia danych identyfikujących ludzi ([art. 4 i 8 ustawy o petycjach](https://eli.gov.pl/api/acts/DU/2018/870/text.html)).
 
 Nie dołączaj listy popierających tylko po to, by wykazać poparcie. Gdy działasz w interesie konkretnej osoby trzeciej, potrzebujesz jej danych i osobnej zgody na złożenie petycji w jej interesie. Dołącz ją zgodnie z [art. 5](https://eli.gov.pl/api/acts/DU/2018/870/text.html). To inna zgoda niż zgoda na publikację.
+
+## Treść petycji {#letter}
 
 {{< wzor key="petition" />}}
 

@@ -1,0 +1,40 @@
+steps:
+  other: [sender, case, bankask, scopebank, purpose, basis, end]
+  benefit: [sender, case, zusask, zusscope, zusreason, end]
+  residence: [sender, office, inactive, delay, notice, dates, grounds, legalcheck, end]
+  court: [courtplace, forwardcourt, person, box, authority, charge, proofdelay, filed, result, legalcheck, end]
+  reminder: [sender, recipient, forward, requested, received, sevendays, still, end]
+  petition: [alone, group, mail, demand, evidence, sign]
+
+examples:
+  case: "zezwolenie na pobyt czasowy"
+  bankask: "Jakie dokładnie informacje powinno zawierać zaświadczenie i na jaki dzień mają być aktualne? Z czego wynika ten wymóg? Czy wystarczy potwierdzenie złożenia wniosku?"
+  scopebank: "datę wpływu mojego wniosku oraz to, czy postępowanie nadal się toczy"
+  purpose: "aktualizacja danych posiadacza rachunku"
+  basis: "Umowa rachunku zobowiązuje mnie do aktualizacji danych o moim pobycie. Aby wykonać ten obowiązek, muszę przedstawić bankowi urzędowe potwierdzenie daty wpływu wniosku i tego, czy postępowanie nadal się toczy."
+  zusask: "Czy do rozpatrzenia mojego wniosku o świadczenie wychowawcze potrzebne jest zaświadczenie od wojewody? Co dokładnie ma potwierdzać i na jaki dzień?"
+  zusscope: "datę złożenia mojego wniosku o udzielenie zezwolenia na pobyt czasowy"
+  zusreason: "ZUS wezwał mnie do udokumentowania tej daty, aby rozpatrzyć mój wniosek o świadczenie wychowawcze. Zaświadczenie pozwoli mi uzupełnić brakujący dokument."
+  office: &voivode "Wojewody Pomorskiego"
+  inactive: "bezczynności organu"
+  delay: "przewlekłego prowadzenia postępowania"
+  notice: "3 czerwca doręczono mi zawiadomienie. Urząd wyznaczył nowy termin do 30 czerwca, bo czekał na dokument. Moja odpowiedź z tym dokumentem wpłynęła 5 czerwca."
+  grounds: "Dalsze oczekiwanie na ten dokument było zbędne. Wpływ odpowiedzi 5 czerwca potwierdza pieczęć urzędu na mojej kopii."
+  recipient: "Do jakiego organu i za czyim pośrednictwem mogę wnieść ponaglenie w sprawie wydania tego zaświadczenia?"
+  requested: "potwierdzenie daty złożenia wniosku o pobyt czasowy"
+  sevendays: "Wniosek wpłynął w poniedziałek 7 września 2026 r. Pierwszym dniem był wtorek 8 września, siódmym — poniedziałek 14 września 2026 r."
+  still: "Termin upłynął. Do dziś nie doręczono mi ani zaświadczenia, ani postanowienia o odmowie."
+  courtplace: "Wojewódzki Sąd Administracyjny w Gdańsku"
+  box: "Wnoszę o doręczanie mi pism sądu za pomocą środków komunikacji elektronicznej."
+  authority: "Wojewoda Pomorski"
+  charge: "Zarzucam naruszenie art. 12 § 1 Kodeksu postępowania administracyjnego. Organ bez potrzeby ponownie zażądał tego samego dokumentu, który miał już w aktach, i przez to przedłużył postępowanie."
+  proofdelay: "Pieczęć na kopii potwierdza wpływ dokumentu 5 czerwca. Od ponownego wezwania 10 czerwca do 24 czerwca urząd czekał na dokument, który już miał. Załączam kopię z pieczęcią i oba wezwania."
+  filed: "Data wniesienia ponaglenia: 1 lipca\nAdresat ponaglenia: Szef Urzędu do Spraw Cudzoziemców\nSposób wniesienia: osobiście za pośrednictwem wojewody\nDowód wniesienia: pieczęć wpływu na kopii ponaglenia"
+  result: "Do dziś nie doręczono mi rozstrzygnięcia ponaglenia. 8 lipca urząd wezwał mnie do złożenia wyjaśnień. Moja odpowiedź wpłynęła 10 lipca. Sprawa pobytowa nadal jest w toku."
+  group: "Wnoszący petycję: [imię i nazwisko pierwszej osoby], [miejscowość pierwszej osoby] oraz [imię i nazwisko drugiej osoby], [miejscowość drugiej osoby]. Osoba reprezentująca grupę: [imię i nazwisko]."
+  demand: "comiesięczne publikowanie na stronie urzędu liczby zakończonych spraw pobytowych i mediany czasu ich trwania według rodzaju zezwolenia, wraz z opisem sposobu obliczeń"
+  evidence: "Takie zestawienie pozwoli mieszkańcom porównać czas rozpatrywania podobnych spraw w kolejnych miesiącach."
+  dates: "W zawiadomieniu urząd wskazał 30 czerwca jako nowy termin załatwienia sprawy."
+  legalcheck: "Czy przy moim celu pobytu i tych datach art. 100d ogranicza możliwość wniesienia tego pisma? Który okres mogę zakwestionować i dlaczego?"
+  forward: *voivode
+  forwardcourt: *voivode

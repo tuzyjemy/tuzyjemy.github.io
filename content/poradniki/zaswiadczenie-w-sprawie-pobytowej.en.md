@@ -2,7 +2,7 @@
 title: "How can I prove I applied for residence or that my case is pending?"
 description: "The difference between a receipt (UPO), a MOS certificate and a certificate requested under art. 217 KPA."
 date: 2026-08-28
-lastmod: 2026-12-17
+lastmod: 2026-12-18
 instytucje: ["Wojewoda", "Urząd do Spraw Cudzoziemców"]
 lata: ["2026"]
 uwaga_prawna: true
@@ -11,7 +11,7 @@ tematy:
 - Poradniki
 ---
 
-*Reviewed on 17.12.2026.*
+*Reviewed on 18.12.2026.*
 
 Ask exactly what fact needs to be confirmed and as of which date. **UPO** is a receipt. The voivode makes the filing certificate available in [MOS](https://www.gov.pl/web/udsc/info-mos) after checking the conditions. If it is missing, keep the UPO, check for requests and ask the office in writing about verification.
 
@@ -42,5 +42,7 @@ Respond to a request (**wezwanie**) by its deadline. For a notice (**zawiadomien
 A **refusal** to issue the certificate or confirm the requested content takes the form of a *postanowienie* (order). Read the appeal instructions (*pouczenie*). You have **7 days** to file a **zażalenie** from service of the order or, if announced orally to the party, from that announcement ([art. 141 § 2 and 219 KPA](https://eli.gov.pl/api/acts/DU/2025/1691/text.pdf)). A ponaglenie is no substitute.
 
 Generally, address the zażalenie to the higher authority and file it through the authority that issued the order. Keep proof of service and dispatch ([art. 129 § 1 and 144 KPA](https://eli.gov.pl/api/acts/DU/2025/1691/text.pdf)).
+
+Address the **ponaglenie about the certificate** to the higher authority. File through the voivode handling the request ([art. 37 § 3 KPA](https://eli.gov.pl/api/acts/DU/2025/1691/text.pdf), [II SAB/Wr 1056/25](https://orzeczenia.nsa.gov.pl/doc/0909A565AF)). Ask the office which authority handles this particular certificate. If there is no reply, check [legal aid for foreigners](https://www.gov.pl/web/nieodplatna-pomoc/pomoc-dla-cudzoziemcow).
 
 If inaction continues after the ponaglenie, check whether you can complain to the WSA about failure to handle the **certificate request**. A demand for a residence decision concerns different proceedings ([art. 3 § 2 pkt 8, 53 § 2b, 54 and 149 PPSA](https://eli.gov.pl/api/acts/DU/2026/143/text.pdf)).

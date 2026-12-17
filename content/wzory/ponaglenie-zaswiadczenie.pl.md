@@ -2,7 +2,7 @@
 title: "Ponaglenie po złożeniu wniosku o zaświadczenie (KPA)"
 description: "Jak sprawdzić termin i opisać bezczynność wojewody w sprawie odrębnego zaświadczenia."
 date: 2026-08-28
-lastmod: 2026-12-17
+lastmod: 2026-12-18
 instytucje: ["Wojewoda", "Urząd do Spraw Cudzoziemców"]
 lata: ["2026"]
 uwaga_prawna: true
@@ -12,17 +12,17 @@ tematy:
 - Wzory pism
 ---
 
-*Sprawdzono 17.12.2026.*
+*Sprawdzono 18.12.2026.*
 
 **Tylko odrębny wniosek z [art. 217 KPA](https://eli.gov.pl/api/acts/DU/2025/1691/text.pdf).** Termin 7 dni nie dotyczy decyzji pobytowej ani zaświadczenia wydawanego z urzędu przez MOS ([art. 108, 206, 222a](https://eli.gov.pl/api/acts/DU/2025/1079/text/U/D20251079Lj.pdf)). Jeśli brakuje dokumentu w MOS, [sprawdź procedurę](/poradniki/zaswiadczenie-w-sprawie-pobytowej/).
 
-Użyj wzoru, gdy wojewoda nadal nie rozpatrzył [wniosku o zaświadczenie](/wzory/wniosek-o-zaswiadczenie/) mimo upływu terminu. Jeśli czekasz na zezwolenie na pobyt czasowy, sprawdź [ponaglenie w sprawie głównej](/wzory/ponaglenie-bezczynnosc/).
+Użyj wzoru dopiero po upływie terminu, jeśli wojewoda nadal nie rozpatrzył [wniosku o zaświadczenie](/wzory/wniosek-o-zaswiadczenie/). Po odmowie sprawdź pouczenie o **zażaleniu**. Czekasz na zezwolenie? Zobacz [ponaglenie w sprawie pobytu](/wzory/ponaglenie-bezczynnosc/).
+
+[Przejdź do treści pisma](#letter)
 
 ## Czy termin już minął
 
 Urząd powinien wydać zaświadczenie na wniosek bez zbędnej zwłoki, najpóźniej w ciągu **7 dni**. Licz dni kalendarzowe od dnia po wpływie wniosku do właściwego organu (elektronicznie sprawdź datę wystawienia dowodu otrzymania). Gdy termin kończy się w sobotę lub dzień ustawowo wolny od pracy, przesuń koniec na pierwszy dzień, który nie jest sobotą ani dniem ustawowo wolnym ([art. 57, 61 i 217 § 3 KPA](https://eli.gov.pl/api/acts/DU/2025/1691/text.pdf)).
-
-Przykład bez przerw i świąt. Wniosek wpłynął w poniedziałek. Wtorek jest dniem pierwszym, kolejny poniedziałek siódmym. Nie licz od nadania listu ani od złożenia wniosku pobytowego. Sprawdź dowód otrzymania (DOR), a nie tylko dowód wysłania (DWS).
 
 Na **wezwanie** odpowiedz w podanym terminie. Przy **zawiadomieniu** sprawdź przyczynę i nowy termin. Gdy urząd milczy, przed zarzutem bezczynności sprawdź doręczenie, braki i okresy niewliczane do terminu ([art. 35–37, 64 i 261 KPA](https://eli.gov.pl/api/acts/DU/2025/1691/text.pdf)).
 
@@ -34,11 +34,11 @@ Zażalenie co do zasady kierujesz do organu wyższego stopnia za pośrednictwem 
 
 ## Do kogo skierować ponaglenie
 
-Wpisz numer sprawy pobytowej, ale daty nadania i wpływu weź z dowodów dotyczących **wniosku o zaświadczenie**. Podaj żądane fakty, przebieg sprawy i obliczenie terminu. Złóż przez wojewodę rozpatrującego ten wniosek. Ustal organ wyższego stopnia dla zaświadczenia w pouczeniu lub w urzędzie. Nie przepisuj go automatycznie ze sprawy pobytowej ([art. 17 i 37 KPA](https://eli.gov.pl/api/acts/DU/2025/1691/text.pdf)).
+**Ponaglenie w sprawie zaświadczenia** skieruj do organu wyższego stopnia za pośrednictwem wojewody rozpatrującego wniosek ([art. 37 § 3 KPA](https://eli.gov.pl/api/acts/DU/2025/1691/text.pdf), [II SAB/Wr 1056/25](https://orzeczenia.nsa.gov.pl/doc/0909A565AF)). Zapytaj urząd, który organ jest właściwy dla tego zaświadczenia. Jeśli urząd nie odpowiada, sprawdź [pomoc prawną dla cudzoziemców](https://www.gov.pl/web/nieodplatna-pomoc/pomoc-dla-cudzoziemcow).
 
-Organem wyższego stopnia wobec wojewody jest co do zasady właściwy minister ([art. 17 pkt 2 KPA](https://eli.gov.pl/api/acts/DU/2025/1691/text.pdf)). W sprawach objętych [art. 22 ust. 2 ustawy o cudzoziemcach](https://eli.gov.pl/api/acts/DU/2025/1079/text/U/D20251079Lj.pdf) organem wyższego stopnia jest **Szef Urzędu do Spraw Cudzoziemców**. Jak wynika z opisu sprawy [II SAB/Po 198/25](https://orzeczenia.nsa.gov.pl/doc/04521291FD) do Szefa trafiły zażalenia na odmowę potwierdzenia złożenia wniosku pobytowego. To przykład praktyki przy odmowie. Nie przesądza właściwości dla każdego ponaglenia z działu VII KPA. Przed podpisaniem potwierdź, który przepis obejmuje żądane dane. Dołącz wniosek, dowód wpływu i korespondencję.
+Zasadniczo organem wyższego stopnia jest właściwy minister ([art. 17 pkt 2 KPA](https://eli.gov.pl/api/acts/DU/2025/1691/text.pdf)). W sprawach objętych [art. 22 ust. 2 ustawy o cudzoziemcach](https://eli.gov.pl/api/acts/DU/2025/1079/text/U/D20251079Lj.pdf) jest nim **Szef Urzędu do Spraw Cudzoziemców**. W [II SAB/Po 198/25](https://orzeczenia.nsa.gov.pl/doc/04521291FD) przekazano mu *zażalenia na odmowę*. Nie przesądza to, kto rozpatruje ponaglenie w odrębnej sprawie z art. 217 KPA.
 
-W kopii wpisz miejscowość, datę, imię i nazwisko oraz adres. Zastąp pola w nawiasach własnymi danymi po polsku. Wymień tylko dołączone dokumenty. Usuń zbędne rubryki i podpisz pismo.
+## Treść ponaglenia w sprawie zaświadczenia {#letter}
 
 {{< wzor key="reminder" />}}
 

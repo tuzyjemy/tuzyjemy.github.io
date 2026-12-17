@@ -2,7 +2,7 @@
 title: "Request for a residence case certificate (art. 217 KPA)"
 description: "Two letters to confirm facts on file. Choose by purpose and check whether stamp duty applies."
 date: 2026-08-28
-lastmod: 2026-12-17
+lastmod: 2026-12-18
 instytucje: ["Wojewoda"]
 lata: ["2026"]
 uwaga_prawna: true
@@ -12,17 +12,18 @@ tematy:
 - Wzory pism
 ---
 
-*Reviewed on 17.12.2026.*
+*Reviewed on 18.12.2026.*
 
 **Only for a separate request under [art. 217 KPA](https://eli.gov.pl/api/acts/DU/2025/1691/text.pdf).** The 7-day limit does not cover the residence decision or a certificate issued without a separate request through MOS after verification ([art. 108, 206, 222a](https://eli.gov.pl/api/acts/DU/2025/1079/text/U/D20251079Lj.pdf)). If the MOS certificate is missing, [check the procedure](/poradniki/zaswiadczenie-w-sprawie-pobytowej/).
 
 To confirm a fact on file, such as whether the case is pending, apply to the authority holding the records. Identify the rule requiring a certificate or show your *interes prawny*, the link between the confirmation and a specific legal right or duty ([art. 217–218 KPA](https://eli.gov.pl/api/acts/DU/2025/1691/text.pdf)). A bank’s request alone may be insufficient.
 
-Ask the bank whether it needs only the receipt date or confirmation that the case is still pending. For the latter, identify the legal basis and explain why your right depends on that fact. Attach the bank’s request if available.
+- [A · ZUS child benefit (świadczenie wychowawcze)](#a--only-to-support-a-zus-child-benefit-application-świadczenie-wychowawcze)
+- [B · Bank or other purpose](#b--another-purpose-such-as-a-banks-request)
 
 ## Is stamp duty due?
 
-Give the permit type, application date, case reference, facts needed and purpose. If unsure, ask the recipient about wording, legal basis and acceptable documents. Check exclusions, exemptions and the correct municipality’s account before paying. **17 zł** is the rate for “other certificates” ([art. 2, 12 and annex, cz. II ust. 21](https://eli.gov.pl/api/acts/DU/2026/1395/text.pdf)).
+Check exclusions, exemptions and the municipality’s account before paying. **PLN 17** applies to “other certificates” ([art. 2, 12 and annex, part II item 21](https://eli.gov.pl/api/acts/DU/2026/1395/text.pdf)).
 
 **Simple confirmation of filing** a submission or other documents in an individual administrative case is exempt ([cz. II ust. 21](https://eli.gov.pl/api/acts/DU/2026/1395/text.pdf), exemption pkt 9). You can ask for a receipt on your copy ([art. 63 § 4 KPA](https://eli.gov.pl/api/acts/DU/2025/1691/text.pdf)). A certificate of current status does not automatically qualify.
 
@@ -31,10 +32,6 @@ Give the permit type, application date, case reference, facts needed and purpose
 If duty is due, pay when filing to the municipality where the issuing authority has its seat ([art. 6 and 12](https://eli.gov.pl/api/acts/DU/2026/1395/text.pdf)). Submit proof or a certified copy for the file within 3 days of the obligation arising ([§ 2 of the regulation in force since 01.10.2026](https://eli.gov.pl/api/acts/DU/2026/1271/text.pdf)).
 
 **Pomerania example.** The [PUW form](https://wsc.gdansk.uw.gov.pl/pl/do-pobrania/inne-wnioski-wydanie-zaswiadczenia) covers pending proceedings. It also asks for nationality and date of birth and lists 17 zł and a local account. Check statutory exclusions. Do not copy the payment details or contact consent into another request. Use [PUW contact details](https://www.gov.pl/web/uw-pomorski/dane-kontaktowe) only if it is the correct office.
-
-Identify the voivode from your case correspondence even if you have moved. If the file was transferred, check who handles it now. *Sygnatura* means the reference in that correspondence. If unknown, give the application date and type.
-
-In your copy, enter the town, date, full name and address. Fill in the brackets in Polish. List only documents you enclose, remove unused fields and sign.
 
 ## A · Only to support a ZUS child benefit application (świadczenie wychowawcze)
 

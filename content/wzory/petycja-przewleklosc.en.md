@@ -2,7 +2,7 @@
 title: "Petition about the length of residence proceedings"
 description: "How to propose a change in the public interest, alone or as a group, and protect personal data."
 date: 2026-06-10
-lastmod: 2026-12-17
+lastmod: 2026-12-18
 instytucje: ["Sejm RP", "Wojewoda"]
 lata: ["2026"]
 wzor: true
@@ -13,19 +13,23 @@ tematy:
 - Petycje
 ---
 
-*Reviewed on 17.12.2026.*
+*Reviewed on 18.12.2026.*
 
 Use this petition to propose a change in the public interest. Choose a body with power to act. For your own temporary residence case, check the [ponaglenie](/wzory/ponaglenie-bezczynnosc/). A petition does not replace an appeal or pause its deadline.
+
+[Go to the letter](#letter)
 
 Polish citizenship is not required. For a legislative change, name the Sejm RP, the provision and your proposed amendment. For an operational change, for example, ask the voivode to publish monthly processing times by permit type. State the period, source and measurement method. Attach only necessary anonymised evidence ([art. 2–3 and 9](https://eli.gov.pl/api/acts/DU/2018/870/text.html)).
 
 ## Who is filing and what becomes public?
 
-For **each petitioner**, give the full name and place of residence or organisation name and registered office. Add a correspondence address. For a group repeat the entry and name its representative. Delete that line if acting alone. Support alone does not make someone a petitioner. Name the recipient, request and verifiable facts. Complete the brackets in Polish.
+Identify each petitioner. For a group, also name the representative. Supporting a petition does not make someone a petitioner.
 
 The body publishes a scan and the filing date. Publishing the petitioner’s full name or organisation name requires consent. The template gives none. Leave identifying details out of the reasons ([art. 4 and 8 of the Petitions Act](https://eli.gov.pl/api/acts/DU/2018/870/text.html)).
 
 Avoid attaching a list of supporters just to show support. Filing on behalf of a specific third party requires that party’s details and separate consent to filing in their interest. Attach it under [art. 5](https://eli.gov.pl/api/acts/DU/2018/870/text.html). It does not authorise publication.
+
+## Petition text {#letter}
 
 {{< wzor key="petition" />}}
 

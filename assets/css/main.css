@@ -710,6 +710,21 @@ h1, h2, h3, h4 { letter-spacing: -0.03em; line-height: 1.18; margin: 0; }
 
 .download-row { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 6px; }
 
+.guidance :is(h2, h3, pre)[id] { scroll-margin-top: 96px; }
+.guidance, .letter-help { overflow-wrap: anywhere; }
+.letter-help summary { color: var(--accent); cursor: pointer; font-weight: 600; }
+.letter-help summary:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
+.letter-help > p { margin: .7em 0; color: var(--muted); }
+.letter-help li + li { margin-top: .8em; }
+.letter-help li p[lang="pl"] {
+  margin-top: .3em;
+  padding-left: .8em;
+  border-left: 3px solid var(--accent);
+}
+@media (scripting: none) {
+  .guidance .template-box .copy-btn { display: none; }
+}
+
 .template-box {
   border: 1px solid var(--line);
   background: var(--surface-2);

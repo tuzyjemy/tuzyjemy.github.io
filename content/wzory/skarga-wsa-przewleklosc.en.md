@@ -2,7 +2,7 @@
 title: "Complaint to the WSA about delays in a temporary residence case"
 description: "Use this outline if you have filed a ponaglenie and are still waiting for the voivode’s decision."
 date: 2026-05-28
-lastmod: 2026-12-17
+lastmod: 2026-12-18
 instytucje: ["Wojewódzki Sąd Administracyjny"]
 lata: ["2026"]
 uwaga_prawna: true
@@ -12,7 +12,7 @@ tematy:
 - Wzory pism
 ---
 
-*Reviewed on 17.12.2026.*
+*Reviewed on 18.12.2026.*
 
 For an individual acting in person and alleging **przewlekłość** (unnecessary delay). This does not cover inaction alone, a refusal or a certificate. First file a [ponaglenie](/wzory/ponaglenie-bezczynnosc/) correctly in the same case. Then file through the voivode with the regional administrative court (WSA), normally for the seat of that authority ([art. 13, 53 § 2b and 54 PPSA](https://eli.gov.pl/api/acts/DU/2026/143/text.pdf)).
 
@@ -20,17 +20,17 @@ You need not wait for a response to a properly filed ponaglenie. Check it addres
 
 Under [art. 100d ust. 1–4](https://eli.gov.pl/api/acts/DU/2026/1293/text/U/D20261293Lj.pdf#page=55), deadlines are suspended until **04.03.2027** in the listed cases before a voivode, including temporary residence. The provision also restricts remedies for inaction and delay. Keep responding to requests on time. Check the period, your residence category and applicable EU rules before alleging a missed deadline.
 
+[Go to the letter](#letter)
+
 See [how art. 100d applies](/poradniki/art-100d-zawieszenie-terminow/). Counting from the date you sent your application alone is insufficient.
 
 The EU judgment on study permits [C‑254/25](https://eur-lex.europa.eu/legal-content/PL/TXT/HTML/?uri=CELEX:62025CJ0254) does not automatically settle work or family cases. If relying on EU law, explain why it protects you in this residence category and period.
 
 ## What to prepare
 
-Give your place of residence and address, or a service address if you have no place of residence. Include PESEL if required to have one or if you have one anyway. Otherwise remove the line. Identify the parties, court, administrative reference, infringement of law or legal interest and dates of steps taken. Enclose proof of the ponaglenie ([art. 46–47 and 57 PPSA](https://eli.gov.pl/api/acts/DU/2026/143/text.pdf)).
+Gather correspondence, delivery receipts and proof of filing the ponaglenie. Explain which step unnecessarily delayed the case ([art. 12 § 1 KPA](https://eli.gov.pl/api/acts/DU/2025/1691/text.pdf), [art. 46–47 and 57 PPSA](https://eli.gov.pl/api/acts/DU/2026/143/text.pdf)). The letter seeks a decision without specifying its outcome. The court assesses whether the breach was gross and has discretion over fines and monetary awards. Justify additional requests separately. It is best to request costs in the complaint ([art. 149, 200 and 210 PPSA](https://eli.gov.pl/api/acts/DU/2026/143/text.pdf)).
 
-Match the application, requests, replies and notices to delivery dates. Explain which gaps or repeated steps were unnecessary and why. Give the outcome of the ponaglenie if known. This letter seeks a decision without dictating its outcome. The court assesses whether the breach was gross. A fine and a payment to the complainant are discretionary. Justify additional requests separately. Ask for costs in the complaint if you want reimbursement ([art. 149, 200 and 210 PPSA](https://eli.gov.pl/api/acts/DU/2026/143/text.pdf)).
-
-In your copy, enter the town, date, full name and address. Fill in the brackets in Polish. List only documents you enclose, remove unused fields and sign.
+## Complaint to the administrative court (WSA) {#letter}
 
 {{< wzor key="court" />}}
 
@@ -38,7 +38,9 @@ In your copy, enter the town, date, full name and address. Fill in the brackets 
 
 **Paper.** File the signed original for the court with the voivode, plus copies of the complaint and attachments for the other parties, including the authority. If the court does not receive an original attachment, add a copy for its file. Keep your own set and proof of filing or posting ([art. 47 and 54 PPSA](https://eli.gov.pl/api/acts/DU/2026/143/text.pdf)).
 
-**Online.** Check the voivode’s electronic submission box (ESP) for WSA complaints in the public information bulletin (BIP). Give your electronic address. Sign the complaint and each electronic attachment with a trusted, personal or qualified signature. Save the receipt. No copies are needed, but printing charges may apply. This is a separate court procedure ([art. 46 § 2a–2b, 47 § 3, 54 § 1a and 235a PPSA](https://eli.gov.pl/api/acts/DU/2026/143/text.pdf)).
+**Online.** Search the voivodeship office’s public bulletin (BIP) for “Elektroniczna Skrzynka Podawcza” (ESP). On [gov.pl choose a complaint to an administrative court via ePUAP](https://www.gov.pl/web/gov/wyslij-pismo-ogolne). Select the voivode’s office and match its inbox to the BIP listing. Sign the complaint and each electronic attachment with a trusted, personal or qualified electronic signature. Keep the files sent and official submission receipt (UPP). No copies are needed, though printing charges may apply ([art. 46 § 2a–2b, 47 § 3, 54 § 1a and 235a PPSA](https://eli.gov.pl/api/acts/DU/2026/143/text.pdf)).
+
+Omitting your electronic address does not automatically lead to rejection. For an electronic complaint, the court uses the sending address. For a paper request for electronic service without that address, the court uses your postal address and explains the requirement ([art. 46 § 2a–2d PPSA](https://eli.gov.pl/api/acts/DU/2026/143/text.pdf#page=12)).
 
 ## Court fee and legal aid
 

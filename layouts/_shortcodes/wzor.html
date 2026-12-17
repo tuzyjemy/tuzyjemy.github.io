@@ -18,6 +18,32 @@
   {{- $text = delimit $parts "\n\n" | string -}}
 {{- end -}}
 {{- $id := printf "wzor-%d" .Ordinal -}}
+{{- if $key -}}
+  {{- $fields := hugo.Data.letterhelp.fields -}}
+  {{- $lang := .Page.Language.Lang -}}
+  {{- $tips := index hugo.Data.letterhelp $lang -}}
+  {{- $steps := index $fields.steps $key -}}
+  {{- $variant := index $tips $key -}}
+  {{- if or (not $steps) (not $tips.title) (not $tips.intro) (and (.Get "label") (not $variant)) -}}
+    {{- errorf "Missing help for %s (%s) at %s" $key $lang .Position -}}
+  {{- end -}}
+  <details class="letter-help">
+    <summary>{{ $tips.title }}{{ with $variant }} · {{ . }}{{ end }}</summary>
+    <p>{{ $tips.intro }}</p>
+    <ol>
+      {{- range $steps }}
+        {{- $step := . }}
+        <li>
+          {{- with index $tips . }}{{ . | markdownify }}
+          {{- else }}{{ errorf "Missing step %s (%s) at %s" $step $lang $.Position }}{{ end }}
+          {{- with index $fields.examples . }}
+            <p lang="pl" translate="no" class="notranslate">{{ range $i, $line := split . "\n" }}{{ if $i }}<br>{{ end }}{{ $line }}{{ end }}</p>
+          {{- end }}
+        </li>
+      {{- end }}
+    </ol>
+  </details>
+{{- end -}}
 <div class="template-box">
   <button class="btn btn-sm copy-btn" type="button" data-copy="#{{ $id }}"
           data-copied-label="{{ i18n "copied" }}" data-manual="{{ i18n "copy_manual" }}">

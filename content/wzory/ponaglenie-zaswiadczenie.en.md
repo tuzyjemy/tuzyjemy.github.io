@@ -2,7 +2,7 @@
 title: "Ponaglenie for a delayed certificate requested under the KPA"
 description: "Check the deadline and describe the voivode’s failure to deal with a separate certificate request."
 date: 2026-08-28
-lastmod: 2026-12-17
+lastmod: 2026-12-18
 instytucje: ["Wojewoda", "Urząd do Spraw Cudzoziemców"]
 lata: ["2026"]
 uwaga_prawna: true
@@ -12,17 +12,17 @@ tematy:
 - Wzory pism
 ---
 
-*Reviewed on 17.12.2026.*
+*Reviewed on 18.12.2026.*
 
 **Only for a separate request under [art. 217 KPA](https://eli.gov.pl/api/acts/DU/2025/1691/text.pdf).** The 7-day limit does not cover the residence decision or a certificate issued without a separate request through MOS after verification ([art. 108, 206, 222a](https://eli.gov.pl/api/acts/DU/2025/1079/text/U/D20251079Lj.pdf)). If the MOS certificate is missing, [check the procedure](/poradniki/zaswiadczenie-w-sprawie-pobytowej/).
 
-Use this letter if the deadline has passed and the voivode has not dealt with your [certificate request](/wzory/wniosek-o-zaswiadczenie/). For a temporary residence permit, see the [ponaglenie for the main case](/wzory/ponaglenie-bezczynnosc/).
+Use this letter only after the deadline if the voivode has not dealt with your [certificate request](/wzory/wniosek-o-zaswiadczenie/). For a refusal, check the instructions for a **zażalenie**. Waiting for a permit? See the [residence letter](/wzory/ponaglenie-bezczynnosc/).
+
+[Go to the letter](#letter)
 
 ## Has the deadline passed?
 
 The separate certificate is due without undue delay, within **7 days**. Count calendar days starting the day after the competent authority receives the request (online, check the issue date of the proof of receipt). If the last day is a Saturday or statutory day off, move to the next day that is neither ([art. 57, 61 and 217 § 3 KPA](https://eli.gov.pl/api/acts/DU/2025/1691/text.pdf)).
-
-Example without holidays or pauses. A request arrives on Monday. Tuesday is day one and the following Monday is day seven. Do not count from posting or from your residence application. Check the proof of receipt (DOR) as well as dispatch (DWS).
 
 Respond to a request (**wezwanie**) by its deadline. For a notice (**zawiadomienie**), check the reason and new deadline. If the office is silent, check delivery, missing items and periods excluded from the calculation before alleging inaction ([art. 35–37, 64 and 261 KPA](https://eli.gov.pl/api/acts/DU/2025/1691/text.pdf)).
 
@@ -34,11 +34,11 @@ Generally, address the zażalenie to the higher authority and file it through th
 
 ## Who should receive the ponaglenie?
 
-Give the residence case reference but take the dispatch and receipt dates from the **certificate request** records. List the facts requested, steps taken and deadline calculation. File through the voivode handling that request. Confirm the higher authority for this certificate from the instructions or with the office. Do not assume it is the one handling residence appeals ([art. 17 and 37 KPA](https://eli.gov.pl/api/acts/DU/2025/1691/text.pdf)).
+Address the **ponaglenie about the certificate** to the higher authority. File through the voivode handling the request ([art. 37 § 3 KPA](https://eli.gov.pl/api/acts/DU/2025/1691/text.pdf), [II SAB/Wr 1056/25](https://orzeczenia.nsa.gov.pl/doc/0909A565AF)). Ask the office which authority handles this particular certificate. If there is no reply, check [legal aid for foreigners](https://www.gov.pl/web/nieodplatna-pomoc/pomoc-dla-cudzoziemcow).
 
-For a voivode, the general rule points to the competent minister ([art. 17 pkt 2 KPA](https://eli.gov.pl/api/acts/DU/2025/1691/text.pdf)). For matters within [art. 22 ust. 2 of the Foreigners Act](https://eli.gov.pl/api/acts/DU/2025/1079/text/U/D20251079Lj.pdf) the higher authority is **Szef Urzędu do Spraw Cudzoziemców**. In [II SAB/Po 198/25](https://orzeczenia.nsa.gov.pl/doc/04521291FD) the Head received appeals against refusal to confirm filing a residence application. That example of a refusal does not establish jurisdiction for every ponaglenie under Part VII of the KPA. Confirm the rule covering your request before signing. Enclose the request, proof of receipt and correspondence.
+The competent minister is generally the higher authority ([art. 17 point 2 KPA](https://eli.gov.pl/api/acts/DU/2025/1691/text.pdf)). In matters covered by [art. 22(2) of the Foreigners Act](https://eli.gov.pl/api/acts/DU/2025/1079/text/U/D20251079Lj.pdf) it is **Szef Urzędu do Spraw Cudzoziemców**. In [II SAB/Po 198/25](https://orzeczenia.nsa.gov.pl/doc/04521291FD) that office received *challenges to refusals (zażalenia)*. This does not establish who handles a ponaglenie for a separate art. 217 KPA request.
 
-In your copy, enter the town, date, full name and address. Fill in the brackets in Polish. List only documents you enclose, remove unused fields and sign.
+## Letter about a delayed certificate {#letter}
 
 {{< wzor key="reminder" />}}
 

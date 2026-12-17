@@ -2,7 +2,7 @@
 title: "Jak potwierdzić złożenie wniosku lub stan sprawy pobytowej?"
 description: "Czym różnią się UPO, zaświadczenie z MOS i zaświadczenie na wniosek z art. 217 KPA."
 date: 2026-08-28
-lastmod: 2026-12-17
+lastmod: 2026-12-18
 instytucje: ["Wojewoda", "Urząd do Spraw Cudzoziemców"]
 lata: ["2026"]
 uwaga_prawna: true
@@ -11,7 +11,7 @@ tematy:
 - Poradniki
 ---
 
-*Sprawdzono 17.12.2026.*
+*Sprawdzono 18.12.2026.*
 
 Najpierw zapytaj, jaki fakt i na jaki dzień trzeba potwierdzić. **UPO** to poświadczenie odbioru wniosku. Dopiero po weryfikacji warunków wojewoda udostępnia w [MOS](https://www.gov.pl/web/udsc/info-mos) zaświadczenie o złożeniu wniosku. Jeśli go brakuje, zachowaj UPO, sprawdź wezwania i zapytaj urząd na piśmie o wynik weryfikacji.
 
@@ -42,5 +42,7 @@ Na **wezwanie** odpowiedz w podanym terminie. Przy **zawiadomieniu** sprawdź pr
 **Odmowa** wydania zaświadczenia lub potwierdzenia żądanej treści ma formę *postanowienia*. Sprawdź *pouczenie*. Przysługuje **zażalenie** w ciągu **7 dni** od doręczenia postanowienia, a przy ustnym ogłoszeniu stronie od tego ogłoszenia ([art. 141 § 2 i 219 KPA](https://eli.gov.pl/api/acts/DU/2025/1691/text.pdf)). Ponaglenie go nie zastąpi.
 
 Zażalenie co do zasady kierujesz do organu wyższego stopnia za pośrednictwem organu, który wydał postanowienie. Zachowaj dowód doręczenia i nadania ([art. 129 § 1 i 144 KPA](https://eli.gov.pl/api/acts/DU/2025/1691/text.pdf)).
+
+**Ponaglenie w sprawie zaświadczenia** skieruj do organu wyższego stopnia za pośrednictwem wojewody rozpatrującego wniosek ([art. 37 § 3 KPA](https://eli.gov.pl/api/acts/DU/2025/1691/text.pdf), [II SAB/Wr 1056/25](https://orzeczenia.nsa.gov.pl/doc/0909A565AF)). Zapytaj urząd, który organ jest właściwy dla tego zaświadczenia. Jeśli urząd nie odpowiada, sprawdź [pomoc prawną dla cudzoziemców](https://www.gov.pl/web/nieodplatna-pomoc/pomoc-dla-cudzoziemcow).
 
 Jeśli po ponagleniu bezczynność trwa, sprawdź możliwość skargi do WSA dotyczącej rozpatrzenia **wniosku o zaświadczenie**. Żądanie decyzji pobytowej dotyczy innego postępowania ([art. 3 § 2 pkt 8, 53 § 2b, 54 i 149 PPSA](https://eli.gov.pl/api/acts/DU/2026/143/text.pdf)).

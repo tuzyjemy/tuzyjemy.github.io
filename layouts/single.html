@@ -24,7 +24,7 @@
 
       {{ partial "article-notices.html" . }}
 
-      <div class="prose">
+      <div class="prose{{ if in (slice "wzory" "poradniki") .Section }} guidance{{ end }}">
         {{ if eq .Section "publikacje" }}
           {{ replaceRE `(?s)(<table.*?</table>)` `<div class="archive-table" tabindex="0">$1</div>` .Content | safeHTML }}
         {{ else }}
