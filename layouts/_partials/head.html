@@ -63,7 +63,12 @@
   {{ with resources.Get "css/redesign.css" | resources.ExecuteAsTemplate "css/redesign.css" . | minify | fingerprint }}
     <link rel="stylesheet" href="{{ .RelPermalink }}" integrity="{{ .Data.Integrity }}">
   {{ end }}
-  {{ if .IsPage }}
+  {{ if eq .Section "orzeczenia" }}
+    <meta name="referrer" content="no-referrer">
+    {{ with resources.Get "css/orzeczenia.css" | minify | fingerprint }}
+      <link rel="stylesheet" href="{{ .RelPermalink }}" integrity="{{ .Data.Integrity }}">
+    {{ end }}
+  {{ else if .IsPage }}
     {{ with resources.Get "css/publication.css" | minify | fingerprint }}
       <link rel="stylesheet" href="{{ .RelPermalink }}" integrity="{{ .Data.Integrity }}">
     {{ end }}

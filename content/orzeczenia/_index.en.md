@@ -1,51 +1,14 @@
 ---
 title: "Court rulings"
-description: "Our database of WSA and NSA rulings in residence cases — linked to CBOSA or marked with its other source."
+description: "We collect administrative court rulings on residence applications in Poland. Find a case and see what the court decided."
 ---
 
-We collect administrative court rulings in residence-legalisation cases. Most entries can be
-checked in [CBOSA](https://orzeczenia.nsa.gov.pl/); cases from the WSA in Warsaw come from
-that court's register and are marked in the table.
+Each row represents one WSA ruling. A case number may appear on several dates. The dataset covers a selection of residence cases. The share of favourable outcomes does not predict the chances of success in an individual case.
 
-## What these numbers say
+Tu Żyjemy assesses outcomes from the complainant’s perspective. We classify a ruling as procedural if it has at least one confirmed procedural reason, even when other reasons apply. “No merits ruling” means we do not score that outcome on the merits in our statistics. Pending cases are marked separately. We exclude entries awaiting verification and rulings whose nature we could not establish.
 
-**When the court assesses a case on the merits, the applicant wins in almost 9 cases out
-of 10** ({{< orz merits_won >}} of {{< orz merits_all >}}). That is the real answer to
-"is it worth going to court".
+The merits group includes favourable outcomes and adverse outcomes with a substantive reason and no procedural reason. This statistical grouping includes some orders on individual motions. The analysis date is the most recent analysis of any WSA ruling in the dataset. Coverage periods can vary by court.
 
-And since October 2025, when the courts followed the NSA line and stopped applying the
-art. 100d suspension directly, it is better still: **{{< orz since_pct >}} of merits cases
-won** ({{< orz since_won >}} of {{< orz since_all >}}). The courts that changed are exactly
-the ones that used to dismiss most — Wrocław and Gliwice. We explain what happened in
-[the guide to art. 100d](/poradniki/art-100d-zawieszenie-terminow/).
+The row shows the WSA outcome. The details separately show the outcome after the last confirmed NSA review of this specific ruling. Other links to NSA and the filing of a cassation appeal alone do not change the recorded outcome.
 
-But half the cases in this database **never reach a decision on the merits** — they end in
-a procedural ruling, and then the applicant never wins. Here is the important part: those
-losses mostly do not mean the court sided with the office. They come from avoidable
-procedural mistakes — the most common ones are in the table below the list of rulings.
-
-The court fee is **100 zł**, and if your finances are difficult you can apply for legal aid
-(*prawo pomocy*). A reminder (*ponaglenie*) is a precondition for the complaint. Both
-obstacles can be cleared, and we describe both step by step:
-
-- [Reminder template](/wzory/ponaglenie-bezczynnosc/) — file it **before** going to court
-- [WSA complaint template](/wzory/skarga-wsa-przewleklosc/) — covering the fee and legal aid
-
-{{< notatka >}}
-**Being straight about this data.** Most entries carry a link to CBOSA and you can check each
-one at source. Cases from the WSA in Warsaw, however, come from **that court's own register**
-(as at 24.07.2026) and are absent from the public CBOSA database — the court supplies the
-text on request. We mark them in the table as "not in CBOSA" so it is visible what cannot be
-opened in one click. Entries we flagged as needing review were left out. The database is
-still being filled in, so **this is not complete statistics for all cases**.
-
-Many cases are heard in **simplified proceedings**, where the court publishes only the
-operative part with no reasoning — regardless of whether the applicant won or lost. The
-description we give for such rulings is **our description of the outcome, not a summary of
-the court's arguments**.
-
-The outcome classification is our own assessment, not a quote from the ruling. A high share
-of merits wins does not mean your case is won — only that courts in these cases usually
-side with applicants. Read the text of a ruling before relying on it — in CBOSA, or, for entries marked
-"not in CBOSA", after obtaining it from the court.
-{{< /notatka >}}
+We group case types by the wording of their subjects. The full subject and any Tu Żyjemy summary are in Polish. Categories can overlap. Their order does not indicate the weight the court gave each reason. Check the original before citing a ruling.

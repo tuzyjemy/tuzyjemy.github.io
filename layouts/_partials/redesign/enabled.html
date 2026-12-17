@@ -1,3 +1,4 @@
 {{- /* Only called by the HTML layouts. Plain documents have a separate base. */ -}}
 {{- $publication := and .IsPage (eq .Section "publikacje") -}}
-{{- return (and (eq .Language.Lang "pl") (or .IsHome $publication)) -}}
+{{- $register := and .IsSection (eq .Section "orzeczenia") -}}
+{{- return (or $register (and (eq .Language.Lang "pl") (or .IsHome $publication))) -}}

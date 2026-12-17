@@ -1,201 +1,111 @@
 {{ define "main" }}
-{{/*  Orzeczenia sądów administracyjnych w sprawach pobytowych.
-
-      Dane: assets/data/orzeczenia.csv — nasza własna baza, zbudowana
-      z CBOSA i z wykazu WSA w Warszawie. Pozycje bez odnośnika do CBOSA
-      oznaczamy w tabeli — sąd udostępnia ich treść na wniosek.
-      Kolumny: data | sad | sygnatura | wynik | charakter | rodzaj |
-               opis | link | nsa_sygnatura | nsa_link | nsa_zmienil   */}}
-{{ $rows := partialCached "orz-rows.html" . }}
-
-{{/* Od października 2025 r. WSA we Wrocławiu i w Gliwicach przestały stosować
-     zawieszenie z art. 100d wprost i poszły za linią NSA z maja–czerwca 2025 r.
-     Ta data dzieli bazę na okres „przed" i „po" — patrz tabela wg lat niżej. */}}
-{{ $nsaCut := "2025-10-01" }}
-{{ $mer := where $rows "charakter" "Merytoryczny" }}
-{{ $merPos := len (where $mer "wynik" "Pozytywny") }}
-{{ $merNow := where $mer "data" "ge" $nsaCut }}
-{{ $merNowPos := len (where $merNow "wynik" "Pozytywny") }}
-{{ $pctAll := "" }}{{ if $mer }}{{ $pctAll = lang.FormatPercent 0 (mul (div (float $merPos) (len $mer)) 100) }}{{ end }}
-{{ $pctNow := "" }}{{ if $merNow }}{{ $pctNow = lang.FormatPercent 0 (mul (div (float $merNowPos) (len $merNow)) 100) }}{{ end }}
-
-<div class="shell">
-  <header class="page-head">
-    <h1>{{ i18n "menu_orzeczenia" }}</h1>
-    {{ with .Description }}<p class="lead">{{ . }}</p>{{ end }}
-    {{/* Liczby w zdaniu wiodącym liczymy z danych — w opisie w front matterze
-         musiałyby być wpisane na sztywno i rozjechałyby się z tabelą. */}}
-    {{ if and $pctAll $pctNow }}
-      <p class="lead lead-sub">{{ i18n "orz_lead" (dict "merits" $pctAll "since" $pctNow) }}</p>
-    {{ end }}
-  </header>
-
-  {{ with .Content }}<div class="prose" style="margin-bottom:28px">{{ . }}</div>{{ end }}
-
-  {{ if $rows }}
-    {{ $proc := len (where $rows "charakter" "Procesowy") }}
-    {{ $courts := len (uniq (apply $rows "index" "." "sad")) }}
-    <section class="stat-row" aria-label="{{ i18n "orz_summary" }}">
-      <div class="stat-box stat-hero">
-        <b>{{ $pctAll }}</b>
-        <span>{{ i18n "orz_merits_win" }}</span>
-      </div>
-      {{ if $merNow }}
-        <div class="stat-box stat-hero">
-          <b>{{ $pctNow }}</b><span>{{ i18n "orz_since_nsa" }}</span>
-        </div>
-      {{ end }}
-      <div class="stat-box"><b>{{ $merPos }}/{{ len $mer }}</b><span>{{ i18n "orz_merits_count" }}</span></div>
-      <div class="stat-box"><b>{{ $proc }}</b><span>{{ i18n "orz_procedural" }}</span></div>
-      <div class="stat-box"><b>{{ len $rows }}</b><span>{{ i18n "orz_total" }}</span></div>
-    </section>
-
-    {{/* Rozbicia liczone z danych, żeby nie rozjechały się z tabelą
-         przy kolejnej aktualizacji bazy. */}}
-    {{ $byYear := dict }}
-    {{ range $mer }}
-      {{ $y := substr .data 0 4 }}
-      {{ $byYear = merge $byYear (dict $y ((index $byYear $y | default slice) | append .)) }}
-    {{ end }}
-    {{ $byCourt := dict }}
-    {{ range $mer }}
-      {{ $byCourt = merge $byCourt (dict .sad ((index $byCourt .sad | default slice) | append .)) }}
-    {{ end }}
-
-    {{/* Najczęstsze przyczyny rozstrzygnięć procesowych — liczone z danych.
-         Jedna sprawa może mieć kilka przyczyn naraz, więc kolumny się nie sumują. */}}
-    {{ $procRows := where $rows "charakter" "!=" "Merytoryczny" }}
-    {{ $reasons := slice
-        (dict "key" "orz_r_fee"        "match" "nie uiszczono należnego wpisu")
-        (dict "key" "orz_r_pesel"      "match" "numeru PESEL")
-        (dict "key" "orz_r_withdrawn"  "match" "cofnął skargę")
-        (dict "key" "orz_r_ponaglenie" "match" "uprzedniego wniesienia ponaglenia") }}
-    {{ $counted := slice }}
-    {{ range $reasons }}
-      {{ $n := 0 }}
-      {{ $m := .match }}
-      {{ range $procRows }}{{ if in .przyczyna $m }}{{ $n = add $n 1 }}{{ end }}{{ end }}
-      {{ $counted = $counted | append (dict "key" .key "n" $n) }}
-    {{ end }}
-
-    <section class="chart-block avoidable">
-      <h2>{{ i18n "orz_avoid_title" }}</h2>
-      <p class="chart-note">{{ i18n "orz_avoid_note" }}</p>
-      <table class="data-table">
-        <thead><tr><th>{{ i18n "orz_reason" }}</th><th class="num">{{ i18n "orz_cases" }}</th></tr></thead>
-        <tbody>
-          {{ range sort $counted "n" "desc" }}
-            <tr><td>{{ i18n .key }}</td><td class="num"><b>{{ .n }}</b></td></tr>
-          {{ end }}
-        </tbody>
-      </table>
-    </section>
-
-    <div class="breakdowns">
-      <section class="chart-block">
-        <h2>{{ i18n "orz_by_year" }}</h2>
-        <p class="chart-note">{{ i18n "orz_by_year_note" }}</p>
-        <table class="data-table">
-          <thead><tr><th>{{ i18n "meta_rok" }}</th><th class="num">{{ i18n "orz_merits_short" }}</th><th class="num">%</th></tr></thead>
-          <tbody>
-            {{ range $y := sort (slice) }}{{ end }}
-            {{ range $y, $v := $byYear }}
-              {{ $w := len (where $v "wynik" "Pozytywny") }}
-              <tr><td>{{ $y }}</td><td class="num">{{ $w }} / {{ len $v }}</td>
-                  <td class="num"><b>{{ lang.FormatPercent 1 (mul (div (float $w) (len $v)) 100) }}</b></td></tr>
-            {{ end }}
-          </tbody>
-        </table>
-      </section>
-
-      <section class="chart-block">
-        <h2>{{ i18n "orz_by_court" }}</h2>
-        <p class="chart-note">{{ i18n "orz_by_court_note" }}</p>
-        <table class="data-table">
-          <thead><tr><th>{{ i18n "meta_sad" }}</th><th class="num">{{ i18n "orz_merits_short" }}</th><th class="num">%</th></tr></thead>
-          <tbody>
-            {{ range $c, $v := $byCourt }}
-              {{ if ge (len $v) 40 }}
-                {{ $w := len (where $v "wynik" "Pozytywny") }}
-                <tr><td>{{ $c }}</td><td class="num">{{ $w }} / {{ len $v }}</td>
-                    <td class="num"><b>{{ lang.FormatPercent 1 (mul (div (float $w) (len $v)) 100) }}</b></td></tr>
-              {{ end }}
-            {{ end }}
-          </tbody>
-        </table>
-      </section>
-    </div>
-
-    {{ $sady := sort (uniq (apply $rows "index" "." "sad")) }}
-    {{ $lata := sort (uniq (apply (apply $rows "index" "." "data") "substr" "." 0 4)) }}
-    <div data-filterable>
-      <div class="filters">
-        <div class="filter-row">
-          <label class="visually-hidden" for="q-orz">{{ i18n "search_placeholder" }}</label>
-          <input class="search-input" id="q-orz" type="search" placeholder="{{ i18n "orz_search" }}">
-          <button class="chip" type="button" data-clear>{{ i18n "clear_filters" }}</button>
-        </div>
-        <div class="filter-row">
-          <label>{{ i18n "meta_sad" }}</label>
-          {{ range $sady }}<button class="chip" type="button" aria-pressed="false" data-facet="sad" data-value="{{ . }}">{{ . }}</button>{{ end }}
-        </div>
-        <div class="filter-row">
-          <label>{{ i18n "meta_wynik" }}</label>
-          {{ range slice "Pozytywny" "Negatywny" }}<button class="chip" type="button" aria-pressed="false" data-facet="wynik" data-value="{{ . }}">{{ . }}</button>{{ end }}
-        </div>
-        <div class="filter-row">
-          <label>{{ i18n "orz_character" }}</label>
-          {{ range slice "Merytoryczny" "Procesowy" }}<button class="chip" type="button" aria-pressed="false" data-facet="charakter" data-value="{{ . }}">{{ . }}</button>{{ end }}
-        </div>
-        <div class="filter-row">
-          <label>{{ i18n "meta_rok" }}</label>
-          {{ range $lata }}<button class="chip" type="button" aria-pressed="false" data-facet="rok" data-value="{{ . }}">{{ . }}</button>{{ end }}
-        </div>
-        <div class="filter-summary">
-          {{ i18n "showing_count" }} <b data-count>{{ len $rows }}</b> {{ i18n "of_total" }} {{ len $rows }}
-        </div>
-      </div>
-
-      <div class="table-wrap">
-        <table class="data-table orz-table">
-          <thead>
-            <tr>
-              <th>{{ i18n "meta_rok" }}</th>
-              <th>{{ i18n "meta_sygnatura" }}</th>
-              <th>{{ i18n "meta_sad" }}</th>
-              <th>{{ i18n "meta_wynik" }}</th>
-              <th>{{ i18n "meta_temat" }}</th>
-            </tr>
-          </thead>
-          <tbody>
-            {{- range $rows }}
-            <tr data-item data-sad="{{ .sad }}" data-wynik="{{ .wynik }}" data-charakter="{{ .charakter }}" data-rok="{{ substr .data 0 4 }}" data-search="{{ .sygnatura }} {{ .nsaSyg }} {{ .rodzaj }}">
-              <td class="num">{{ .data }}</td>
-              {{/* Pozycje z wykazu WSA w Warszawie nie mają odnośnika do CBOSA —
-                   zamiast martwego linku pokazujemy sygnaturę i znacznik. */}}
-              <td>
-                {{ if .link }}<a href="{{ .link }}" rel="noopener">{{ .sygnatura }}</a>
-                {{- else }}{{ .sygnatura }} <span class="zrodlo-wykaz" title="{{ i18n "orz_wykaz_title" }}">{{ i18n "orz_wykaz" }}</span>
-                {{- end }}
-                {{- if .nsaSyg }}<br>
-                  {{- if .nsaLink }}<a class="nsa" href="{{ .nsaLink }}" rel="noopener">NSA {{ .nsaSyg }}</a>
-                  {{- else }}<span class="nsa">NSA {{ .nsaSyg }}</span>{{ end }}
-                {{- end }}
-              </td>
-              <td>{{ .sad }}</td>
-              <td><span class="badge{{ if eq .wynik "Pozytywny" }} badge-ok{{ else if eq .wynik "Negatywny" }} badge-warn{{ end }}">{{ .wynik }}</span>
-                {{ with .charakter }}<br><span class="charakter">{{ . }}</span>{{ end }}</td>
-              <td>{{ .rodzaj | truncate 55 }}
-                {{ if and .przyczyna (eq .charakter "Procesowy") }}<br><span class="przyczyna">{{ .przyczyna | truncate 90 }}</span>{{ end }}</td>
-            </tr>
-            {{- end }}
-          </tbody>
-        </table>
-      </div>
-      <p class="notice" data-empty hidden>{{ i18n "no_results" }}</p>
-    </div>
-  {{ else }}
-    <p class="notice notice-info">{{ i18n "empty_section" }}</p>
-  {{ end }}
+{{ $data := partialCached "orz-rows.html" . }}
+{{ $first := index $data.items 0 }}
+{{ $last := index $data.items (sub (len $data.items) 1) }}
+{{ $t := dict }}
+{{ $keys := slice
+  "analyzed" "after_positive" "after_negative" "partial"
+  "total" "courts" "updated" "search" "small" "tiny" "erase" "submit"
+  "hint" "filters" "clear" "more" "less" "sort" "new" "old"
+  "bycourt" "bysig" "byyear" "share" "copy" "copied" "copycase" "pages"
+  "page" "prev" "next" "of" "recent" "fallback" "failure" "close"
+  "apply" "done" "filterlist" "findcourt" "findreason" "nooptions" "results" "missing"
+  "empty" "retry" "reset" "popular" "fee" "power" "sign" "court"
+  "year" "kind" "nature" "result" "reasons" "appeal" "source" "available"
+  "yes" "no" "form" "judgment" "order" "closing" "casekey" "date"
+  "positive" "negative" "pending" "undecided" "merits" "procedure" "temporary" "work"
+  "permanent" "eu" "other" "review" "related" "filed" "none" "unknown"
+  "filednote" "nonenote" "wykaz" "paper" "reversed" "confirmed" "partially_modified" "unclear"
+  "newtab" "description" "nodesc" "topic" "classification" "mixed" "wsa" "interpret"
+  "after" "unconfirmed" "original" "nolink" "additional" "definition" "stats" "method"
+  "guides" "art" "ponaglenie" "complaint" "ratio" "union" "all" "scope"
+  "rulings" "sum" "sharepositive" "procedural" "overlap" "warsaw" "ordergroup" "loading"
+}}
+{{ range $keys }}
+  {{ $t = merge $t (dict . (i18n (printf "orz_%s" .))) }}
+{{ end }}
+<div class="wrap">
+<section class="opening-db" aria-labelledby="heading">
+ <h1 id="heading">{{ .Title }}</h1>
+ <p class="about-db">{{ .Description }}</p>
+ <div class="artwork">
+   {{ partial "redesign/image.html" (dict "name" "objects/court" "widths" (slice 96 128 192 256 384 512 768) "sizes" "(max-width: 700px) clamp(65px, 20.34vw, 102px), (max-width: 930px) 131px, clamp(158px, 14.95vw, 212px)" "priority" true) }}
+ </div>
+ <p class="coverage">
+   <span class="extent">
+     <strong>{{ lang.FormatNumber 0 (len $data.items) }} {{ $t.total }}</strong> · {{ len $data.courts }} {{ $t.courts }}
+   </span>
+   <span class="period"><time datetime="{{ $last.date }}">{{ time.Format "02.01.2006" $last.date }}</time>–<time datetime="{{ $first.date }}">{{ time.Format "02.01.2006" $first.date }}</time></span>
+   <span class="freshness">
+     {{ with $data.contentUpdated }}
+       {{ $t.updated }} <time datetime="{{ . }}">{{ time.Format "02.01.2006" . }}</time>
+     {{ else }}
+       {{ $t.analyzed }} <time datetime="{{ $data.lastAnalyzed }}">{{ time.Format "02.01.2006" $data.lastAnalyzed }}</time>
+     {{ end }}
+   </span>
+ </p>
+</section>
+<div class="interactive" data-source="{{ (resources.Get "data/orzeczenia.json" | fingerprint).RelPermalink }}" hidden>
+ <form class="lookup" role="search">
+  <svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="7.5"/><path d="m16 16 6 6"/></svg>
+  <input type="search" id="query" aria-label="{{ $t.search }}" aria-describedby="hint" autocomplete="off" placeholder="{{ $t.search }}">
+  <button type="button" class="erase" aria-label="{{ $t.erase }}" hidden>×</button>
+  <button type="submit" class="submit" aria-label="{{ $t.submit }}"><span>{{ $t.submit }}</span><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M2 12h19M13 4l8 8-8 8"/></svg></button>
+ </form>
+ <p id="hint">{{ $t.hint }}</p>
+ <div id="layout">
+  <aside class="filters" aria-label="{{ $t.filters }}">
+   <div id="groups"></div>
+  </aside>
+  <div class="fast"></div>
+  <div class="options">
+   <button id="dialog-open" aria-haspopup="dialog"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M2 7h5m5 0h10M2 17h10m5 0h5"/><circle cx="9.5" cy="7" r="2.5"/><circle cx="14.5" cy="17" r="2.5"/></svg><span>{{ $t.filters }}</span></button>
+   <div class="sort"><span>{{ $t.sort }}</span><select id="sort" aria-label="{{ $t.sort }}"><option value="new">{{ $t.new }}</option><option value="old">{{ $t.old }}</option><option value="court">{{ $t.bycourt }}</option><option value="sig">{{ $t.bysig }}</option></select></div>
+  </div>
+  <section id="results" aria-labelledby="total" tabindex="-1">
+   <div class="chosen"></div>
+   <div class="tools">
+    <h2 id="total" aria-live="polite" aria-atomic="true"></h2>
+    <button class="share" data-copy="selection" title="{{ $t.share }}" aria-label="{{ $t.share }}"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M10 13.8a5 5 0 007 0l3-3a5 5 0 00-7-7L11.5 5M14 10.2a5 5 0 00-7 0l-3 3a5 5 0 007 7l1.5-1.2"/></svg><span>{{ $t.copy }}</span></button>
+   </div>
+   <div id="listing"></div><nav id="paging" aria-label="{{ $t.pages }}"></nav>
+  </section>
+ </div>
 </div>
+<section class="offline">
+ <h2>{{ $t.recent }}</h2>
+ <noscript><p>{{ $t.fallback }}</p></noscript>
+ <p role="status"></p>
+ {{ range first 10 $data.items }}
+   <article>
+     <b lang="pl">{{ .sig }} · {{ index $data.courts .court 0 }}</b> · {{ time.Format "02.01.2006" .date }}
+     <p>{{ index $t .kind }} · {{ index $t .nature }} · {{ index $t .result }}</p>
+     {{ range .reasons }}<p>{{ index $data.catalog . $.Language.Lang 0 }}</p>{{ end }}
+     {{ with .doc }}<a href="https://orzeczenia.nsa.gov.pl/doc/{{ . }}" rel="noreferrer">{{ $t.original }}</a>{{ else }}{{ $t.wykaz }} · {{ $t.nolink }}{{ end }}
+   </article>
+ {{ end }}
+</section>
+</div>
+<section class="evidence" aria-labelledby="evidence-title"><div class="wrap">
+ <h2 id="evidence-title">{{ $t.stats }}</h2>
+ <div id="statistics"></div>
+ <details id="method">
+   <summary>{{ $t.method }}</summary>
+   <div id="sources"></div>
+   {{ .Content }}
+ </details>
+ <div class="guides">
+   <strong>{{ $t.guides }}</strong>
+   <a href="{{ partial "href.html" "/poradniki/art-100d-zawieszenie-terminow/" }}">{{ $t.art }}</a>
+   <a href="{{ partial "href.html" "/wzory/ponaglenie-bezczynnosc/" }}">{{ $t.ponaglenie }}</a>
+   <a href="{{ partial "href.html" "/wzory/skarga-wsa-przewleklosc/" }}">{{ $t.complaint }}</a>
+ </div>
+</div></section>
+<dialog aria-labelledby="dialog-title" id="drawer">
+ <div class="drawer-head"><h2 id="dialog-title">{{ $t.filters }}</h2><button aria-label="{{ $t.close }}" data-close>×</button></div>
+ <div id="mobile-groups"></div>
+ <div class="drawer-foot"><button data-clear>{{ $t.clear }}</button><button class="apply" aria-live="polite" aria-atomic="true" data-close></button></div>
+</dialog>
+<div id="toast" role="status" aria-live="polite"></div>
+<script type="application/json" id="orz-labels">{{ $t | jsonify | safeJS }}</script>
 {{ end }}

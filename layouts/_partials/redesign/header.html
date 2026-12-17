@@ -1,4 +1,4 @@
-{{ $home := cond .IsHome "" .Site.Home.RelPermalink }}
+{{ $join := partial "redesign/join-url.html" . }}
 <header>
   <div class="wrap head">
     {{ partial "redesign/brand.html" . }}
@@ -26,7 +26,7 @@
         {{ end }}
       </nav>
     </details>
-    <a class="topjoin" href="{{ $home }}#udzial">{{ i18n "join" }}</a>
+    <a class="topjoin" href="{{ $join }}">{{ i18n "join" }}</a>
     <details class="menumob" name="header-panels">
       <summary>
         <svg aria-hidden="true" width="24" height="16" viewBox="0 0 24 16" stroke="currentColor" stroke-width="2.2"><path d="M0 2H24M0 8H24M0 14H24"/></svg>
@@ -34,7 +34,7 @@
       </summary>
       <nav class="fly" aria-label="{{ i18n "menu_label" }}">
         {{ partial "redesign/menu.html" . }}
-        <a class="topjoin" href="{{ $home }}#udzial">{{ i18n "join" }}</a>
+        <a class="topjoin" href="{{ $join }}">{{ i18n "join" }}</a>
       </nav>
     </details>
   </div>

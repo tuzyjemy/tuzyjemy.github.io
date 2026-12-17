@@ -17,13 +17,13 @@
       </div>
     </div>
     <div class="foot-row">
-      <nav aria-label="Nawigacja w stopce">
+      <nav aria-label="{{ if eq .Language.Lang "pl" }}Nawigacja w stopce{{ else }}{{ i18n "menu_label" }}{{ end }}">
         {{ partial "redesign/menu.html" . }}
-        <a href="{{ if not .IsHome }}{{ .Site.Home.RelPermalink }}{{ end }}#udzial">{{ i18n "join" }}</a>
+        <a href="{{ partial "redesign/join-url.html" . }}">{{ i18n "join" }}</a>
       </nav>
       <div class="legal">
         <a href="{{ partial "href.html" "/prywatnosc/" }}">{{ i18n "footer_privacy" }}</a>
-        <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="license" title="{{ i18n "footer_license" }}">Treści CC BY-SA 4.0</a>
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="license" title="{{ i18n "footer_license" }}">{{ if eq .Language.Lang "pl" }}Treści {{ end }}CC BY-SA 4.0</a>
       </div>
     </div>
   </div>

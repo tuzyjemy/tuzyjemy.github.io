@@ -20,6 +20,12 @@
       <script src="{{ .RelPermalink }}" integrity="{{ .Data.Integrity }}" defer></script>
     {{ end }}
   {{ end }}
-  {{ partial "analytics.html" . }}
+  {{ if and .IsSection (eq .Section "orzeczenia") }}
+    {{ with resources.Get "js/orzeczenia.js" | js.Build (dict "minify" true) | fingerprint }}
+      <script src="{{ .RelPermalink }}" integrity="{{ .Data.Integrity }}" defer></script>
+    {{ end }}
+  {{ else }}
+    {{ partial "analytics.html" . }}
+  {{ end }}
 </body>
 </html>
