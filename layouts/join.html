@@ -1,0 +1,19 @@
+{{ define "main" }}
+  {{ $copy := .Params.join }}
+  <div class="join wrap" data-copied="{{ i18n "copied" }}" data-manual="{{ i18n "copy_manual" }}">
+    <div class="opening-join">
+      <div class="pitch">
+        <h1>{{ strings.TrimSuffix $copy.accent .Title }}<span>{{ $copy.accent }}</span></h1>
+        <p>{{ .RenderString $copy.intro }}</p>
+      </div>
+      {{ with resources.Get "images/reading-letter.webp" | fingerprint }}
+        <img class="art" src="{{ .RelPermalink }}" width="{{ .Width }}" height="{{ .Height }}" alt="">
+      {{ end }}
+      <div class="shortcuts">
+        <a class="jump" href="#contact">{{ $copy.media }}{{ partial "redesign/arrow.html" "down" }}</a>
+        <a class="jump" href="#pobytrack">{{ $copy.wait }}{{ partial "redesign/arrow.html" "down" }}</a>
+      </div>
+    </div>
+    {{ partial "join/body.html" (dict "page" . "plain" false) }}
+  </div>
+{{ end }}

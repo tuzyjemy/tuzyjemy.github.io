@@ -1,58 +1,49 @@
 ---
 title: Take action with us
-description: How to take part in Tu Żyjemy — as an individual, an informal group or an organisation.
+description: Tell us about a problem, offer your help or suggest something we could do together. See how to write your first message to Tu Żyjemy.
 date: 2026-08-01
-lastmod: 2026-09-27
+lastmod: 2026-12-18
+layout: join
+redesign_page: join
+join:
+  accent: with us
+  intro: Have you noticed a problem that affects other people too? Have an idea for change? [Write to us](#contact). Two sentences are enough.
+  media: Contact and press
+  wait: How long do others wait for a decision?
+  choose: How would you like to take part?
+  funds: We don’t collect money.
+  example: Sample message
+  copy_example: Copy example
+  copy_address: Copy address
+  other: Other ways to reach us
+  back: Choose another way to take part
+  notice: Please leave documents, case numbers and other people’s personal details out of your first message.
+  invitation: Tell us what you would like to change or what we could do together. If you’re working on a news story, you can also call us.
+  news: Follow our news on social media
+  calendar: This independent project shows how long people say they waited for a decision in their voivodeship. The figures are estimates based on participants’ reports. They don’t come from public authorities or Tu Żyjemy.
+  regions: See waiting times by voivodeship on Telegram
+  individual: Have a question about your own case?
+  guide: To confirm that you submitted an application, read our [guide to certificates](/poradniki/zaswiadczenie-w-sprawie-pobytowej/). Waiting for a decision on a temporary residence permit? [Find out when you can file a ponaglenie.](/wzory/ponaglenie-bezczynnosc/)
+  all_guides: All guides and templates
+  experience:
+    label: I see a problem or have an idea
+    hint: What works? What could improve?
+    category: Residents’ experiences
+    heading: What’s happening and who does it affect?
+    description: Describe one situation. You don’t need to have a solution. If something works well at your local office, tell us about it. You can also share a link or suggest something we could do together.
+    message: It’s hard to get an appointment at the office in our city. Could we find out together how other cities handle bookings?
+  volunteers:
+    label: I can help
+    hint: Translation, graphics, meetings
+    category: Volunteering
+    heading: Have a free evening?
+    description: Translate an invitation so more people can read it. You could also edit a text, create an illustration, share a guide or help organise a meeting. Tell us what you can do and when you’re free.
+    message: I can translate a short text from Polish into Ukrainian. I have one free evening this week. Where can I start?
+  organizations:
+    label: We’d like to work together
+    hint: Organisations and informal groups
+    category: Organisations and groups
+    heading: Suggest something we can do together
+    description: You could offer a room for one meeting, share an invitation, review a draft or support a specific action. **Taking part in one event doesn’t mean endorsing every position Tu Żyjemy takes.** Tell us what you’d like to do together.
+    message: We run a neighbourhood group and can offer a room for one meeting. Would that help?
 ---
-
-We bring people and organisations together around a shared goal. Participation is welcome in any of the areas outlined below, at a level suited to each participant’s circumstances, capacity and skills.
-
-## For organisations and informal groups {#organizations}
-
-We are looking for organisations and groups willing to help spread the word about
-our initiatives and take action together. **We are not seeking financial support.**
-We want to bring together our reach, experience and effort around a shared goal.
-
-- **Express public support.** Publish a statement supporting Tu Żyjemy or one of our initiatives. You can support us this way without helping organise activities.
-- **Help us reach people.** Share materials, spread the word about initiatives
-  and invite your community to take part.
-- **Take action together.** Help organise meetings, awareness campaigns
-  and public events.
-- **Share knowledge and experience.** Help review materials, develop proposals
-  for change and connect with other communities.
-
-[Let’s discuss working together](#contact). Tell us what your organisation or group
-works on and which activities you would like to join.
-
-## What you can do {#volunteers}
-
-- **Raise awareness of shared concerns.** Share our materials and invitations to take
-  action. Help reach people affected by the issue and those who can support change.
-- **Translate and prepare materials.** Help with translation, editing or graphics
-  to make information clear and accessible to more people.
-- **Help with collective action.** Help organise meetings and other joint activities.
-- **Share waiting-time data.** You can send information about the timeline of your
-  residence case to the independent [Kalendarz pobytu](#pobytrack) project.
-
-[Write to us](#contact) about what you would like to do and how much time you can offer.
-We will work out where to start together.
-
-## Waiting times: Kalendarz pobytu {#pobytrack}
-
-**Kalendarz pobytu** ("Residence calendar") collects information on waiting times in residence cases, broken down by voivodeship.
-
-[Check waiting times on the @pobytrack channel](https://t.me/pobytrack)
-
-You will find how long people are currently waiting in your voivodeship. You can also
-**add information about your own case** — the more reports, the more accurate the picture.
-
-{{< notatka >}}
-The channel is not part of Tu Żyjemy. The data comes from people
-handling their own cases, not from official government statistics — treat it as indicative.
-{{< /notatka >}}
-
-## Contact {#contact-heading}
-
-Write to us on Telegram or by email in any language — we will reply in your language.
-
-{{< kontakt >}}

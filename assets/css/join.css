@@ -1,0 +1,220 @@
+/* Participation pages only. The site shell and home use the source stylesheet. */
+.join {
+  overflow-wrap: anywhere;
+  border-bottom: 1px solid;
+  --gap: clamp(28px, 5vw, 82px);
+  --small: clamp(15px, 1.14vw, 17px);
+}
+.join * { min-width: 0 }
+.join [hidden] { display: none !important }
+.join [id] { scroll-margin-top: 24px }
+.join h1 { font-size: clamp(48px, 4.75vw, 70px); isolation: isolate; line-height: 1.1 }
+.join h2 { font-size: clamp(28px, 2.52vw, 38px); line-height: 1.15 }
+.join strong { font-weight: 620 }
+.join a, .copy { color: var(--accent); text-decoration: underline 1px; text-underline-offset: .2em }
+.join a:hover, .copy:hover { text-decoration-thickness: 2px }
+.join button:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px }
+.opening-join {
+  display: grid;
+  grid-template-columns: 1.35fr 1fr;
+  grid-template-rows: auto auto;
+  align-content: center;
+  align-items: center;
+  gap: 12px 5%;
+  padding: 38px 0 42px;
+}
+.pitch { align-self: end }
+.pitch p { margin-top: 24px; font-size: clamp(18px, 1.45vw, 22px); max-width: 54ch }
+.art {
+  grid-row: 1/3;
+  grid-column: 2;
+  align-self: center;
+  justify-self: end;
+  aspect-ratio: 2/1;
+  object-fit: contain;
+}
+.shortcuts, .send, .addresses, .ex-head { display: flex; align-items: center; flex-wrap: wrap; gap: 0 26px }
+.shortcuts { align-self: start }
+.join .jump, .join .external {
+  font-size: var(--ui);
+  font-weight: 600;
+  min-height: 44px;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  text-decoration: none;
+}
+.jump:hover, .external:hover { text-decoration: underline!important }
+.join .arrow { width: 1.2em; height: 1.2em; color: var(--accent) }
+.eyebrow {
+  color: var(--accent);
+  font: 680 13px/1.35 Onest, sans-serif;
+  letter-spacing: .085em;
+  text-transform: uppercase;
+}
+.join .fine, .join .newslink { color: var(--muted); font-size: var(--small); line-height: 1.5 }
+.example { margin-top: 18px; border-left: 3px solid var(--accent); padding-left: 22px }
+.ex-head { gap: 0 18px; justify-content: space-between; margin-bottom: 4px }
+.ex-head .eyebrow { color: var(--muted) }
+.words { font-size: clamp(18px, 1.45vw, 22px); line-height: 1.47; user-select: text }
+.copy {
+  background: none;
+  border: none;
+  cursor: pointer;
+  display: inline-flex;
+  gap: 7px;
+  align-items: center;
+  min-height: 44px;
+  padding: 0;
+  font: 580 15px/1.25 Onest, sans-serif;
+  text-decoration: none;
+}
+.copy:hover { text-decoration: underline }
+.feedback:empty { display: none }
+.feedback { color: var(--accent); font-size: 15px; flex-basis: 100% }
+.send { margin-top: 14px; gap: 0 24px }
+.send .mail {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  font-weight: 650;
+  font-size: 19px;
+}
+.send+.fine { margin-top: 3px }
+.reach-us, .resources {
+  display: grid;
+  grid-template-columns: 1fr 1.36fr;
+  column-gap: var(--gap);
+  padding-block: 36px 40px;
+  border-top: 1px solid var(--line);
+}
+.reach-us h2+p, .resources p { margin-top: 13px }
+.addresses { gap: 0 18px; margin-bottom: 8px }
+.addresses a {
+  display: inline-flex;
+  align-items: center;
+  font-size: clamp(20px, 1.6vw, 24px);
+  font-weight: 600;
+  min-height: 44px;
+}
+.addresses a:last-child { margin-left: auto; color: var(--ink); font-size: 20px }
+.newslink { margin-top: 18px }
+.profile-links { display: flex; align-items: center; flex-wrap: wrap; gap: 0 20px; font-weight: 550 }
+.profile-links a { display: inline-flex; align-items: center; min-height: 44px }
+
+@media (max-width: 440px) {
+  .profile-links { gap: 0 10px; justify-content: space-between }
+}
+
+@media (max-width: 374px) {
+  .profile-links {
+    display: grid;
+    grid-template-columns: repeat(3, max-content);
+    justify-content: start;
+    column-gap: 18px;
+  }
+}
+.resources { grid-template-columns: 1fr 1fr }
+.resources h2 { font-size: clamp(24px, 2.05vw, 30px) }
+.resources p { font-size: clamp(16px, 1.21vw, 18px) }
+.resources .external { margin-top: 8px }
+.picker {
+  display: grid;
+  grid-template-columns: 1fr 1.36fr;
+  gap: var(--gap);
+  border-top: 2px solid;
+  padding-block: 32px 38px;
+}
+.picker nav a {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  min-height: 94px;
+  padding: 19px 0;
+  border-bottom: 1px solid var(--line);
+  font: 600 clamp(21px, 1.8vw, 27px)/1.2 Lora, serif;
+  color: var(--ink);
+  letter-spacing: -.02em;
+  text-decoration: none;
+}
+.picker nav a:first-child { padding-top: 0; min-height: 76px }
+.picker nav a:hover, .picker nav [aria-current] { color: var(--accent) }
+.picker nav [aria-current] { border-bottom: 2px solid var(--accent) }
+.picker small {
+  display: block;
+  margin-top: 6px;
+  color: var(--muted);
+  font: 450 var(--small)/1.4 Onest, sans-serif;
+  letter-spacing: 0;
+}
+.picker nav p { margin-top: 17px }
+.answer h2 { margin: 9px 0 12px }
+.answer+.answer { margin-top: 40px }
+.join:not(.enhanced) #contact { scroll-margin-top: 145px }
+.join:not(.enhanced) #contact-heading { scroll-margin-top: 180px }
+.join .ex-head strong { font-weight: 680 }
+.join .pitch h1 span { max-width: 100% }
+.join .pitch h1 { text-wrap: balance }
+.join .answer:focus-visible h2 { text-decoration: underline 2px var(--accent); text-underline-offset: .2em }
+.enhanced .answer+.answer { margin-top: 0 }
+.again { display: none }
+
+@media (max-width: 1050px) {
+  .addresses a:last-child { margin-left: 0 }
+  .opening-join { grid-template-columns: 1.55fr 1fr; gap: 8px 3%; padding: 24px 0 }
+  .picker, .reach-us { grid-template-columns: 1fr 1.48fr; gap: 4% }
+  .shortcuts { column-gap: 18px }
+}
+
+@media (max-width: 760px) {
+  .join h1 { font-size: clamp(36px, 10.7vw, 52px) }
+  .join h2 { font-size: 27px }
+  .opening-join { display: flex; flex-direction: column; align-items: stretch; gap: 12px; padding: 17px 0 18px }
+  .pitch, .shortcuts { align-self: auto }
+  .pitch p { font-size: var(--body); margin-top: 17px }
+  .art { width: min(77%, 325px); align-self: center }
+  .join .shortcuts { column-gap: 18px }
+  .join:not(.enhanced) #contact { scroll-margin-top: 210px }
+  .join:not(.enhanced) #contact-heading { scroll-margin-top: 240px }
+  .shortcuts .jump { min-height: 40px }
+  .join .jump { font-size: 15px; gap: 4px }
+  .join .arrow { width: 18px; height: 18px }
+  .picker, .resources, .reach-us { grid-template-columns: 1fr; gap: 22px; padding: 24px 0 }
+  .picker { padding: 0 0 24px; gap: 24px }
+  .picker nav a, .picker nav a:first-child { min-height: 0; padding: 14px 0; gap: 8px; font-size: 21px }
+  .picker nav .arrow { width: 22px; height: 22px; transform: rotate(90deg) }
+  .picker small { margin-top: 3px }
+  .picker nav p { margin-top: 12px }
+  .again { display: block; margin-top: 8px }
+  .again .arrow { transform: rotate(-90deg) }
+  .answer h2 { margin: 6px 0 10px }
+  .example { padding-left: 13px; margin-top: 14px }
+  .ex-head { gap: 0 10px }
+  .ex-head .eyebrow { font-size: 11px; letter-spacing: .055em }
+  .copy { font-size: 14px; gap: 4px }
+  .send { margin-top: 10px }
+  .send .mail { min-height: 38px }
+  .reach-us { gap: 10px }
+  .addresses { gap: 0 14px }
+  .addresses a, .addresses a:last-child { font-size: 19px }
+  .resources h2 { font-size: 24px }
+  .resources .external { font-size: 15px }
+  .resources p { margin-top: 8px }
+}
+
+@media (max-width: 369px) {
+  .join:not(:lang(pl)) h1 { font-size: clamp(28px, 9vw, 33px) }
+  .join .pitch p { line-height: 1.4 }
+  .join .shortcuts .jump { min-height: 36px }
+  .join .jump { font-size: 14px }
+  .join .art { width: 58% }
+  .join .opening-join { gap: 6px; padding: 12px 0 }
+  .join .shortcuts { justify-content: start; column-gap: 12px }
+  .join .jump { gap: 2px }
+  .join .jump .arrow { width: 15px }
+  .join .pitch p { margin-top: 13px }
+  .picker small { font-size: 14px }
+  .picker nav a, .picker nav a:first-child { padding: 10px 0; font-size: 19px }
+  .ex-head { flex-direction: column; align-items: start }
+}

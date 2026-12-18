@@ -1,1 +1,5 @@
-{{- if eq .Language.Lang "pl" }}{{ if not .IsHome }}{{ .Site.Home.RelPermalink }}{{ end }}#udzial{{ else }}{{ partial "href.html" "/dolacz/" }}{{ end -}}
+{{- if and .IsHome (eq .Language.Lang "pl") -}}
+  #udzial
+{{- else -}}
+  {{- partial "href.html" "/dolacz/" -}}
+{{- end -}}
