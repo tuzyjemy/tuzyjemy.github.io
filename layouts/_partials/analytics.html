@@ -1,28 +1,16 @@
-{{- /* Statystyki odwiedzin — GoatCounter (bez ciasteczek, bez danych
-       osobowych, więc bez banera zgody). Włącza się dopiero po wpisaniu
-       kodu strony w hugo.toml (params.goatcounter) i tylko w wersji
-       produkcyjnej: `hugo server` niczego nie liczy.
-
-       Poza odsłonami liczymy też kliknięcia w pliki (PDF, DOCX…) i linki
-       zewnętrzne (Telegram, formularze, mailto:, tel:). Skrypt rozpoznaje
-       je po adresie w chwili kliknięcia, więc obejmuje każdy link — także
-       dodany później w treści — bez ręcznego oznaczania. */ -}}
-{{ with site.Params.goatcounter }}{{ if hugo.IsProduction }}
-<script data-goatcounter="https://{{ . }}.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
-<script>
-document.addEventListener('click', function (e) {
-  var a = e.target.closest && e.target.closest('a[href]');
-  if (!a || !window.goatcounter || !window.goatcounter.count) return;
-  var url = new URL(a.href, location.href);
-  if (url.hostname === "orzeczenia.nsa.gov.pl") return;
-  var isFile = /\.(pdf|docx?|odt|xlsx?|ods|zip)$/i.test(url.pathname);
-  var isExternal = url.host !== location.host;
-  if (!isFile && !isExternal) return;
-  window.goatcounter.count({
-    path: (isFile ? 'file: ' : 'out: ') + (isExternal ? url.href : url.pathname),
-    title: a.textContent.trim().slice(0, 100),
-    event: true
-  });
-});
-</script>
-{{ end }}{{ end }}
+{{- /* Opt in at build time. Never derive a metric from a visitor's URL or link. */ -}}
+{{- $allowed := .IsHome -}}
+{{- if and .IsPage .File (not .Params.redesign_page) -}}
+  {{- with index hugo.Data.pageviews .Section -}}
+    {{- $slug := $.File.TranslationBaseName -}}
+    {{- $expected := printf "%s%s/" $.CurrentSection.RelPermalink $slug -}}
+    {{- $allowed = and (in . $slug) (eq $.RelPermalink $expected) -}}
+  {{- end -}}
+{{- end -}}
+{{- if and hugo.IsProduction $allowed (not .Params.noindex) site.Params.goatcounter -}}
+  {{- with resources.Get "js/pageview.js" | js.Build (dict "minify" true) | fingerprint }}
+    <script defer src="{{ .RelPermalink }}" integrity="{{ .Data.Integrity }}"
+            data-pageview="{{ $.Permalink }}"
+            data-endpoint="https://{{ site.Params.goatcounter }}.goatcounter.com/count"></script>
+  {{- end -}}
+{{- end -}}

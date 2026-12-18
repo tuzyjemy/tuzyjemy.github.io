@@ -488,9 +488,14 @@ Strona stawia publiczne tezy o działaniu instytucji, pod nazwą inicjatywy. Dla
 - Historia gita jest publiczna i **trwała**. Plik z danymi osobowymi usunięty
   następnym commitem nadal da się odczytać. Jeśli coś takiego się stanie, trzeba
   przepisać historię (`git filter-repo`) i wymusić push.
-- Strona nie zawiera trackerów, skryptów zewnętrznych ani ciasteczek — jedyne żądanie
-  na zewnątrz to krój Inter z Google Fonts (`layouts/_partials/head.html`). Jeśli
-  chcecie usunąć i to, wgrajcie plik fontu do `static/` i podmieńcie tam odnośnik.
+- Reader fonts are served locally. Production page views use the
+  [GoatCounter pixel API](https://www.goatcounter.com/help/pixel) with just the
+  build-time path. Only language homepages and reviewed slugs in
+  `data/pageviews.yaml` qualify. Review new paths for identifiers before
+  opting in. Never include private data, search terms or case references.
+  URLs with queries or fragments and all plain documents are excluded.
+  Verify a production build offline with Node 22+, Playwright and Chrome
+  using `node tests/pageviews.cjs public`. The test intercepts all requests.
 - Do zbierania zgłoszeń używajcie narzędzi, które nie profilują użytkowników.
   Obecnie: Mobilizon (potwierdzenia obecności). Inne warte rozważenia: CryptPad,
   Framaforms, własny Nextcloud.

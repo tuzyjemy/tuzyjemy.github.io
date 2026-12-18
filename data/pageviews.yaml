@@ -1,0 +1,34 @@
+# Reviewed public article slugs. Keep new, private and case-specific paths out by default.
+publikacje:
+  - baza-orzeczen
+  - blokada-konta-bankowego
+  - korupcja-pomorski-uw
+  - odpowiedz-wojewoda-pomorski-30-11-2026
+  - odpowiedzi-na-petycje-wrzesien-2026
+  - petycja-sejm-komisja-1-12-2026
+  - petycja-sejm-legalizacja
+  - petycja-wojewoda-pomorski
+  - petycja-wojewoda-wrzesien-2026
+  - pomorskie-malopolska-dolny-slask
+  - posiedzenie-zespolu-18-12-2026
+  - protest-7-09-2026-rezultaty
+  - protest-7-wrzesnia
+  - protest-warszawa-glos-migranta
+  - przewleklosc-postepowan-pobytowych
+  - solidarnosc-z-krakowem
+  - spotkanie-10-10-2026-rezultaty
+  - spotkanie-28-09-2026-legalizacja-pobytu
+  - spotkanie-28-09-2026-rezultaty
+  - spotkanie-sterczewski-4-11-2026
+  - wspolne-rekomendacje-legalizacja-pobytu
+  - wystapienie-cyfryzacja
+  - zbiorka-podpisow
+poradniki:
+  - art-100d-zawieszenie-terminow
+  - zaswiadczenie-w-sprawie-pobytowej
+wzory:
+  - petycja-przewleklosc
+  - ponaglenie-bezczynnosc
+  - ponaglenie-zaswiadczenie
+  - skarga-wsa-przewleklosc
+  - wniosek-o-zaswiadczenie
