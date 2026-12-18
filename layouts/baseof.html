@@ -15,6 +15,13 @@
   {{ with resources.Get (cond $redesign "js/redesign.js" "js/site.js") | js.Build (dict "minify" true) | fingerprint }}
     <script src="{{ .RelPermalink }}" integrity="{{ .Data.Integrity }}" defer></script>
   {{ end }}
+  {{ if and .IsPage (in (slice "join" "postulates" "privacy") .Params.redesign_page) }}
+    {{ with resources.Get (printf "js/%s.js" .Params.redesign_page) }}
+      {{ with . | js.Build (dict "minify" true) | fingerprint }}
+        <script src="{{ .RelPermalink }}" integrity="{{ .Data.Integrity }}" defer></script>
+      {{ end }}
+    {{ end }}
+  {{ end }}
   {{ if partial "reader/enabled.html" . }}
     {{ with resources.Get "js/reader.js" | js.Build (dict "minify" true) | fingerprint }}
       <script src="{{ .RelPermalink }}" integrity="{{ .Data.Integrity }}" defer></script>

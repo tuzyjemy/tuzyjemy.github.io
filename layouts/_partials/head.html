@@ -66,6 +66,13 @@
   {{ with resources.Get "css/redesign.css" | resources.ExecuteAsTemplate "css/redesign.css" . | minify | fingerprint }}
     <link rel="stylesheet" href="{{ .RelPermalink }}" integrity="{{ .Data.Integrity }}">
   {{ end }}
+  {{ if and .IsPage (in (slice "join" "postulates" "privacy") .Params.redesign_page) }}
+    {{ with resources.Get (printf "css/%s.css" .Params.redesign_page) }}
+      {{ with . | minify | fingerprint }}
+        <link rel="stylesheet" href="{{ .RelPermalink }}" integrity="{{ .Data.Integrity }}">
+      {{ end }}
+    {{ end }}
+  {{ end }}
   {{ if and .IsSection (eq .Section "publikacje") }}
     <meta name="referrer" content="no-referrer">
     {{ with resources.Get "css/archive.css" | minify | fingerprint }}
