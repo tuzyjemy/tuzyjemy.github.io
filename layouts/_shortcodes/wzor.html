@@ -18,17 +18,25 @@
   {{- $text = delimit $parts "\n\n" | string -}}
 {{- end -}}
 {{- $id := printf "wzor-%d" .Ordinal -}}
+{{- $reader := partial "reader/enabled.html" .Page -}}
+{{- $label := .Get "label" -}}
+{{- if $reader }}<div class="letter-unit">{{ end -}}
 {{- if $key -}}
   {{- $fields := hugo.Data.letterhelp.fields -}}
   {{- $lang := .Page.Language.Lang -}}
   {{- $tips := index hugo.Data.letterhelp $lang -}}
   {{- $steps := index $fields.steps $key -}}
   {{- $variant := index $tips $key -}}
-  {{- if or (not $steps) (not $tips.title) (not $tips.intro) (and (.Get "label") (not $variant)) -}}
+  {{- if or (not $steps) (not $tips.title) (not $tips.intro) (and $label (not $variant)) -}}
     {{- errorf "Missing help for %s (%s) at %s" $key $lang .Position -}}
   {{- end -}}
-  <details class="letter-help">
-    <summary>{{ $tips.title }}{{ with $variant }} · {{ . }}{{ end }}</summary>
+  <details class="letter-help{{ if $reader }} tips{{ end }}">
+    <summary>
+      {{- $tips.title -}}
+      {{- if $reader }}{{ partial "redesign/arrow.html" "down" }}
+      {{- else }}{{ with $variant }} · {{ . }}{{ end }}{{ end -}}
+    </summary>
+    {{ if $reader }}<div class="explanation">{{ end }}
     <p>{{ $tips.intro }}</p>
     <ol>
       {{- range $steps }}
@@ -42,12 +50,24 @@
         </li>
       {{- end }}
     </ol>
+    {{ if $reader }}
+      <div class="return">
+        <button type="button" class="fold" hidden>{{ i18n "reader_close" }}{{ partial "redesign/arrow.html" "up" }}</button>
+        <a href="#{{ $id }}">{{ i18n "reader_jump" }}{{ partial "redesign/arrow.html" "down" }}</a>
+      </div>
+    </div>
+    {{ end }}
   </details>
 {{- end -}}
+{{- if $reader -}}
+  {{ partial "reader/letter.html" (dict "id" $id "label" $label "text" $text) }}
+</div>
+{{- else -}}
 <div class="template-box">
   <button class="btn btn-sm copy-btn" type="button" data-copy="#{{ $id }}"
           data-copied-label="{{ i18n "copied" }}" data-manual="{{ i18n "copy_manual" }}">
-    {{- i18n "copy_text" }}{{ with .Get "label" }} · {{ . }}{{ end -}}
+    {{- i18n "copy_text" }}{{ with $label }} · {{ . }}{{ end -}}
   </button>
   <pre id="{{ $id }}" tabindex="0"{{ if $key }} lang="pl" translate="no" class="notranslate"{{ end }}>{{ $text }}</pre>
 </div>
+{{- end -}}

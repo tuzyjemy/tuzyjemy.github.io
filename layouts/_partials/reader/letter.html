@@ -1,0 +1,22 @@
+{{- $suffix := "" -}}
+{{- with .label }}{{ $suffix = printf " · %s" . }}{{ end -}}
+<div class="actions" id="actions-{{ .id }}" tabindex="-1" hidden>
+  {{ with .label }}<span class="doc-label"><span>{{ i18n "reader_letter" }} </span>{{ . }}</span>{{ end }}
+  <button class="copy" type="button" data-copy="#{{ .id }}" aria-label="{{ i18n "reader_copy" }}{{ $suffix }}">
+    <span>{{ i18n "reader_copy" }}</span>
+    <span class="confirmation" aria-hidden="true">✓ {{ i18n "copied" }}</span>
+  </button>
+  <button class="print" type="button" aria-label="{{ i18n "reader_print" }}{{ $suffix }}">{{ i18n "reader_print" }}</button>
+</div>
+<p class="hint">{{ i18n "reader_hint" }}</p>
+<p class="feedback" role="status" aria-atomic="true" data-manual="{{ i18n "reader_manual" }}"></p>
+{{- /* A pre preserves the exact whitespace under HTML minification. Escape
+       the source before decorating fields and paragraph headings. */ -}}
+<pre class="paper notranslate" lang="pl" translate="no" tabindex="0" id="{{ .id }}">
+  {{- range $i, $paragraph := split .text "\n\n" -}}
+    {{- if $i }}{{ "\n\n" }}{{ end -}}
+    {{- $html := replaceRE `(\[[^\]\n]*\])` `<mark>$1</mark>` (htmlEscape $paragraph) -}}
+    {{- $html = replaceRE `(?m)^([A-ZĄĆĘŁŃÓŚŻŹ ]{8,})$` `<b>$1</b>` $html -}}
+    <span class="para">{{ $html | safeHTML }}</span>
+  {{- end -}}
+</pre>

@@ -279,6 +279,21 @@ attend_be_first = "Станьте первым, кто подтвердит уч
 attend_no_event = "Событие пока не настроено. Напишите нам:"
 
 # Guides and letter templates
+reader_print = "Печать"
+reader_back = "К началу"
+reader_conditions = "Когда подходит образец"
+reader_short = "Условия"
+reader_close = "Свернуть подсказку"
+reader_jump = "Перейти к письму"
+reader_sources = "Переводы польских источников"
+reader_related = "Связанные материалы"
+reader_manual = "Текст выделен. Выберите «Копировать» или нажмите Ctrl+C / ⌘C."
+reader_letter = "Письмо"
+reader_trail = "Навигация"
+reader_copy = "Копировать текст"
+reader_letter_toc = "Содержание и образцы писем"
+reader_hint = "Скопируйте текст и заполните выделенные поля в своём документе."
+
 catalogue_guide = "Инструкция"
 catalogue_letter = "Образец письма"
 catalogue_filter = "Тип материала"

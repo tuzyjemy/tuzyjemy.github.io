@@ -1,6 +1,7 @@
 # Optional display order, search synonyms and short descriptions by translation basename.
 # Unlisted pages use their own description and appear before the petition.
 zaswiadczenie-w-sprawie-pobytowej:
+  related: /wzory/wniosek-o-zaswiadczenie
   order: 10
   keywords: ZUS banku sprawa w toku urząd certyfikat wniosek potwierdzenie złożenia wniosku podanie status банка банке устно подтверждение подача
   summary:
@@ -11,6 +12,7 @@ zaswiadczenie-w-sprawie-pobytowej:
     be: "Банк просіць дакумент? Даведайцеся, чым адрозніваюцца UPO, даведка з MOS і даведка па асобнай заяве."
 
 wniosek-o-zaswiadczenie:
+  related: /poradniki/zaswiadczenie-w-sprawie-pobytowej
   order: 20
   keywords: banku bankowy jak wypełnić wzór wniosku 800+ банка банке запрос взор выдать справку заявление для банка
   summary:
@@ -21,6 +23,7 @@ wniosek-o-zaswiadczenie:
     be: "**A** — для дапамогі świadczenie wychowawcze ў ZUS. **B** — для банка ці іншай мэты. Удакладніце, што мае пацвердзіць даведка."
 
 ponaglenie-zaswiadczenie:
+  related: /poradniki/zaswiadczenie-w-sprawie-pobytowej
   order: 30
   keywords: справка справки жду справку уже подал заявление нет ответа brak odpowiedzi не выдали задержка довідка даведка ponaglenia
   summary:
@@ -31,6 +34,7 @@ ponaglenie-zaswiadczenie:
     be: "Ужо падалі асобную заяву на даведку? Праверце тэрмін яе разгляду і даведайцеся, як апісаць бяздзейнасць."
 
 art-100d-zawieszenie-terminow:
+  related: /wzory/ponaglenie-bezczynnosc
   order: 40
   keywords: karta pobytu pobyt czasowy zawiadomienie nowy termin decyzja pobytowa wstrzymanie terminów уведомление новый срок перенос сроков приостановка карта побыту карта побиту ожидание waiting delay
   summary:
@@ -41,6 +45,7 @@ art-100d-zawieszenie-terminow:
     be: "Атрымалі паведамленне пра новы тэрмін? Праверце, ці датычыцца прыпыненне тэрмінаў вашай справы."
 
 ponaglenie-bezczynnosc:
+  related: /poradniki/art-100d-zawieszenie-terminow
   order: 50
   keywords: ponaglenia w sprawie pobytu karta pobytu czekam na decyzję nowy termin decyzja pobytowa карта побыту карта побиту новый срок уведомление бездействие жду решение
   summary:
@@ -51,11 +56,13 @@ ponaglenie-bezczynnosc:
     be: "Чакаеце дазволу на часовае знаходжанне? Праверце, калі можна заявіць пра бяздзейнасць ваяводы ці зацягванне справы."
 
 skarga-wsa-przewleklosc:
+  related: /poradniki/art-100d-zawieszenie-terminow
   order: 60
   keywords: skarga na przewlekłość sąd administracyjny sądu karta pobytu pobyt czasowy decyzja pobytowa жалоба суд карта побыту карта побиту
   # The reminder is a prerequisite mentioned in the description, not this letter.
   prerequisite: ponaglenie
 
 petycja-przewleklosc:
+  related: /wzory/ponaglenie-bezczynnosc
   order: 1000
   keywords: petycje petycji petitions петиции петыцыі петиції общественная проблема interes publiczny

@@ -1,0 +1,14 @@
+{{- range .headings -}}
+  {{- if and .ID (ge .Level 2) (le .Level 4) -}}
+    <a href="#{{ .ID }}">
+      {{- with index $.shortcuts .ID -}}
+        {{- $parts := split . " · " -}}
+        <strong>{{ index $parts 0 }}</strong> <span>{{ delimit (after 1 $parts) " · " }}</span>
+      {{- else -}}
+        <span>{{ .Title | plainify | htmlUnescape }}</span>
+      {{- end -}}
+      {{ partial "redesign/arrow.html" "right" }}
+    </a>
+  {{- end -}}
+  {{- with .Headings }}{{ partial "reader/contents.html" (dict "headings" . "shortcuts" $.shortcuts) }}{{ end -}}
+{{- end -}}

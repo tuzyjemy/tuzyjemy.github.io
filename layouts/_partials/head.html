@@ -80,7 +80,11 @@
     {{ with resources.Get "css/orzeczenia.css" | minify | fingerprint }}
       <link rel="stylesheet" href="{{ .RelPermalink }}" integrity="{{ .Data.Integrity }}">
     {{ end }}
-  {{ else if .IsPage }}
+  {{ else if partial "reader/enabled.html" . }}
+    {{ with resources.Get "css/reader.css" | minify | fingerprint }}
+      <link rel="stylesheet" href="{{ .RelPermalink }}" integrity="{{ .Data.Integrity }}">
+    {{ end }}
+  {{ else if and .IsPage (eq .Section "publikacje") }}
     {{ with resources.Get "css/publication.css" | minify | fingerprint }}
       <link rel="stylesheet" href="{{ .RelPermalink }}" integrity="{{ .Data.Integrity }}">
     {{ end }}

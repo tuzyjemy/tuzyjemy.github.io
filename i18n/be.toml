@@ -279,6 +279,21 @@ attend_be_first = "Станьце першым, хто пацвердзіць у
 attend_no_event = "Падзея яшчэ не наладжана. Напішыце нам:"
 
 # Guides and letter templates
+reader_print = "Друкаваць"
+reader_back = "У пачатак"
+reader_conditions = "Калі падыходзіць узор"
+reader_short = "Умовы"
+reader_close = "Згарнуць падказку"
+reader_jump = "Да ліста"
+reader_sources = "Пераклады польскіх крыніц"
+reader_related = "Звязаныя матэрыялы"
+reader_manual = "Тэкст вылучаны. Выберыце «Капіяваць» або націсніце Ctrl+C / ⌘C."
+reader_letter = "Ліст"
+reader_trail = "Навігацыя"
+reader_copy = "Скапіяваць тэкст"
+reader_letter_toc = "Змест і ўзоры лістоў"
+reader_hint = "Скапіюйце тэкст і запоўніце вылучаныя палі ў сваім дакуменце."
+
 catalogue_guide = "Інструкцыя"
 catalogue_letter = "Узор ліста"
 catalogue_filter = "Від матэрыялу"

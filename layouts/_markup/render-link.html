@@ -72,8 +72,11 @@
        „#ZgotmplZ". Schemat „tel:" nie jest na jego liście, więc numer
        telefonu przestawał być odnośnikiem — dlatego tylko dla „tel:"
        oznaczamy adres jako bezpieczny. */ -}}
+{{- $reader := partial "reader/enabled.html" .Page -}}
+{{- $foreign := and $sl (ne $sl $tl) -}}
 <a href="{{ if hasPrefix $d "tel:" }}{{ $href | safeURL }}{{ else }}{{ $href }}{{ end }}"
-   {{- with .Title }} title="{{ . }}"{{ end }}
+   {{- if and $reader $foreign }} hreflang="{{ $sl }}"{{ end }}
+   {{- if .Title }} title="{{ .Title }}"{{ else if and $reader $foreign }} title="{{ i18n "link_in_language" }} {{ upper $sl }}"{{ end }}
    {{- if $external }} rel="noopener"{{ end }}>{{ .Text | safeHTML }}</a>
 {{- /* Przy części adresów tłumacz nie ma czego pokazać (patrz
        data/linknotranslate.yaml) — zostawiamy wtedy samą plakietkę języka,
@@ -83,10 +86,18 @@
 {{- with hugo.Data.linknotranslate -}}
   {{- if in . $host -}}{{- $translatable = false -}}{{- end -}}
 {{- end -}}
-{{- if and $sl (ne $sl $tl) -}}
-  <span class="link-lang"
-    ><span class="tag tag-plain" title="{{ i18n "link_in_language" }} {{ upper $sl }}">{{ upper $sl }}</span
-    >{{ if $translatable }}{{ $u := printf "https://translate.google.com/translate?sl=%s&tl=%s&u=%s" $sl $tl ($d | urlquery) }}<a class="tag tag-plain" href="{{ $u }}" target="_blank" rel="noopener"
-       >&#127760; {{ i18n "translate_page" }}</a
-    >{{ end }}</span>
+{{- if $foreign -}}
+  {{- $u := printf "https://translate.google.com/translate?sl=%s&tl=%s&u=%s" $sl $tl ($d | urlquery) -}}
+  {{- if $reader -}}
+    {{- /* reader/body moves these links to the end of their section. */ -}}
+    {{- if $translatable -}}
+      <a class="source-translation" href="{{ $u }}" target="_blank" rel="noopener noreferrer">{{ .PlainText }}</a>
+    {{- end -}}
+  {{- else -}}
+    <span class="link-lang"
+      ><span class="tag tag-plain" title="{{ i18n "link_in_language" }} {{ upper $sl }}">{{ upper $sl }}</span
+      >{{ if $translatable }}<a class="tag tag-plain" href="{{ $u }}" target="_blank" rel="noopener"
+         >&#127760; {{ i18n "translate_page" }}</a
+      >{{ end }}</span>
+  {{- end -}}
 {{- end -}}

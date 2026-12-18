@@ -18,10 +18,13 @@
     <p class="meta">{{ i18n "legal_note" }}</p>
   {{ end }}
 
-  {{- /* Ta wersja nie ładuje skryptów, więc przyciski „kopiuj treść"
-         z krótkiego kodu „wzor" i tak by nie działały — usuwamy je,
-         żeby nie myliły i nie zaśmiecały tłumaczenia. */ -}}
-  {{ replaceRE `(?s)<button[^>]*class="[^"]*copy-btn[^"]*".*?</button>` "" .Content | safeHTML }}
+  {{- /* The reader and the legacy shortcode share content with HTML.
+         Strip their interactive controls, retaining native disclosure and links. */ -}}
+  {{ if partial "reader/enabled.html" . }}
+    {{ partial "reader/body.html" (replaceRE `(?s)<button\b.*?</button>` "" .Content) }}
+  {{ else }}
+    {{ replaceRE `(?s)<button[^>]*class="[^"]*copy-btn[^"]*".*?</button>` "" .Content | safeHTML }}
+  {{ end }}
 
   <hr>
   {{- /* Odnośnik do pełnej wersji — .Permalink wskazywałby tu na samą

@@ -1,0 +1,40 @@
+{{- /* Work on Hugo's rendered sections. Preserve heading IDs and all source URLs.
+       Each translation appears once per section, including links inside lists. */ -}}
+{{- $translation := `<a class="source-translation" href="([^"]+)"[^>]*>[^<]*</a>` -}}
+{{- $list := `<ul>(?:\s*<li><a href="#[^"]+">[A-Z] · [^<]+</a></li>)+\s*</ul>` -}}
+{{- range $index, $section := split . "<h2 " -}}
+  {{- $links := slice -}}
+  {{- $seen := slice -}}
+  {{- range findRESubmatch $translation $section -}}
+    {{- if not (in $seen (index . 1)) -}}
+      {{- $seen = $seen | append (index . 1) -}}
+      {{- $links = $links | append (index . 0) -}}
+    {{- end -}}
+  {{- end -}}
+  {{- $text := replaceRE $translation "" $section -}}
+  {{- if $index -}}
+    <section class="text">
+    {{- $text = printf `<h2 tabindex="-1" %s` $text -}}
+    {{- $text = replaceRE `^(<h2 [^>]+>)([A-Z]) · ([^<]+)</h2>` `$1<span class="initial">$2</span> <span>$3</span></h2>` $text -}}
+  {{- else -}}
+    <div class="intro text" id="intro" tabindex="-1">
+  {{- end -}}
+  {{- /* Use the author's short purpose labels and localized fragment links. */ -}}
+  {{ replaceRE $list "" $text | safeHTML }}
+  {{ with $links }}
+    <details class="translations">
+      <summary>{{ i18n "reader_sources" }} ({{ len . }}){{ partial "redesign/arrow.html" "down" }}</summary>
+      <ul>
+        {{ range . }}<li>{{ . | safeHTML }}</li>{{ end }}
+      </ul>
+    </details>
+  {{ end }}
+  {{ range findRE $list $text }}
+    <nav class="anchors shortcuts" aria-label="{{ i18n "reader_letter_toc" }}">
+      {{ range findRESubmatch `<a href="(#[^"]+)">([A-Z]) · ([^<]+)</a>` . }}
+        <a href="{{ index . 1 }}"><strong>{{ index . 2 }}</strong> <span>{{ index . 3 | htmlUnescape }}</span>{{ partial "redesign/arrow.html" "right" }}</a>
+      {{ end }}
+    </nav>
+  {{ end }}
+  {{ if $index }}</section>{{ else }}</div>{{ end }}
+{{- end -}}

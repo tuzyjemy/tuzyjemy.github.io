@@ -1,0 +1,64 @@
+{{- $letter := eq .Section "wzory" -}}
+{{- $hub := .Site.GetPage "/pomoc" -}}
+{{- $toc := i18n (cond $letter "reader_letter_toc" "toc") -}}
+{{- /* Only the explicit review line is authoritative, never lastmod or the build date. */ -}}
+{{- $body := .Content | strings.TrimSpace -}}
+{{- $review := `^<p><em>[^<]+\d{2}\.\d{2}\.\d{4}\.?</em></p>` -}}
+{{- $shortcuts := dict -}}
+{{- range findRESubmatch `<li><a href="(#[^"]+)">([A-Z] · [^<]+)</a></li>` $body -}}
+  {{- $shortcuts = merge $shortcuts (dict (urls.Parse (index . 1)).Fragment (index . 2 | htmlUnescape)) -}}
+{{- end -}}
+<div class="reader {{ if $letter }}letter{{ else }}guide{{ end }}">
+  <nav class="trail" aria-label="{{ i18n "reader_trail" }}">
+    <a class="hub" href="{{ $hub.RelPermalink }}">{{ partial "redesign/arrow.html" "left" }}<span>{{ i18n "menu_pomoc" }}</span></a>
+    <span class="slash" aria-hidden="true">/</span>
+    <a class="kind" href="{{ .CurrentSection.RelPermalink }}">{{ i18n (cond $letter "catalogue_letter" "catalogue_guide") }}</a>
+    <a class="up-link" href="{{ if $letter }}#intro{{ else }}#top{{ end }}" hidden>
+      {{ i18n (cond $letter "reader_short" "reader_back") }}{{ partial "redesign/arrow.html" "up" }}
+    </a>
+  </nav>
+  <article>
+    <header class="headline">
+      <h1>{{ .Title | htmlEscape | replaceRE `\(art\. \d+ KPA\)` `<span class="citation">$0</span>` | safeHTML }}</h1>
+      {{ with .Description }}<p class="deck">{{ . }}</p>{{ end }}
+      <div class="dates">
+        {{ range findRE $review $body 1 }}<span class="checked">{{ . | plainify | htmlUnescape }}</span>{{ end }}
+        {{ if not .Date.IsZero }}
+          <span class="article-meta">{{ i18n "published" }} <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "02.01.2006" }}</time></span>
+        {{ end }}
+      </div>
+      {{ partial "article-notices.html" . }}
+    </header>
+    <div class="reading">
+      {{ with .Fragments.Headings }}
+        <details class="contents" id="map">
+          <summary><span>{{ $toc }}</span>{{ partial "redesign/arrow.html" "down" }}</summary>
+          <nav class="anchors" aria-label="{{ $toc }}">
+            {{ if $letter }}
+              <a href="#intro"><span>{{ i18n "reader_conditions" }}</span>{{ partial "redesign/arrow.html" "right" }}</a>
+            {{ end }}
+            {{ partial "reader/contents.html" (dict "headings" . "shortcuts" $shortcuts) }}
+          </nav>
+        </details>
+      {{ end }}
+      {{ partial "reader/body.html" (replaceRE $review "" $body) }}
+    </div>
+  </article>
+  <section class="next">
+    {{ with index hugo.Data.catalogue .File.TranslationBaseName }}
+      {{ with .related }}
+        {{ with $.Site.GetPage . }}
+          <h2>{{ i18n "reader_related" }}</h2>
+          <a class="related" href="{{ .RelPermalink }}">
+            <span><small class="{{ .Section }}">{{ i18n (cond (eq .Section "wzory") "catalogue_letter" "catalogue_guide") }}</small>{{ .Title }}</span>
+            {{ partial "redesign/arrow.html" "right" }}
+          </a>
+        {{ end }}
+      {{ end }}
+    {{ end }}
+    <div class="ends">
+      <a href="{{ $hub.RelPermalink }}">{{ partial "redesign/arrow.html" "left" }}{{ i18n "menu_pomoc" }}</a>
+      <a href="#top">{{ i18n "reader_back" }}{{ partial "redesign/arrow.html" "up" }}</a>
+    </div>
+  </section>
+</div>

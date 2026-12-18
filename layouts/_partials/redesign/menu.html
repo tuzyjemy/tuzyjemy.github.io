@@ -1,5 +1,5 @@
 {{- $home := cond .IsHome "" .Site.Home.RelPermalink -}}
-{{- $catalogue := partial "catalogue/enabled.html" . -}}
+{{- $catalogue := or (partial "catalogue/enabled.html" .) (partial "reader/enabled.html" .) -}}
 {{ if eq .Language.Lang "pl" }}<a href="{{ $home }}#dzialania">{{ hugo.Data.homepage.pl.actions }}</a>{{ end }}
 {{ range hugo.Data.navigation.main }}
   {{ $href := partial "href.html" (printf "/%s/" .) }}
