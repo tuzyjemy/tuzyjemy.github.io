@@ -123,7 +123,7 @@ collections:
 
   # =========================================================== KAMPANIA
   - name: kampania
-    label: Kampania na stronie głównej
+    label: Kampania na stronie głównej (RU, UK, BE, EN)
     label_singular: Kampania
     publish: false
     i18n: true
@@ -219,6 +219,61 @@ collections:
                   - { name: linkTitle, label: Napis na odnośniku, widget: string, required: false, i18n: true }
 
 
+  - name: homepage
+    label: Strona główna — treść PL
+    publish: false
+    i18n: false
+    files:
+      - name: homepage
+        label: Sekcje strony
+        file: data/homepage/pl.yaml
+        fields:
+          - { name: actions, label: "Nasze działania", widget: string, i18n: true }
+          - { name: welcome, label: "Wprowadzenie", widget: text, i18n: true }
+          - { name: drawing, label: "Opis ilustracji", widget: text, i18n: true }
+          - { name: news, label: "Nagłówek aktualności", widget: string, i18n: true }
+          - { name: invitation, label: "Zaproszenie", widget: text, i18n: true }
+          - name: issue
+            label: Temat działań
+            widget: object
+            i18n: true
+            fields:
+              - { name: label, label: "Etykieta", widget: string, i18n: true }
+              - { name: title, label: "Tytuł", widget: string, i18n: true }
+              - { name: text, label: "Opis", widget: text, i18n: true }
+              - name: links
+                label: Odnośniki
+                widget: list
+                i18n: true
+                fields:
+                  - { name: title, label: Podpis, widget: string, i18n: true }
+                  - { name: path, label: Ścieżka strony, widget: string, required: false, i18n: duplicate }
+                  - { name: topic, label: Temat zamiast ścieżki, widget: string, required: false, i18n: duplicate }
+          - name: knowledge
+            label: Baza wiedzy
+            widget: object
+            i18n: true
+            fields:
+              - { name: title, label: Tytuł, widget: string, i18n: true }
+              - name: items
+                label: Karty
+                widget: list
+                i18n: true
+                fields:
+                  - { name: title, label: Tytuł, widget: string, i18n: true }
+                  - { name: text, label: Opis, widget: text, i18n: true }
+                  - { name: image, label: Ilustracja, widget: select, options: [book, envelope, court, analysis], i18n: duplicate }
+                  - { name: path, label: Ścieżka strony, widget: string, required: false, i18n: duplicate }
+                  - { name: topic, label: Temat zamiast ścieżki, widget: string, required: false, i18n: duplicate }
+          - name: about
+            label: O nas
+            widget: object
+            i18n: true
+            fields:
+              - { name: title, label: "Tytuł", widget: string, i18n: true }
+              - { name: text, label: "Opis", widget: text, i18n: true }
+              - { name: more, label: "Link do strony", widget: string, i18n: true }
+
   # =========================================================== STRONY STAŁE
   - name: strony
     label: Strony stałe
@@ -269,13 +324,13 @@ collections:
               - { name: help, label: Przycisk udziału, widget: string, i18n: true }
 
       - name: home
-        label: Strona główna (tekst pod kafelkami)
+        label: Strona główna (metadane, tekst dodatkowy poza PL)
         file: content/_index.{{ $L }}.md
         i18n: true
         fields:
           - { name: title, label: Tytuł, widget: string, i18n: true }
           - { name: description, label: Opis (lead i meta), widget: text, required: false, i18n: true }
-          - { name: body, label: Treść, widget: markdown, i18n: true }
+          - { name: body, label: Tekst dodatkowy (tylko RU UK BE EN), widget: markdown, required: false, i18n: true }
 
       - name: dolacz
         label: Działaj z nami
@@ -285,8 +340,66 @@ collections:
           - { name: title, label: Tytuł, widget: string, i18n: true }
           - { name: description, label: Opis (lead i meta), widget: text, required: false, i18n: true }
           - { name: date, label: Data publikacji, widget: datetime, date_format: YYYY-MM-DD, time_format: false, i18n: duplicate }
-          - { name: body, label: Treść, widget: markdown, i18n: true }
-
+          - { name: lastmod, label: Data aktualizacji, widget: datetime, required: false, date_format: YYYY-MM-DD, time_format: false, i18n: duplicate }
+          - { name: layout, widget: hidden, default: join, i18n: duplicate }
+          - { name: redesign_page, widget: hidden, default: join, i18n: duplicate }
+          - name: join
+            label: Treść strony
+            widget: object
+            i18n: true
+            fields:
+              - { name: accent, label: "Wyróżniona końcówka tytułu", widget: string, i18n: true }
+              - { name: intro, label: "Wstęp", widget: markdown, i18n: true }
+              - { name: media, label: "Link do kontaktu", widget: string, i18n: true }
+              - { name: wait, label: "Link do statystyk", widget: string, i18n: true }
+              - { name: choose, label: "Pytanie o udział", widget: string, i18n: true }
+              - { name: funds, label: "Informacja o zbiórkach", widget: string, i18n: true }
+              - { name: example, label: "Nagłówek przykładu", widget: string, i18n: true }
+              - { name: copy_example, label: "Kopiowanie przykładu", widget: string, i18n: true }
+              - { name: copy_address, label: "Kopiowanie adresu", widget: string, i18n: true }
+              - { name: other, label: "Pozostałe kontakty", widget: string, i18n: true }
+              - { name: back, label: "Powrót do wyboru", widget: string, i18n: true }
+              - { name: notice, label: "Ostrzeżenie o danych osobowych", widget: text, i18n: true }
+              - { name: invitation, label: "Zaproszenie", widget: text, i18n: true }
+              - { name: news, label: "Media społecznościowe", widget: string, i18n: true }
+              - { name: calendar, label: "Opis projektu Pobytrack", widget: text, i18n: true }
+              - { name: regions, label: "Odnośnik do Telegrama", widget: string, i18n: true }
+              - { name: individual, label: "Pytanie o sprawę indywidualną", widget: string, i18n: true }
+              - { name: guide, label: "Poradniki i linki", widget: markdown, i18n: true }
+              - { name: all_guides, label: "Wszystkie poradniki", widget: string, i18n: true }
+              - name: experience
+                label: Głos mieszkańców
+                widget: object
+                i18n: true
+                fields:
+                  - { name: label, label: "Etykieta", widget: string, i18n: true }
+                  - { name: hint, label: "Podpowiedź", widget: string, i18n: true }
+                  - { name: category, label: "Kategoria", widget: string, i18n: true }
+                  - { name: heading, label: "Nagłówek", widget: string, i18n: true }
+                  - { name: description, label: "Opis", widget: markdown, i18n: true }
+                  - { name: message, label: "Przykładowa wiadomość", widget: text, i18n: true }
+              - name: volunteers
+                label: Wolontariat
+                widget: object
+                i18n: true
+                fields:
+                  - { name: label, label: "Etykieta", widget: string, i18n: true }
+                  - { name: hint, label: "Podpowiedź", widget: string, i18n: true }
+                  - { name: category, label: "Kategoria", widget: string, i18n: true }
+                  - { name: heading, label: "Nagłówek", widget: string, i18n: true }
+                  - { name: description, label: "Opis", widget: markdown, i18n: true }
+                  - { name: message, label: "Przykładowa wiadomość", widget: text, i18n: true }
+              - name: organizations
+                label: Organizacje
+                widget: object
+                i18n: true
+                fields:
+                  - { name: label, label: "Etykieta", widget: string, i18n: true }
+                  - { name: hint, label: "Podpowiedź", widget: string, i18n: true }
+                  - { name: category, label: "Kategoria", widget: string, i18n: true }
+                  - { name: heading, label: "Nagłówek", widget: string, i18n: true }
+                  - { name: description, label: "Opis", widget: markdown, i18n: true }
+                  - { name: message, label: "Przykładowa wiadomość", widget: text, i18n: true }
 
   # =========================================================== OPISY SEKCJI
   # Pliki _index.<język>.md — tekst nad listą wpisów. W kolekcjach z wpisami

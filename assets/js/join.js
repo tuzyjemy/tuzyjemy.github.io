@@ -20,6 +20,9 @@ function restoreSection(focus) {
   const answer = answers.includes(target) ? target :
     answers.find(section => section.id === history.state?.joinAnswer) || answers[0];
   selectAnswer(answer);
+  for (const link of document.querySelectorAll('.languages a[hreflang]')) {
+    link.hash = target && join.contains(target) ? target.id : '';
+  }
   // Keep the same advice next to the email address used for this entry point.
   const contact = target?.id === 'contact' || target?.id === 'contact-heading';
   const anchor = contact ? addresses : send;

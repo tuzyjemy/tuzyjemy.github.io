@@ -15,7 +15,7 @@ obrazek_alt: 'Uczestnicy spotkania z posłem Franciszkiem Sterczewskim przy wsp�
 
 4 listopada spotkaliśmy się z posłem Franciszkiem Sterczewskim oraz przedstawicielami Polskiego Forum Migracyjnego, Głosu Migranta, Amnesty International i Ukraińskiego Domu. Rozmawialiśmy o wykorzystaniu doświadczeń Małopolski i Wrocławia do usprawnienia pracy urzędów w innych województwach. Przedstawiliśmy również propozycje zmian prawnych, które pomogłyby ograniczyć zaległości i uprościć prowadzenie spraw pobytowych.
 
-{{< figure src="/img/spotkanie-sterczewski-4-11-2026.png" alt="Uczestnicy spotkania z posłem Franciszkiem Sterczewskim przy wspólnym stole." caption="Spotkanie z posłem Franciszkiem Sterczewskim i przedstawicielami organizacji — 4 listopada 2026 r." >}}
+{{< article-photo src="/img/spotkanie-sterczewski-4-11-2026.png" alt="Uczestnicy spotkania z posłem Franciszkiem Sterczewskim przy wspólnym stole." caption="Spotkanie z posłem Franciszkiem Sterczewskim i przedstawicielami organizacji — 4 listopada 2026 r." >}}
 
 Poseł zadeklarował, że podejmie interpelacje i interwencje poselskie. Uzyskane odpowiedzi chcemy wykorzystać do ustalenia, jakie zmiany organizacyjne przyniosły efekty w Małopolsce i we Wrocławiu oraz w jakich warunkach można zastosować je w pozostałych regionach Polski. Mogłyby one również posłużyć jako podstawa konferencji roboczej w ramach Parlamentarnego Zespołu ds. Polityki Migracyjnej, podczas której przedstawiciele urzędów wymieniliby się doświadczeniami i omówili możliwości wdrożenia sprawdzonych rozwiązań.
 

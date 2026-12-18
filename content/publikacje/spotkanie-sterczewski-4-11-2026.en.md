@@ -15,7 +15,7 @@ obrazek_alt: 'Participants in the meeting with MP Franciszek Sterczewski seated 
 
 On 4 November, we met with MP Franciszek Sterczewski and representatives of Polskie Forum Migracyjne, Głos Migranta, Amnesty International and Ukraiński Dom. We discussed how experience from Małopolska and Wrocław could help improve the work of public offices in other voivodeships. We also presented proposals for legislative changes that could reduce backlogs and simplify residence proceedings.
 
-{{< figure src="/img/spotkanie-sterczewski-4-11-2026.png" alt="Participants in the meeting with MP Franciszek Sterczewski seated around a table." caption="Meeting with MP Franciszek Sterczewski and representatives of organisations — 4 November 2026." >}}
+{{< article-photo src="/img/spotkanie-sterczewski-4-11-2026.png" alt="Participants in the meeting with MP Franciszek Sterczewski seated around a table." caption="Meeting with MP Franciszek Sterczewski and representatives of organisations — 4 November 2026." >}}
 
 The MP pledged to submit parliamentary questions (interpelacje) and undertake parliamentary interventions (interwencje poselskie). We want to use the responses to identify which organisational changes have produced results in Małopolska and Wrocław, and under what conditions they could be applied in other regions of Poland. The responses could also provide a basis for a working conference within the Parliamentary Group on Migration Policy (Parlamentarny Zespół ds. Polityki Migracyjnej), where representatives of public offices could exchange experience and discuss opportunities to implement proven solutions.
 

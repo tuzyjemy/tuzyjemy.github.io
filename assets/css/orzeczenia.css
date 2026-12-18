@@ -165,7 +165,10 @@ input::placeholder {color:#596374;opacity:1}
 #method summary {font-size:20px;align-items:center;padding:18px 0;border-color:#afbeda}
 #method p {max-width:825px;margin-bottom:16px}
 .guides {gap:12px 26px;flex-wrap:wrap}
-.guides a,.offline a {color:var(--accent);text-decoration:underline;text-underline-offset:4px}
+.guides a,.offline a,.downloads a {color:var(--accent);text-decoration:underline;text-underline-offset:4px}
+.downloads {display:flex;flex-wrap:wrap;gap:12px 26px;margin-block:22px;overflow-wrap:anywhere}
+.static-stats {max-width:620px;margin-top:22px}
+#evidence-title {scroll-margin-top:24px}
 .offline p {margin-top:15px}
 #toast:not(:empty) {position:fixed;bottom:18px;left:50%;transform:translateX(-50%);background:var(--ink);color:white;padding:11px 20px;border-radius:5px;font-weight:550;font-size:16px;z-index:10}
 #drawer {margin:0 0 0 auto;padding:0;color:var(--ink);border:0;width:min(460px,100%);height:100%;max-width:100%;max-height:100%;overflow:auto}

@@ -1,21 +1,21 @@
 {{ if gt (len .Sites) 1 }}
 {{ $page := . }}
-<div class="lang" data-open="false">
-  <button class="lang-toggle" type="button" aria-expanded="false" aria-haspopup="true" aria-label="{{ i18n "lang_label" }}: {{ .Site.Language.LanguageName }}">
+<details class="lang">
+  <summary class="lang-toggle" aria-label="{{ i18n "lang_label" }}: {{ .Site.Language.LanguageName }}">
     <span aria-hidden="true">&#127760;</span>
     <span class="lang-name">{{ .Site.Language.LanguageName }}</span>
     <span class="lang-code" aria-hidden="true">{{ upper .Site.Language.Lang }}</span>
-  </button>
-  <div class="lang-menu" role="menu" aria-label="{{ i18n "lang_label" }}">
+  </summary>
+  <nav class="lang-menu" aria-label="{{ i18n "lang_label" }}">
     {{ range .Sites }}
       {{ $site := . }}
       {{ $target := $site.Home.RelPermalink }}
       {{ range $page.AllTranslations }}
         {{ if eq .Site.Language.Lang $site.Language.Lang }}{{ $target = .RelPermalink }}{{ end }}
       {{ end }}
-      <a href="{{ $target }}" role="menuitem" lang="{{ $site.Language.Lang }}"
+      <a href="{{ $target }}" lang="{{ $site.Language.Lang }}"
          {{ if eq $site.Language.Lang $page.Site.Language.Lang }}aria-current="true"{{ end }}>{{ $site.Language.LanguageName }}</a>
     {{ end }}
-  </div>
-</div>
+  </nav>
+</details>
 {{ end }}

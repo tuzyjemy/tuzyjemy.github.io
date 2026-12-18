@@ -29,11 +29,11 @@ To confirm a fact on file, such as whether the case is pending, apply to the aut
 
 An administrative authority requiring a certificate must identify the legal basis. Check whether it can establish the fact itself from accessible registers ([art. 220 KPA](https://eli.gov.pl/api/acts/DU/2025/1691/text.pdf)). Confirming a filing date differs from confirming that proceedings are still pending. A certificate based on records does not itself legalise your stay.
 
-Only need proof of filing? It is exempt from stamp duty in an individual administrative case. For proof that proceedings are pending, check purpose and exceptions before paying 17 zł ([cz. II ust. 21 pkt 9 and art. 2](https://eli.gov.pl/api/acts/DU/2026/1395/text.pdf)). Sign and file in person, by post or at the correct e-Doręczenia address. Keep a copy and proof of receipt ([art. 14 and 63 KPA](https://eli.gov.pl/api/acts/DU/2025/1691/text.pdf)).
+<span id="certificate-fee"><span id="2-the-fee" tabindex="-1"></span><span id="3-how-to-file-the-application" tabindex="-1"></span></span>Only need proof of filing? It is exempt from stamp duty in an individual administrative case. For proof that proceedings are pending, check purpose and exceptions before paying 17 zł ([cz. II ust. 21 pkt 9 and art. 2](https://eli.gov.pl/api/acts/DU/2026/1395/text.pdf)). Sign and file in person, by post or at the correct e-Doręczenia address. Keep a copy and proof of receipt ([art. 14 and 63 KPA](https://eli.gov.pl/api/acts/DU/2025/1691/text.pdf)).
 
 [Request a certificate](/wzory/wniosek-o-zaswiadczenie/) · [Ponaglenie for a delayed certificate](/wzory/ponaglenie-zaswiadczenie/)
 
-The separate certificate is due without undue delay, within **7 days**. Count calendar days starting the day after the competent authority receives the request (online, check the issue date of the proof of receipt). If the last day is a Saturday or statutory day off, move to the next day that is neither ([art. 57, 61 and 217 § 3 KPA](https://eli.gov.pl/api/acts/DU/2025/1691/text.pdf)).
+<span id="certificate-deadline"><span id="4-how-to-count-the-deadline" tabindex="-1"></span></span>The separate certificate is due without undue delay, within **7 days**. Count calendar days starting the day after the competent authority receives the request (online, check the issue date of the proof of receipt). If the last day is a Saturday or statutory day off, move to the next day that is neither ([art. 57, 61 and 217 § 3 KPA](https://eli.gov.pl/api/acts/DU/2025/1691/text.pdf)).
 
 ## How to handle a reply or silence
 

@@ -50,7 +50,7 @@
   --surface:      light-dark(#faf6ef, #222627);
   --surface-2:    light-dark(#f6efe4, #1e2223);
   --ink:          light-dark(#263136, #f4eee5);
-  --muted:        light-dark(#6f706b, #bdb5aa);
+  --muted:        light-dark(#61625e, #bdb5aa);
   --line:         light-dark(#d8cec1, #454747);
   /* Kolory województw z dokumentu źródłowego, dostrojone per motyw. */
   --woj-malopolskie:  light-dark(#a32138, #e8798d);
@@ -59,7 +59,7 @@
   --line-strong:  light-dark(#c3b6a5, #5a5c5c);
   --deep:         light-dark(#283337, #d9d4cc);
   --on-deep:      light-dark(#ffffff, #14171a);
-  --accent:       light-dark(#a95335, #d88967);
+  --accent:       light-dark(#904027, #d88967);
   --accent-soft:  light-dark(#eadacd, #3b302c);
   --warm:         light-dark(#bd6949, #db8a68);
   --warm-soft:    light-dark(#f1d9ca, #4c3027);
@@ -258,7 +258,9 @@ h1, h2, h3, h4 { letter-spacing: -0.03em; line-height: 1.18; margin: 0; }
   display: none;
   z-index: 50;
 }
-.lang[data-open="true"] .lang-menu { display: block; }
+.lang[open] .lang-menu { display: block; }
+.lang-toggle { cursor: pointer; list-style: none; }
+.lang-toggle::-webkit-details-marker { display: none; }
 .lang-menu a {
   display: block;
   padding: 8px 10px;
@@ -816,7 +818,14 @@ h1, h2, h3, h4 { letter-spacing: -0.03em; line-height: 1.18; margin: 0; }
   .site-header[data-nav="open"] .nav { display: flex; }
   .nav a { padding: 11px 0; font-size: 16px; white-space: normal; }
   .header-inner { justify-content: space-between; position: relative; }
-  .nav-toggle { display: inline-flex; border: 1px solid var(--line-strong);
+  /* The links remain in the document flow when scripts are unavailable. */
+  .site-header:not([data-nav]) { position: static }
+  .site-header:not([data-nav]) .header-inner { flex-wrap: wrap; padding-top: 12px }
+  .site-header:not([data-nav]) .nav {
+    display: flex; position: static; order: 1; width: 100%; padding: 0 0 10px;
+    flex-flow: row wrap; column-gap: 16px; box-shadow: none; border: 0;
+  }
+  .site-header[data-nav] .nav-toggle { display: inline-flex; border: 1px solid var(--line-strong);
     background: transparent; color: var(--ink); border-radius: 9px;
     padding: 9px 12px; font-weight: 700; font-size: 14px; }
 }

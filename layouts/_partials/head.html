@@ -1,7 +1,7 @@
 <meta charset="utf-8">
 {{- $catalogue := partial "catalogue/enabled.html" . -}}
 {{- /* Apply before any preload can send the search URL as a referrer. */ -}}
-{{ if $catalogue }}<meta name="referrer" content="no-referrer">{{ end }}
+{{ if or $catalogue (eq .Section "orzeczenia") (and .IsSection (eq .Section "publikacje")) }}<meta name="referrer" content="no-referrer">{{ end }}
 <meta name="viewport" content="width=device-width, initial-scale=1">
 {{/* Strony taksonomii (np. /tematy/) mają z automatu tytuł = nazwa
      klucza w liczbie mnogiej ("tematy"); podmieniamy go na ładny,
@@ -48,8 +48,10 @@
 {{ else }}
   <link rel="canonical" href="{{ .Permalink }}">
 {{ end }}
+{{ if ne .Kind "term" }}
 {{ range .AllTranslations }}
   <link rel="alternate" hreflang="{{ .Site.Language.Lang }}" href="{{ .Permalink }}">
+{{ end }}
 {{ end }}
 {{ with .OutputFormats.Get "rss" }}
   <link rel="alternate" type="application/rss+xml" href="{{ .Permalink }}" title="{{ $.Site.Title }}">
@@ -59,8 +61,8 @@
 
 {{ if partial "redesign/enabled.html" . }}
   {{ range slice "Onest" "Lora" }}
-    {{ with resources.Get (printf "fonts/%s.ttf" .) | fingerprint }}
-      <link rel="preload" href="{{ .RelPermalink }}" as="font" type="font/ttf" crossorigin>
+    {{ with resources.Get (printf "fonts/%s.woff2" .) | fingerprint }}
+      <link rel="preload" href="{{ .RelPermalink }}" as="font" type="font/woff2" crossorigin>
     {{ end }}
   {{ end }}
   {{ with resources.Get "css/redesign.css" | resources.ExecuteAsTemplate "css/redesign.css" . | minify | fingerprint }}
@@ -74,7 +76,6 @@
     {{ end }}
   {{ end }}
   {{ if and .IsSection (eq .Section "publikacje") }}
-    <meta name="referrer" content="no-referrer">
     {{ with resources.Get "css/archive.css" | minify | fingerprint }}
       <link rel="stylesheet" href="{{ .RelPermalink }}" integrity="{{ .Data.Integrity }}">
     {{ end }}
@@ -83,7 +84,6 @@
       <link rel="stylesheet" href="{{ .RelPermalink }}" integrity="{{ .Data.Integrity }}">
     {{ end }}
   {{ else if eq .Section "orzeczenia" }}
-    <meta name="referrer" content="no-referrer">
     {{ with resources.Get "css/orzeczenia.css" | minify | fingerprint }}
       <link rel="stylesheet" href="{{ .RelPermalink }}" integrity="{{ .Data.Integrity }}">
     {{ end }}

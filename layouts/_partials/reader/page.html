@@ -41,7 +41,7 @@
           </nav>
         </details>
       {{ end }}
-      {{ partial "reader/body.html" (replaceRE $review "" $body) }}
+      {{ partial "reader/body.html" (dict "page" . "body" (replaceRE $review "" $body)) }}
     </div>
   </article>
   <section class="next">

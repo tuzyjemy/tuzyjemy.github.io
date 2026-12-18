@@ -25,6 +25,20 @@ reader.querySelector('.contents')?.addEventListener('click', event => {
   if (event.target.closest('a')) event.currentTarget.open = false;
 });
 
+// Localized headings (including old bookmarks) share a stable section name.
+function syncReaderLanguages() {
+  const target = reader.querySelector(':target');
+  const anchor = target?.closest(
+    '#letter, #intro, #map, .paper, .actions, #certificate-fee, #certificate-deadline, section.text[id]'
+  );
+  for (const link of document.querySelectorAll('.languages a[hreflang]')) {
+    link.hash = anchor?.id || '';
+  }
+}
+syncReaderLanguages();
+window.addEventListener('hashchange', syncReaderLanguages);
+window.addEventListener('pageshow', syncReaderLanguages);
+
 // A localized fragment may have been positioned before the web fonts loaded.
 document.fonts.ready.then(() => {
   if (location.hash && performance.getEntriesByType('navigation')[0]?.type === 'navigate') {

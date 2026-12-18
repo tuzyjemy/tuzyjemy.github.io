@@ -6,9 +6,8 @@
         <h1>{{ strings.TrimSuffix $copy.accent .Title }}<span>{{ $copy.accent }}</span></h1>
         <p>{{ .RenderString $copy.intro }}</p>
       </div>
-      {{ with resources.Get "images/reading-letter.webp" | fingerprint }}
-        <img class="art" src="{{ .RelPermalink }}" width="{{ .Width }}" height="{{ .Height }}" alt="">
-      {{ end }}
+      {{ partial "redesign/image.html" (dict "class" "art" "source" "images/reading-letter.webp"
+        "widths" (slice 360 640 960 1200) "quality" 90 "sizes" "(max-width: 700px) min(70vw, 325px), min(39vw, 520px)" "priority" true) }}
       <div class="shortcuts">
         <a class="jump" href="#contact">{{ $copy.media }}{{ partial "redesign/arrow.html" "down" }}</a>
         <a class="jump" href="#pobytrack">{{ $copy.wait }}{{ partial "redesign/arrow.html" "down" }}</a>

@@ -29,11 +29,11 @@ Jeśli potrzebujesz potwierdzenia z akt, np. czy sprawa jest w toku, zwróć si�
 
 Organ administracji żądający zaświadczenia powinien wskazać przepis. Sprawdź, czy może sam ustalić fakt z dostępnych rejestrów ([art. 220 KPA](https://eli.gov.pl/api/acts/DU/2025/1691/text.pdf)). Oddziel datę złożenia od pytania, czy postępowanie nadal trwa. Zaświadczenie z akt samo nie legalizuje pobytu.
 
-Potrzebujesz tylko potwierdzenia złożenia? W indywidualnej sprawie administracyjnej takie potwierdzenie jest zwolnione z opłaty. Przy potwierdzeniu trwającego postępowania sprawdź cel i wyjątki przed zapłatą 17 zł ([cz. II ust. 21 pkt 9 i art. 2](https://eli.gov.pl/api/acts/DU/2026/1395/text.pdf)). Wniosek podpisz i złóż w urzędzie, pocztą albo na właściwy adres e-Doręczeń. Zachowaj kopię i dowód wpływu ([art. 14 i 63 KPA](https://eli.gov.pl/api/acts/DU/2025/1691/text.pdf)).
+<span id="certificate-fee"><span id="opłata" tabindex="-1"></span><span id="jak-złożyć-wniosek" tabindex="-1"></span></span>Potrzebujesz tylko potwierdzenia złożenia? W indywidualnej sprawie administracyjnej takie potwierdzenie jest zwolnione z opłaty. Przy potwierdzeniu trwającego postępowania sprawdź cel i wyjątki przed zapłatą 17 zł ([cz. II ust. 21 pkt 9 i art. 2](https://eli.gov.pl/api/acts/DU/2026/1395/text.pdf)). Wniosek podpisz i złóż w urzędzie, pocztą albo na właściwy adres e-Doręczeń. Zachowaj kopię i dowód wpływu ([art. 14 i 63 KPA](https://eli.gov.pl/api/acts/DU/2025/1691/text.pdf)).
 
 [Wniosek o zaświadczenie](/wzory/wniosek-o-zaswiadczenie/) · [Ponaglenie w sprawie zaświadczenia](/wzory/ponaglenie-zaswiadczenie/)
 
-Urząd powinien wydać zaświadczenie na wniosek bez zbędnej zwłoki, najpóźniej w ciągu **7 dni**. Licz dni kalendarzowe od dnia po wpływie wniosku do właściwego organu (elektronicznie sprawdź datę wystawienia dowodu otrzymania). Gdy termin kończy się w sobotę lub dzień ustawowo wolny od pracy, przesuń koniec na pierwszy dzień, który nie jest sobotą ani dniem ustawowo wolnym ([art. 57, 61 i 217 § 3 KPA](https://eli.gov.pl/api/acts/DU/2025/1691/text.pdf)).
+<span id="certificate-deadline"><span id="termin-7-dni" tabindex="-1"></span></span>Urząd powinien wydać zaświadczenie na wniosek bez zbędnej zwłoki, najpóźniej w ciągu **7 dni**. Licz dni kalendarzowe od dnia po wpływie wniosku do właściwego organu (elektronicznie sprawdź datę wystawienia dowodu otrzymania). Gdy termin kończy się w sobotę lub dzień ustawowo wolny od pracy, przesuń koniec na pierwszy dzień, który nie jest sobotą ani dniem ustawowo wolnym ([art. 57, 61 i 217 § 3 KPA](https://eli.gov.pl/api/acts/DU/2025/1691/text.pdf)).
 
 ## Jak reagować na odpowiedź lub ciszę
 

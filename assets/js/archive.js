@@ -8,8 +8,23 @@
   const reopen = panel?.querySelector('.case-reopen');
   const switches = panel?.querySelector('.case-switch');
   const sections = [...document.querySelectorAll('[data-case]')];
-  let trigger, selected;
+  const query = catalogue?.querySelector('#query');
+  let trigger, selected, topic;
   let typing = false;
+
+  // Carry only the search and actual UI state, never the incoming query string.
+  function syncLanguages(includeHistory = true) {
+    const params = new URLSearchParams();
+    if (topic && topic !== 'all') params.set('temat', topic);
+    if (query?.value) params.set('q', query.value);
+    if (includeHistory && panel && !panel.hidden && !body.hidden && selected) {
+      params.set('historia', selected);
+      if (trigger) params.set('wpis', trigger.closest('article').dataset.id);
+    }
+    for (const link of document.querySelectorAll('.languages a[hreflang], .lang-menu a[lang]')) {
+      link.search = params.toString();
+    }
+  }
 
   function select(id, allowed) {
     selected = allowed.includes(id) ? id : allowed[0];
@@ -65,6 +80,7 @@
       if (trigger) params.set('wpis', trigger.closest('article').dataset.id);
       else params.delete('wpis');
     });
+    syncLanguages();
   }
 
   function close() {
@@ -74,6 +90,7 @@
       params.delete('wpis');
     });
     hide();
+    syncLanguages();
     target.focus({preventScroll: true});
     target.scrollIntoView({block: 'nearest'});
   }
@@ -108,7 +125,8 @@
     function restoreArticle() {
       const id = new URL(location.href).searchParams.get('historia');
       show(null, id);
-      if (id && !location.hash && history.state?.archiveY == null) panel.scrollIntoView({behavior: 'instant'});
+      syncLanguages(id === selected);
+      if (id === selected && !location.hash && history.state?.archiveY == null) panel.scrollIntoView({behavior: 'instant'});
     }
     restoreArticle();
     window.addEventListener('popstate', restoreArticle);
@@ -126,7 +144,6 @@
     .replace(/\b(\d\d)\.(\d\d)\.(\d{4})\b/g,'$1$2$3')
     .replace(/[^\p{L}\d]+/gu,' ').trim();
 
-  const query = catalogue.querySelector('#query');
   const filters = catalogue.querySelector('#filters');
   const total = catalogue.querySelector('#total');
   const initialCount = total.textContent;
@@ -140,7 +157,6 @@
     words: norm([post.dataset.search, post.dataset.topics, post.textContent, post.closest('.month').querySelector('h2').textContent].join(' ')),
     button: post.querySelector('[data-cases]')
   }));
-  let topic;
 
   function filter(value) {
     topic = [...filters.children].some(b => b.dataset.topic === value) ? value : 'all';
@@ -149,13 +165,6 @@
       button.setAttribute('aria-pressed', active);
       if (button.hasAttribute('data-secondary')) button.hidden = !active;
     }
-    for (const link of document.querySelectorAll('.languages a')) {
-      const url = new URL(link.href);
-      if (topic === 'all') url.searchParams.delete('temat');
-      else url.searchParams.set('temat', topic);
-      link.href = url.href;
-    }
-
     const terms = norm(query.value).split(' ');
     let count = 0;
     for (const {post, topics, words} of rows) {
@@ -183,6 +192,7 @@
     typing = editing;
     hide();
     filter(value);
+    syncLanguages();
   }
 
   function restore() {
@@ -196,6 +206,7 @@
     const row = id && rows.find(({post, button}) => !post.hidden && (!key || key === post.dataset.id) &&
       button?.dataset.cases.split(' ').includes(id));
     if (row) show(row.button, id);
+    syncLanguages();
     const y = history.state?.archiveY;
     if (y != null || row) document.fonts.ready.then(() => requestAnimationFrame(() => {
       if (y != null) scrollTo(0, y);

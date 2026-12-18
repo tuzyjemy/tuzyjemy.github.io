@@ -2,7 +2,15 @@
        Each translation appears once per section, including links inside lists. */ -}}
 {{- $translation := `<a class="source-translation" href="([^"]+)"[^>]*>[^<]*</a>` -}}
 {{- $list := `<ul>(?:\s*<li><a href="#[^"]+">[A-Z] · [^<]+</a></li>)+\s*</ul>` -}}
-{{- range $index, $section := split . "<h2 " -}}
+{{- $slug := .page.File.TranslationBaseName -}}
+{{- $anchors := index hugo.Data.readeranchors $slug -}}
+{{- $sections := split .body "<h2 " -}}
+{{- if and $anchors (ne (len $anchors) (len $sections)) -}}
+  {{- errorf "Check data/readeranchors.yaml after changing headings in %s" .page.File.Path -}}
+{{- end -}}
+{{- range $index, $section := $sections -}}
+  {{- $anchor := dict -}}
+  {{- if lt $index (len ($anchors | default slice)) }}{{ $anchor = index $anchors $index }}{{ end -}}
   {{- $links := slice -}}
   {{- $seen := slice -}}
   {{- range findRESubmatch $translation $section -}}
@@ -13,11 +21,15 @@
   {{- end -}}
   {{- $text := replaceRE $translation "" $section -}}
   {{- if $index -}}
-    <section class="text">
+    <section class="text"{{ with $anchor.name }} id="section-{{ . }}" tabindex="-1"{{ end }}>
     {{- $text = printf `<h2 tabindex="-1" %s` $text -}}
     {{- $text = replaceRE `^(<h2 [^>]+>)([A-Z]) · ([^<]+)</h2>` `$1<span class="initial">$2</span> <span>$3</span></h2>` $text -}}
   {{- else -}}
     <div class="intro text" id="intro" tabindex="-1">
+  {{- end -}}
+  {{- /* Retain native fragment navigation for bookmarks to retired headings. */ -}}
+  {{- range index $anchor $.page.Language.Lang -}}
+    <div id="{{ . }}" tabindex="-1"></div>
   {{- end -}}
   {{- /* Use the author's short purpose labels and localized fragment links. */ -}}
   {{ replaceRE $list "" $text | safeHTML }}

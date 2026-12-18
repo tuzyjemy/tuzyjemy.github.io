@@ -1,0 +1,8 @@
+{{- /* Use only validated dates, court names, signatures, codes and CBOSA links.
+       The older CSV in assets is an import aid, not the current register. */ -}}
+{{- printf "\uFEFFdate,court,signature,form,kind,nature,wsa_result,source,cbosa\r\n" -}}
+{{- range .items -}}
+  {{- $url := "" -}}
+  {{- with .doc }}{{ $url = printf "https://orzeczenia.nsa.gov.pl/doc/%s" . }}{{ end -}}
+  {{- printf "%s,%s,%s,%s,%s,%s,%s,%s,%s\r\n" .date (index $.courts .court 0) .sig .form .kind .nature .result .source $url -}}
+{{- end -}}

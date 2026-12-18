@@ -84,6 +84,7 @@ function initialize({ items, catalog, courts, lastAnalyzed }) {
     (a, b) => frequencies[b] - frequencies[a] || order(reasonName(a), reasonName(b)),
   );
   const courtOrder = Object.keys(courts).sort((a, b) => order(courts[a][1], courts[b][1]));
+  const courtIndex = mapOf(courtOrder, (k) => [...courts[k], t.courtAliases[k]].join(' '));
   const groups = {
     court: [t.court, mapOf(courtOrder, (k) => courts[k][0])],
     year: [t.year, mapOf([...new Set(items.map((r) => r.date.slice(0, 4)))], (x) => x)],
@@ -104,7 +105,7 @@ function initialize({ items, catalog, courts, lastAnalyzed }) {
     r.base = norm(
       [
         r.sig,
-        ...courts[r.court],
+        courtIndex[r.court],
         courts[r.court][0].replace('WSA', 'Wojewódzki Sąd Administracyjny'),
         r.topic,
         r.kind === 'other' ? '' : t[r.kind],
@@ -140,7 +141,7 @@ function initialize({ items, catalog, courts, lastAnalyzed }) {
     toastTimer;
   const attr = (key, code) =>
     key === 'court'
-      ? courts[code].join(' ')
+      ? courtIndex[code]
       : key === 'reasons'
         ? reasonIndex[code]
         : groups[key][1][code];
@@ -870,7 +871,7 @@ function initialize({ items, catalog, courts, lastAnalyzed }) {
     );
   }
   function copy(key) {
-    const url = location.href.split('#')[0] + (key === 'selection' ? hash(null, true) : hash(key));
+    const url = location.origin + location.pathname + (key === 'selection' ? hash(null, true) : hash(key));
     const notify = () => {
       clearTimeout(toastTimer);
       $('#toast').textContent = t.copied;

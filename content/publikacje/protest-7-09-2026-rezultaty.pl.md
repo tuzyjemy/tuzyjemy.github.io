@@ -22,7 +22,7 @@ Serdecznie dziękujemy wszystkim, którzy przyszli upomnieć się o swoje prawa.
 by się nie udało. Pod Pomorskim Urzędem Wojewódzkim stawiło się **od 200 do 300 osób** —
 i cieszymy się, że tylu ludzi jest gotowych działać nie na słowach, a w praktyce.
 
-{{< figure src="/img/miting-gdansk-8_result.webp" width="1280" height="960" alt="Uczestnicy protestu z transparentami przed ceglanym budynkiem urzędu przy ul. Chmielnej w Gdańsku." caption="Protest przed Pomorskim Urzędem Wojewódzkim w Gdańsku, 7 września 2026 r." attr="Фота: mostmedia.io" attrlink="https://mostmedia.io/2026/09/08/bolee-200-inostrancev-protestovali-v-gdanske/" >}}
+{{< figure src="/img/miting-gdansk-8_result.webp" width="1280" height="960" alt="Uczestnicy protestu z transparentami przed ceglanym budynkiem urzędu przy ul. Chmielnej w Gdańsku." caption="Protest przed Pomorskim Urzędem Wojewódzkim w Gdańsku, 7 września 2026 r." attr="Fot. mostmedia.io" attrlink="https://mostmedia.io/2026/09/08/bolee-200-inostrancev-protestovali-v-gdanske/" >}}
 
 Przyszło nawet więcej osób, niż potwierdziło udział. Tę samą liczbę — ponad 200 osób —
 podają relacje z miejsca; [publikacje zebraliśmy na końcu](#media-o-proteście).

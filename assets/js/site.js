@@ -9,6 +9,7 @@
   var header = document.querySelector(".site-header");
   var navToggle = document.querySelector(".nav-toggle");
   if (header && navToggle) {
+    header.setAttribute("data-nav", "closed");
     navToggle.addEventListener("click", function () {
       var open = header.getAttribute("data-nav") === "open";
       header.setAttribute("data-nav", open ? "closed" : "open");
@@ -25,23 +26,15 @@
   });
 
   /* ------------------------------------------------- przełącznik języka */
-  var lang = document.querySelector(".lang");
+  var lang = document.querySelector("details.lang");
   if (lang) {
-    var langToggle = lang.querySelector(".lang-toggle");
-    langToggle.addEventListener("click", function (e) {
-      e.stopPropagation();
-      var open = lang.getAttribute("data-open") === "true";
-      lang.setAttribute("data-open", open ? "false" : "true");
-      langToggle.setAttribute("aria-expanded", String(!open));
+    document.addEventListener("click", function (event) {
+      if (!lang.contains(event.target)) lang.open = false;
     });
-    document.addEventListener("click", function () {
-      lang.setAttribute("data-open", "false");
-      langToggle.setAttribute("aria-expanded", "false");
-    });
-    document.addEventListener("keydown", function (e) {
-      if (e.key === "Escape") {
-        lang.setAttribute("data-open", "false");
-        langToggle.setAttribute("aria-expanded", "false");
+    document.addEventListener("keydown", function (event) {
+      if (event.key === "Escape" && lang.open) {
+        lang.open = false;
+        lang.querySelector("summary").focus();
       }
     });
   }

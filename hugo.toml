@@ -20,6 +20,13 @@ summaryLength = 30
 [pagination]
   pagerSize = 12
 
+# Topic pages redirect to filtered collections and carry noindex.
+[[cascade]]
+  [cascade._target]
+    kind = "term"
+  [cascade.sitemap]
+    disable = true
+
 [taxonomies]
   temat = "tematy"
 

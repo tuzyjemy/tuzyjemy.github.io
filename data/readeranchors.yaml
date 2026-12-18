@@ -1,0 +1,111 @@
+# Stable section names follow the order of H2s in all five translations.
+# Language lists contain former fragments only. Section zero is the introduction.
+art-100d-zawieszenie-terminow:
+  - name: intro
+  - name: scope
+    pl: [co-robi-art-100d, kto-za-co-odpowiada]
+    en: [what-art-100d-does, who-is-responsible-for-what]
+    ru: [что-делает-ст-100d, кто-за-что-отвечает]
+    uk: [що-робить-art-100d, хто-за-що-відповідає]
+    be: [што-робіць-art-100d, хто-завошта-адказвае]
+  - name: deadline
+    pl: [jaki-termin-obowiązuje-normalnie]
+    en: [the-deadline-that-normally-applies]
+    ru: [какой-срок-действует-обычно]
+    uk: [який-термін-діє-зазвичай]
+    be: [які-тэрмін-дзейнічае-звычайна]
+  - name: courts
+  - name: studies
+  - name: position
+    pl: [co-nadal-można-zrobić, co-próbujemy-zmienić]
+    en: [what-you-can-still-do, what-we-are-trying-to-change]
+    ru: [что-всё-ещё-можно-сделать, что-мы-пытаемся-изменить]
+    uk: [що-все-ще-можна-зробити, що-ми-намагаємося-змінити]
+    be: [што-ўсё-яшчэ-можна-зрабіць, што-мы-спрабуем-змяніць]
+zaswiadczenie-w-sprawie-pobytowej:
+  - name: intro
+  - name: mos
+    pl: [1-zaświadczenie-z-mos-po-prawidłowym-złożeniu-wniosku-pobytowego]
+    ru: [1-справка-из-mos-после-правильной-подачи-заявления-о-пребывании]
+  - name: request
+    pl: [2-zaświadczenie-wydawane-na-wniosek-na-podstawie-kpa, 3-jakie-dowody-zachować, podstawa-prawna-i-źródła]
+    en: [1-what-a-certificate-can-confirm, 7-what-evidence-to-keep, legal-basis]
+    ru: [2-справка-по-заявлению-на-основании-kpa, 3-какие-доказательства-сохранить, правовая-основа-и-источники]
+    uk: [1-що-може-підтвердити-довідка, 7-які-докази-зберегти, правова-основа]
+    be: [1-што-можа-пацвердзіць-даведка, 7-якія-доказы-захаваць, прававая-аснова]
+  - name: reply
+    pl: [co-zrobić-po-przekroczeniu-terminu]
+    en: [5-what-the-office-may-do, 6-what-to-do-once-the-deadline-passes]
+    ru: [что-делать-после-истечения-срока]
+    uk: [5-що-може-зробити-уженд, 6-що-робити-після-закінчення-терміну]
+    be: [5-што-можа-зрабіць-ужонд, 6-што-рабіць-пасля-заканчэння-тэрміну]
+ponaglenie-bezczynnosc:
+  - name: intro
+  - name: eligibility
+  - name: prepare
+  - name: letter
+    pl: [treść-pisma]
+    en: [the-letter]
+    ru: [текст-обращения]
+    uk: [текст-звернення]
+    be: [тэкст-звароту]
+  - name: file
+    pl: [jak-wysłać]
+    en: [how-to-send-it]
+    ru: [как-отправить]
+    uk: [як-відправити]
+    be: [як-адправіць]
+  - name: next
+ponaglenie-zaswiadczenie:
+  - name: intro
+  - name: deadline
+  - name: recipient
+  - name: letter
+  - name: file
+  - name: next
+    en: [what-comes-next]
+wniosek-o-zaswiadczenie:
+  - name: intro
+    pl: [wzór-podstawowy]
+    en: [base-template]
+    ru: [основной-образец]
+    uk: [основний-зразок]
+    be: [асноўны-ўзор]
+  - name: fee
+  - name: benefit
+    pl: [wariant-a--zus-lub-świadczenie-wychowawcze]
+    en: [variant-a--zus-or-child-raising-benefit]
+    ru: [вариант-a--zus-или-воспитательное-пособие]
+    uk: [варіант-a---zus-або-виховний-посібник]
+    be: [варыянт-a---zus-або-выхаваўчы-дапаможнік]
+  - name: other
+    pl: [wariant-b--bank-meldunek-lub-inny-cel]
+    en: [variant-b--bank-residence-registration-or-another-purpose]
+    ru: [вариант-b--банк-регистрация-места-жительства-или-иная-цель]
+    uk: [варіант-b---банк-прописка-чи-інша-мета]
+    be: [варыянт-b---банк-прапіска-ці-іншая-мэта]
+  - name: file
+    pl: [jak-wysłać-przez-e-doręczenia]
+    en: [how-to-send-it-via-e-doręczenia]
+    ru: [как-отправить-через-e-doręczenia]
+    uk: [як-відправити-через-e-doręczenia]
+    be: [як-адправіць-праз-e-doręczenia]
+  - name: next
+    pl: [gdy-minie-7-dni]
+    en: [once-7-days-have-passed]
+    ru: [если-прошло-7-дней]
+    uk: [якщо-минуло-7-днів]
+    be: [калі-прайшло-7-дзён]
+petycja-przewleklosc:
+  - name: intro
+  - name: privacy
+  - name: letter
+  - name: file
+  - name: next
+skarga-wsa-przewleklosc:
+  - name: intro
+  - name: prepare
+  - name: letter
+  - name: file
+  - name: fee
+  - name: judgment

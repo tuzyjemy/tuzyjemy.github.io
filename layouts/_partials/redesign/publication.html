@@ -25,9 +25,9 @@
   </header>
 
   {{ with .Params.illustration }}
-    {{ $image := resources.Get .image | fingerprint }}
     <div class="illustration">
-      <img src="{{ $image.RelPermalink }}" width="{{ $image.Width }}" height="{{ $image.Height }}" alt="{{ .alt }}">
+      {{ partial "redesign/image.html" (dict "source" .image "widths" (slice 420 768 1120 1500)
+        "quality" 90 "sizes" "min(90vw, 748px)" "priority" true "alt" .alt) }}
     </div>
   {{ end }}
 

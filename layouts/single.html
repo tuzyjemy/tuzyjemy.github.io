@@ -28,7 +28,7 @@
 
       <div class="prose">
         {{ if eq .Section "publikacje" }}
-          {{ replaceRE `(?s)(<table.*?</table>)` `<div class="archive-table" tabindex="0">$1</div>` .Content | safeHTML }}
+          {{ replaceRE `(?s)(<table\b.*?</table>)` `<div class="archive-table" tabindex="0">$1</div>` .Content | safeHTML }}
         {{ else }}
           {{ .Content }}
         {{ end }}

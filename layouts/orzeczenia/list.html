@@ -1,5 +1,8 @@
 {{ define "main" }}
 {{ $data := partialCached "orz-rows.html" . }}
+{{ $json := resources.Get "data/orzeczenia.json" | fingerprint }}
+{{ $csv := resources.FromString "data/wsa.csv" (partialCached "orz-csv.html" $data | string) | fingerprint }}
+{{ $recent := first 10 $data.items }}
 {{ $first := index $data.items 0 }}
 {{ $last := index $data.items (sub (len $data.items) 1) }}
 {{ $t := dict }}
@@ -45,7 +48,7 @@
    </span>
  </p>
 </section>
-<div class="interactive" data-source="{{ (resources.Get "data/orzeczenia.json" | fingerprint).RelPermalink }}" hidden>
+<div class="interactive" data-source="{{ $json.RelPermalink }}" hidden>
  <form class="lookup" role="search">
   <svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="7.5"/><path d="m16 16 6 6"/></svg>
   <input type="search" id="query" aria-label="{{ $t.search }}" aria-describedby="hint" autocomplete="off" placeholder="{{ $t.search }}">
@@ -76,7 +79,10 @@
  <h2>{{ $t.recent }}</h2>
  <noscript><p>{{ $t.fallback }}</p></noscript>
  <p role="status"></p>
- {{ range first 10 $data.items }}
+ <p>{{ i18n "orz_preview" (dict "Recent" (len $recent) "Total" (lang.FormatNumber 0 (len $data.items))) }}
+   <a href="#evidence-title">{{ i18n "orz_summary" }}</a>
+ </p>
+ {{ range $recent }}
    <article>
      <b lang="pl">{{ .sig }} · {{ index $data.courts .court 0 }}</b> · {{ time.Format "02.01.2006" .date }}
      <p>{{ index $t .kind }} · {{ index $t .nature }} · {{ index $t .result }}</p>
@@ -87,8 +93,28 @@
 </section>
 </div>
 <section class="evidence" aria-labelledby="evidence-title"><div class="wrap">
- <h2 id="evidence-title">{{ $t.stats }}</h2>
- <div id="statistics"></div>
+ <h2 id="evidence-title" tabindex="-1">{{ $t.stats }}</h2>
+ <div id="statistics">
+   {{ $merits := where $data.items "nature" "merits" }}
+   {{ $positive := where $merits "result" "positive" }}
+   <p>{{ $t.all }} · {{ time.Format "02.01.2006" $last.date }} – {{ time.Format "02.01.2006" $first.date }} · {{ $t.scope }}</p>
+   <div class="static-stats">
+     <div class="statline"><span>{{ $t.sum }}</span><b>{{ lang.FormatNumber 0 (len $data.items) }}</b></div>
+     <div class="statline"><span>{{ $t.merits }}</span><b>{{ lang.FormatNumber 0 (len $merits) }}</b></div>
+     <div class="statline"><span>{{ $t.procedure }}</span><b>{{ lang.FormatNumber 0 (len (where $data.items "nature" "procedure")) }}</b></div>
+     {{ if $merits }}
+       <div class="statline"><span>{{ $t.sharepositive }}</span>
+         <span>{{ lang.FormatNumber 0 (len $positive) }} / {{ lang.FormatNumber 0 (len $merits) }}
+           <b>{{ lang.FormatNumber 1 (div (mul 100.0 (len $positive)) (len $merits)) }}%</b>
+         </span>
+       </div>
+     {{ end }}
+   </div>
+ </div>
+ <div class="downloads">
+   <a href="{{ $csv.RelPermalink }}" download="orzeczenia.csv">{{ i18n "orz_csv" }}</a>
+   <a href="{{ $json.RelPermalink }}" download="orzeczenia.json">{{ i18n "orz_json" }}</a>
+ </div>
  <details id="method">
    <summary>{{ $t.method }}</summary>
    <div id="sources"></div>
@@ -107,5 +133,5 @@
  <div class="drawer-foot"><button data-clear>{{ $t.clear }}</button><button class="apply" aria-live="polite" aria-atomic="true" data-close></button></div>
 </dialog>
 <div id="toast" role="status" aria-live="polite"></div>
-<script type="application/json" id="orz-labels">{{ $t | jsonify | safeJS }}</script>
+<script type="application/json" id="orz-labels">{{ merge $t (dict "courtAliases" hugo.Data.courtaliases) | jsonify | safeJS }}</script>
 {{ end }}

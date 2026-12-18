@@ -21,7 +21,7 @@
   {{- /* The reader and the legacy shortcode share content with HTML.
          Strip their interactive controls, retaining native disclosure and links. */ -}}
   {{ if partial "reader/enabled.html" . }}
-    {{ partial "reader/body.html" (replaceRE `(?s)<button\b.*?</button>` "" .Content) }}
+    {{ partial "reader/body.html" (dict "page" . "body" (replaceRE `(?s)<button\b.*?</button>` "" .Content)) }}
   {{ else }}
     {{ replaceRE `(?s)<button[^>]*class="[^"]*copy-btn[^"]*".*?</button>` "" .Content | safeHTML }}
   {{ end }}

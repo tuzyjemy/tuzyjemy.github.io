@@ -1,6 +1,10 @@
 /* Keep the timeline palette inside the older translated article layout. */
 .article-grid > article {min-width:0;overflow-wrap:anywhere}
-.archive-table {overflow-x:auto}
+.archive-table {overflow-x:auto; overflow-wrap:normal; margin-block:1.25em}
+.archive-table:focus-visible {outline:3px solid var(--accent); outline-offset:3px}
+@media (max-width:700px) {
+  .archive-table table:has(th:nth-child(4)) {min-width:570px}
+}
 .article-grid .case-history {
   scroll-margin-top:96px;
   --ink:#1d2332;

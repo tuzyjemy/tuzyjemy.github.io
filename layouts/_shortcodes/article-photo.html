@@ -1,0 +1,6 @@
+{{- $name := strings.TrimPrefix "/img/" (.Get "src") -}}
+<figure>
+  {{ partial "redesign/image.html" (dict "source" (printf "photos/%s" $name) "widths" (slice 420 768 1120 1448)
+    "quality" 87 "sizes" "min(90vw, 748px)" "alt" (.Get "alt")) }}
+  {{ with .Get "caption" }}<figcaption><p>{{ . }}</p></figcaption>{{ end }}
+</figure>

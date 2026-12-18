@@ -2,13 +2,13 @@
 {{- $stroke := resources.Get "images/home/stroke.svg" | fingerprint -}}
 @font-face {
   font-family: Onest;
-  src: url('{{ (resources.Get "fonts/Onest.ttf" | fingerprint).RelPermalink }}') format('truetype');
+  src: url('{{ (resources.Get "fonts/Onest.woff2" | fingerprint).RelPermalink }}') format('woff2');
   font-weight: 100 900;
   font-display: swap;
 }
 @font-face {
   font-family: Lora;
-  src: url('{{ (resources.Get "fonts/Lora.ttf" | fingerprint).RelPermalink }}') format('truetype');
+  src: url('{{ (resources.Get "fonts/Lora.woff2" | fingerprint).RelPermalink }}') format('woff2');
   font-weight: 400 700;
   font-display: swap;
 }
