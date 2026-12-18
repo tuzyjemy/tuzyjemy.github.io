@@ -29,6 +29,10 @@
     {{ with resources.Get "js/orzeczenia.js" | js.Build (dict "minify" true) | fingerprint }}
       <script src="{{ .RelPermalink }}" integrity="{{ .Data.Integrity }}" defer></script>
     {{ end }}
+  {{ else if partial "catalogue/enabled.html" . }}
+    {{ with resources.Get "js/catalogue.js" | js.Build (dict "minify" true) | fingerprint }}
+      <script src="{{ .RelPermalink }}" integrity="{{ .Data.Integrity }}" defer></script>
+    {{ end }}
   {{ else if not (and .IsSection (eq .Section "publikacje")) }}
     {{ partial "analytics.html" . }}
   {{ end }}

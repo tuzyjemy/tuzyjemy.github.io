@@ -1,0 +1,77 @@
+{{ $hub := .Site.GetPage "/pomoc" }}
+{{ $items := partialCached "catalogue/model.html" . .Language.Lang }}
+{{ $selection := ne .Section $hub.Section }}
+{{ $visible := $items }}
+{{ if $selection }}{{ $visible = where $items "page.Section" .Section }}{{ end }}
+<div class="catalogue wrap">
+  <header class="catalogue-heading">
+    <div>
+      {{ $words := split $hub.Title " " }}
+      <h1>{{ delimit (first (sub (len $words) 1) $words) " " }}&nbsp;<span>{{ index (last 1 $words) 0 }}</span></h1>
+      <p>{{ $hub.Description }}</p>
+    </div>
+    <div class="catalogue-art" aria-hidden="true">
+      {{ range slice "book" "envelope" }}
+        {{ partial "redesign/image.html" (dict "name" (printf "objects/%s" .) "widths" (slice 256)
+          "sizes" "(max-width: 760px) 118px, 210px" "priority" true) }}
+      {{ end }}
+    </div>
+  </header>
+
+  <div class="catalogue-list">
+    <div class="catalogue-controls">
+      <form class="catalogue-search" role="search" hidden>
+        <svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="10.5" cy="10.5" r="7.5"/><path d="m16 16 6 6"/></svg>
+        <input type="search" aria-label="{{ i18n "catalogue_search" }}" placeholder="{{ i18n "catalogue_placeholder" }}"
+               autocomplete="off" spellcheck="false" name="q">
+        <button type="button" aria-label="{{ i18n "archive_erase" }}" hidden>×</button>
+      </form>
+      <div class="catalogue-count">
+        <span role="status" aria-atomic="true" data-total="{{ len $items }}" data-label="{{ i18n "archive_results" }}" data-of="{{ i18n "archive_of" }}">
+          {{ i18n "archive_results" }} {{ len $visible }} {{ i18n "archive_of" }} {{ len $items }}
+        </span>
+        <a href="{{ $hub.RelPermalink }}" class="catalogue-reset"{{ if not $selection }} hidden{{ end }}>
+          <span aria-hidden="true">×</span> <span>{{ i18n "archive_clear" }}</span>
+        </a>
+      </div>
+      <nav class="catalogue-tabs" aria-label="{{ i18n "catalogue_filter" }}">
+        <a href="{{ $hub.RelPermalink }}"{{ if not $selection }} aria-current="page"{{ end }}>{{ i18n "archive_all" }}</a>
+        {{ range hugo.Data.navigation.collections.pomoc }}
+          {{ with $.Site.GetPage (printf "/%s" .) }}
+            <a href="{{ .RelPermalink }}" data-topic="{{ if eq .Section "poradniki" }}Poradniki{{ else }}Wzory pism{{ end }}"
+               {{ if eq .Section $.Section }}aria-current="page"{{ end }}>{{ .Title }}</a>
+          {{ end }}
+        {{ end }}
+      </nav>
+    </div>
+    <ul class="catalogue-results">
+      {{ range $visible }}
+        {{ $page := .page }}
+        {{ $guide := eq $page.Section "poradniki" }}
+        <li data-search="{{ .search }}">
+          <a class="catalogue-item" href="{{ $page.RelPermalink }}">
+            <span class="catalogue-kind{{ if $guide }} guide{{ end }}">
+              {{ i18n (cond $guide "catalogue_guide" "catalogue_letter") }}
+              {{ if ne $page.Language.Lang $.Language.Lang }}<span title="{{ i18n "translations_missing" }}">({{ upper $page.Language.Lang }})</span>{{ end }}
+            </span>
+            <h2 lang="{{ $page.Language.Lang }}">{{ $page.Title }}</h2>
+            <p lang="{{ $page.Language.Lang }}">{{ .summary | markdownify }}</p>
+            {{ partial "redesign/arrow.html" "right" }}
+          </a>
+        </li>
+      {{ end }}
+    </ul>
+    <div class="catalogue-empty" hidden>
+      <h2>{{ i18n "catalogue_empty" }}</h2>
+      <p>{{ i18n "archive_retry" }}</p>
+      <a class="link button" href="{{ $hub.RelPermalink }}">{{ i18n "catalogue_showall" }}</a>
+    </div>
+    {{ if $selection }}
+      <aside class="catalogue-notes">
+        <h2>{{ .Title }}</h2>
+        <p>{{ .Description }}</p>
+        {{ .Content }}
+      </aside>
+    {{ end }}
+  </div>
+</div>

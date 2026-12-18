@@ -280,6 +280,15 @@ leaflet_bw = "czarno-biała"
 attend_be_first = "Bądź pierwszą osobą, która potwierdzi obecność."
 attend_no_event = "Wydarzenie nie zostało jeszcze skonfigurowane. Napisz do nas:"
 
+# Guides and letter templates
+catalogue_guide = "Poradnik"
+catalogue_letter = "Wzór pisma"
+catalogue_filter = "Rodzaj materiału"
+catalogue_search = "Szukaj w poradnikach i wzorach"
+catalogue_placeholder = "Szukaj, np. bank, ponaglenie"
+catalogue_empty = "Brak wyników"
+catalogue_showall = "Pokaż wszystkie materiały"
+
 # Publications and case histories
 archive_all = "Wszystkie"
 archive_search = "Szukaj publikacji…"

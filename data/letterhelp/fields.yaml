@@ -18,7 +18,7 @@ examples:
   office: &voivode "Wojewody Pomorskiego"
   inactive: "bezczynności organu"
   delay: "przewlekłego prowadzenia postępowania"
-  notice: "3 czerwca doręczono mi zawiadomienie. Urząd wyznaczył nowy termin do 30 czerwca, bo czekał na dokument. Moja odpowiedź z tym dokumentem wpłynęła 5 czerwca."
+  notice: "3 czerwca 2026 r. doręczono mi zawiadomienie. Urząd wyznaczył nowy termin do 30 czerwca 2026 r., bo czekał na dokument. Moja odpowiedź z tym dokumentem wpłynęła 5 czerwca 2026 r."
   grounds: "Dalsze oczekiwanie na ten dokument było zbędne. Wpływ odpowiedzi 5 czerwca potwierdza pieczęć urzędu na mojej kopii."
   recipient: "Do jakiego organu i za czyim pośrednictwem mogę wnieść ponaglenie w sprawie wydania tego zaświadczenia?"
   requested: "potwierdzenie daty złożenia wniosku o pobyt czasowy"
@@ -34,7 +34,7 @@ examples:
   group: "Wnoszący petycję: [imię i nazwisko pierwszej osoby], [miejscowość pierwszej osoby] oraz [imię i nazwisko drugiej osoby], [miejscowość drugiej osoby]. Osoba reprezentująca grupę: [imię i nazwisko]."
   demand: "comiesięczne publikowanie na stronie urzędu liczby zakończonych spraw pobytowych i mediany czasu ich trwania według rodzaju zezwolenia, wraz z opisem sposobu obliczeń"
   evidence: "Takie zestawienie pozwoli mieszkańcom porównać czas rozpatrywania podobnych spraw w kolejnych miesiącach."
-  dates: "W zawiadomieniu urząd wskazał 30 czerwca jako nowy termin załatwienia sprawy."
+  dates: "W zawiadomieniu urząd wskazał 30 czerwca 2026 r. jako nowy termin załatwienia sprawy."
   legalcheck: "Czy przy moim celu pobytu i tych datach art. 100d ogranicza możliwość wniesienia tego pisma? Który okres mogę zakwestionować i dlaczego?"
   forward: *voivode
   forwardcourt: *voivode

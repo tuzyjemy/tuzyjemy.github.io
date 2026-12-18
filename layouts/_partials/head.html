@@ -1,4 +1,7 @@
 <meta charset="utf-8">
+{{- $catalogue := partial "catalogue/enabled.html" . -}}
+{{- /* Apply before any preload can send the search URL as a referrer. */ -}}
+{{ if $catalogue }}<meta name="referrer" content="no-referrer">{{ end }}
 <meta name="viewport" content="width=device-width, initial-scale=1">
 {{/* Strony taksonomii (np. /tematy/) mają z automatu tytuł = nazwa
      klucza w liczbie mnogiej ("tematy"); podmieniamy go na ładny,
@@ -66,6 +69,10 @@
   {{ if and .IsSection (eq .Section "publikacje") }}
     <meta name="referrer" content="no-referrer">
     {{ with resources.Get "css/archive.css" | minify | fingerprint }}
+      <link rel="stylesheet" href="{{ .RelPermalink }}" integrity="{{ .Data.Integrity }}">
+    {{ end }}
+  {{ else if $catalogue }}
+    {{ with resources.Get "css/catalogue.css" | minify | fingerprint }}
       <link rel="stylesheet" href="{{ .RelPermalink }}" integrity="{{ .Data.Integrity }}">
     {{ end }}
   {{ else if eq .Section "orzeczenia" }}

@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="{{ .Page.Language.LanguageCode }}">
+<head>
+  <title>{{ .Permalink }}</title>
+  <link rel="canonical" href="{{ .Permalink }}">
+  <meta charset="utf-8">
+  {{ if and .Page.IsSection (eq .Page.Section "pomoc") }}
+    {{/* Keep bookmarked filters when migrating the old help URLs. */}}
+    <meta name="referrer" content="no-referrer">
+    <script>
+      if (location.search || location.hash) {
+        location.replace(document.querySelector('link[rel="canonical"]').href + location.search + location.hash);
+      }
+    </script>
+  {{ end }}
+  <meta http-equiv="refresh" content="0; url={{ .Permalink }}">
+</head>
+</html>

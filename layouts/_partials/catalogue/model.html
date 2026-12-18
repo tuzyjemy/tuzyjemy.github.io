@@ -1,0 +1,19 @@
+{{- /* Resolve the same collection for the hub and its two section views. */ -}}
+{{- $pages := partial "collection-pages.html" (dict "collection" "pomoc" "ctx" .) -}}
+{{- $items := slice -}}
+{{- range $pages -}}
+  {{- $entry := index hugo.Data.catalogue .File.TranslationBaseName | default dict -}}
+  {{- $summaries := $entry.summary | default dict -}}
+  {{- $summary := index $summaries .Language.Lang | default .Description -}}
+  {{- $terms := slice ($entry.keywords | default "") -}}
+  {{- range .AllTranslations -}}
+    {{- if not (or .Params.ukryte .Params.feed_duplicate) -}}
+      {{- $description := printf "%s %s" .Description (index $summaries .Language.Lang | default "") -}}
+      {{- with $entry.prerequisite }}{{ $description = replace $description . "" }}{{ end -}}
+      {{- $terms = $terms | append .Title $description -}}
+    {{- end -}}
+  {{- end -}}
+  {{- $items = $items | append (dict "page" . "order" ($entry.order | default 500)
+        "summary" $summary "search" (delimit $terms " ")) -}}
+{{- end -}}
+{{- return (sort $items "order") -}}

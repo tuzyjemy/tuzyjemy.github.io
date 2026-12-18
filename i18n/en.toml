@@ -278,6 +278,15 @@ leaflet_bw = "black & white"
 attend_be_first = "Be the first to confirm you are coming."
 attend_no_event = "The event has not been set up yet. Write to us:"
 
+# Guides and letter templates
+catalogue_guide = "Guide"
+catalogue_letter = "Letter template"
+catalogue_filter = "Material type"
+catalogue_search = "Search guides and templates"
+catalogue_placeholder = "Search, e.g. bank, WSA"
+catalogue_empty = "No results"
+catalogue_showall = "Show all materials"
+
 # Publications and case histories
 archive_all = "All"
 archive_search = "Search publications…"

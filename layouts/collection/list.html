@@ -1,6 +1,8 @@
 {{ define "main" }}
 {{ if eq .Section "publikacje" }}
   {{ partial "archive/list.html" . }}
+{{ else if eq .Section "pomoc" }}
+  {{ partial "catalogue/list.html" . }}
 {{ else }}
 <div class="shell">
   <header class="page-head">

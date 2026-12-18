@@ -278,6 +278,15 @@ leaflet_bw = "чорно-біла"
 attend_be_first = "Станьте першим, хто підтвердить участь."
 attend_no_event = "Подію ще не налаштовано. Напишіть нам:"
 
+# Guides and letter templates
+catalogue_guide = "Інструкція"
+catalogue_letter = "Зразок листа"
+catalogue_filter = "Тип матеріалу"
+catalogue_search = "Пошук в інструкціях та зразках"
+catalogue_placeholder = "Пошук, наприклад банк, WSA"
+catalogue_empty = "Нічого не знайдено"
+catalogue_showall = "Показати всі матеріали"
+
 # Publications and case histories
 archive_all = "Усі"
 archive_search = "Пошук публікацій…"

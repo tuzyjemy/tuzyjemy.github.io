@@ -1,0 +1,61 @@
+# Optional display order, search synonyms and short descriptions by translation basename.
+# Unlisted pages use their own description and appear before the petition.
+zaswiadczenie-w-sprawie-pobytowej:
+  order: 10
+  keywords: ZUS banku sprawa w toku urząd certyfikat wniosek potwierdzenie złożenia wniosku podanie status банка банке устно подтверждение подача
+  summary:
+    pl: "Bank prosi o dokument? Sprawdź, czym różnią się UPO, zaświadczenie z MOS i zaświadczenie na wniosek."
+    ru: "Банк просит документ? Разберитесь, чем отличаются UPO, справка из MOS и справка по отдельному заявлению."
+    en: "Has your bank asked for a document? Compare the UPO receipt, a MOS certificate and a certificate issued on request."
+    uk: "Банк просить документ? З’ясуйте, чим відрізняються UPO, довідка з MOS і довідка за окремою заявою."
+    be: "Банк просіць дакумент? Даведайцеся, чым адрозніваюцца UPO, даведка з MOS і даведка па асобнай заяве."
+
+wniosek-o-zaswiadczenie:
+  order: 20
+  keywords: banku bankowy jak wypełnić wzór wniosku 800+ банка банке запрос взор выдать справку заявление для банка
+  summary:
+    pl: "**A** — świadczenie wychowawcze w ZUS. **B** — bank lub inny cel. Sprawdź, co ma potwierdzać dokument."
+    ru: "**A** — для пособия świadczenie wychowawcze в ZUS. **B** — для банка или другой цели. Уточните, что должна подтвердить справка."
+    en: "**A** — ZUS child benefit (świadczenie wychowawcze). **B** — a bank or another purpose. Check what the certificate should confirm."
+    uk: "**A** — для допомоги świadczenie wychowawcze у ZUS. **B** — для банку чи іншої мети. Уточніть, що має підтвердити довідка."
+    be: "**A** — для дапамогі świadczenie wychowawcze ў ZUS. **B** — для банка ці іншай мэты. Удакладніце, што мае пацвердзіць даведка."
+
+ponaglenie-zaswiadczenie:
+  order: 30
+  keywords: справка справки жду справку уже подал заявление нет ответа brak odpowiedzi не выдали задержка довідка даведка ponaglenia
+  summary:
+    pl: "Wniosek o zaświadczenie jest już w urzędzie? Sprawdź termin jego rozpatrzenia i sposób opisania bezczynności."
+    ru: "Уже подали отдельное заявление на справку? Проверьте срок его рассмотрения и узнайте, как описать бездействие."
+    en: "Already requested a certificate separately? Check the deadline for that request and how to describe inaction."
+    uk: "Уже подали окрему заяву на довідку? Перевірте строк її розгляду й дізнайтеся, як описати бездіяльність."
+    be: "Ужо падалі асобную заяву на даведку? Праверце тэрмін яе разгляду і даведайцеся, як апісаць бяздзейнасць."
+
+art-100d-zawieszenie-terminow:
+  order: 40
+  keywords: karta pobytu pobyt czasowy zawiadomienie nowy termin decyzja pobytowa wstrzymanie terminów уведомление новый срок перенос сроков приостановка карта побыту карта побиту ожидание waiting delay
+  summary:
+    pl: "Masz zawiadomienie o nowym terminie? Sprawdź, czy zawieszenie terminów obejmuje Twoją sprawę."
+    ru: "Получили уведомление о новом сроке? Проверьте, действует ли приостановка сроков в вашем деле."
+    en: "Received a notice of a new deadline? Check whether the suspension of time limits applies to your case."
+    uk: "Отримали повідомлення про новий строк? Перевірте, чи поширюється зупинення строків на вашу справу."
+    be: "Атрымалі паведамленне пра новы тэрмін? Праверце, ці датычыцца прыпыненне тэрмінаў вашай справы."
+
+ponaglenie-bezczynnosc:
+  order: 50
+  keywords: ponaglenia w sprawie pobytu karta pobytu czekam na decyzję nowy termin decyzja pobytowa карта побыту карта побиту новый срок уведомление бездействие жду решение
+  summary:
+    pl: "Czekasz na zezwolenie na pobyt czasowy? Sprawdź, kiedy można zarzucić wojewodzie bezczynność lub przewlekłość."
+    ru: "Ждёте разрешение на временное пребывание? Проверьте, когда можно заявить о бездействии воеводы или затягивании дела."
+    en: "Waiting for a temporary residence permit? Check when you can challenge the voivode’s inaction or delay."
+    uk: "Чекаєте на дозвіл на тимчасове перебування? Перевірте, коли можна заявити про бездіяльність воєводи чи затягування справи."
+    be: "Чакаеце дазволу на часовае знаходжанне? Праверце, калі можна заявіць пра бяздзейнасць ваяводы ці зацягванне справы."
+
+skarga-wsa-przewleklosc:
+  order: 60
+  keywords: skarga na przewlekłość sąd administracyjny sądu karta pobytu pobyt czasowy decyzja pobytowa жалоба суд карта побыту карта побиту
+  # The reminder is a prerequisite mentioned in the description, not this letter.
+  prerequisite: ponaglenie
+
+petycja-przewleklosc:
+  order: 1000
+  keywords: petycje petycji petitions петиции петыцыі петиції общественная проблема interes publiczny
