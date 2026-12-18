@@ -3,6 +3,6 @@
 {{ if eq .Language.Lang "pl" }}<a href="{{ $home }}#dzialania">{{ hugo.Data.homepage.pl.actions }}</a>{{ end }}
 {{ range hugo.Data.navigation.main }}
   {{ $href := partial "href.html" (printf "/%s/" .) }}
-  {{ if and (eq $.Language.Lang "pl") (eq . "o-nas") }}{{ $href = printf "%s#o-nas" $home }}{{ end }}
-  <a href="{{ $href }}"{{ if and $.IsSection (eq $.Section .) }} aria-current="page"{{ else if and $catalogue (eq . "pomoc") }} aria-current="location"{{ end }}>{{ i18n (printf "menu_%s" .) }}</a>
+  {{ if and $.IsHome (eq $.Language.Lang "pl") (eq . "o-nas") }}{{ $href = "#o-nas" }}{{ end }}
+  <a href="{{ $href }}"{{ if or (and $.IsSection (eq $.Section .)) (and (eq . "o-nas") (eq $.Params.redesign_page "about")) }} aria-current="page"{{ else if and $catalogue (eq . "pomoc") }} aria-current="location"{{ end }}>{{ i18n (printf "menu_%s" .) }}</a>
 {{ end }}

@@ -1,25 +1,52 @@
 ---
 title: "O nas"
 url: "/o-nas/"
-lastmod: 2026-09-27
+description: "Tu Żyjemy to oddolna inicjatywa obywatelska mieszkańców Polski. Chcemy, by każdy wiedział, na jakim etapie jest jego sprawa i kiedy może spodziewać się decyzji."
+lastmod: 2026-12-18
+layout: about
+redesign_page: about
+about:
+  shortcuts: "Na skróty"
+  history: "Nasza historia"
+  press: "Kontakt dla mediów"
+  opening: "Tu Żyjemy to oddolna inicjatywa obywatelska mieszkańców Polski."
+  illustration: "Pięć osób omawia leżący przed nimi dokument z niebieską kreską."
+  status: "Działamy niezależnie jako grupa nieformalna."
+  petition: "Petycja"
+  petition_text: |-
+    Pod naszymi propozycjami zmian zebraliśmy **blisko 4 tys. podpisów**.
+
+    24 czerwca 2026 r. złożyliśmy dwie petycje — do Sejmu i do Wojewody Pomorskiego. Wysłaliśmy również pismo w sprawie cyfryzacji procedur pobytowych.
+  signatures: "O zbiórce podpisów"
+  protest: "Protest w Gdańsku"
+  photo: "Uczestnicy protestu z transparentami przed Pomorskim Urzędem Wojewódzkim."
+  credit: "Fot."
+  protest_text: |-
+    7 września 2026 r. na nasz protest przed Pomorskim Urzędem Wojewódzkim przyszło ponad 200 osób. Wicewojewoda wyszedł do nas i przyjął kolejną petycję z 11 postulatami.
+
+    W kolejnych tygodniach spotykaliśmy się z przedstawicielami urzędu, aby wspólnie omówić możliwe rozwiązania.
+  report: "Relacja z protestu"
+  courts: "Orzeczenia sądów"
+  courts_text: |-
+    Chcieliśmy zrozumieć, kiedy sądy uznają postępowanie w sprawie pobytu za przewlekłe. Ciekawiło nas też, czy z czasem zmienia się ich podejście do podobnych spraw.
+
+    Przeanalizowaliśmy tysiące orzeczeń i stworzyliśmy ogólnodostępną bazę, w której każdy może znaleźć sprawy podobne do swojej.
+
+    Po publikacji wyników dołączyły do nas kolejne osoby.
+  search: "Przeszukaj bazę orzeczeń"
+  team: "Kto tworzy Tu Żyjemy?"
+  team_text: |-
+    Łączą nas wspólne doświadczenia, choć na co dzień zajmujemy się różnymi rzeczami.
+
+    Wśród nas są osoby związane z prawem, socjologią, doradztwem migracyjnym i branżą IT. Część z nas od lat angażuje się w działalność społeczną i ochronę praw obywatelskich.
+
+    Razem przygotowujemy propozycje zmian legislacyjnych, analizujemy dane i rozwijamy własne narzędzia informatyczne.
+  news: "Co było dalej?"
+  latest: "Zobacz najnowsze publikacje"
+  invitation: "Masz podobne doświadczenia? Widzisz problem, który warto rozwiązać, albo masz pomysł, jak to zrobić? Chętnie Cię poznamy."
+  help: "Jak mogę pomóc?"
 ---
 
-Tu Żyjemy to oddolna inicjatywa obywatelska mieszkańców Polski. Obecnie działamy na rzecz sprawnych i przejrzystych procedur legalizacji pobytu. Łączymy doświadczenia mieszkańców z analizą danych, proponujemy zmiany i dzielimy się wiedzą, która pomaga działać.
+Wiemy, jak to jest czekać latami na decyzję w sprawie pobytu. Zaczęliśmy od rozmów o własnych doświadczeniach. Z czasem wspólnie przygotowaliśmy propozycje zmian w przepisach i w pracy urzędów.
 
-## Jak działamy
-
-Zbieramy doświadczenia osób, których dotyczą problemy publiczne, i zestawiamy je z danymi urzędów oraz orzeczeniami sądów. Przygotowujemy petycje, proponujemy rozwiązania i podejmujemy wspólne działania. Ważne są dla nas sprawdzalne źródła, przejrzystość oraz możliwość udziału mieszkańców. Wiedzę udostępniamy w postaci analiz, poradników i wzorów pism, aby mogła służyć także innym osobom w ich własnych sprawach.
-
-Nasze działania, dokumenty i odpowiedzi instytucji znajdziesz w [Publikacjach](/publikacje/).
-
-## Czym zajmujemy się teraz
-
-Poprawa procedur legalizacji pobytu jest naszą pierwszą inicjatywą. Chcemy przewidywalnych terminów, indywidualnej oceny każdego wniosku i jawnych danych o pracy administracji. Dążymy do tego, by osoby mieszkające w Polsce mogły planować swoją przyszłość i uzyskać rozstrzygnięcie sprawy w rozsądnym czasie.
-
-[Dlaczego powstała ta inicjatywa? Poznaj problem i proponowane zmiany.](/publikacje/przewleklosc-postepowan-pobytowych/)
-
-## Dołącz do nas
-
-Możesz podzielić się doświadczeniem, wesprzeć analizę danych, pomóc w przygotowaniu materiałów lub włączyć się jako organizacja. [Zobacz możliwości udziału i skontaktuj się z nami](/dolacz/).
-
-Dziennikarzy zapraszamy do rozmowy o inicjatywie i problemach, którymi się zajmujemy. W sprawie rozmowy, materiałów lub źródeł danych skorzystaj z [kontaktu do inicjatywy](/dolacz/#contact).
+Chcemy, by każdy wiedział, na jakim etapie jest jego sprawa i kiedy może spodziewać się decyzji.

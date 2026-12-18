@@ -1,5 +1,5 @@
 {{- /* Only publish the responsive derivatives, never the full print source. */ -}}
-{{- $image := resources.Get (printf "images/home/%s.png" .name) -}}
+{{- $image := resources.Get (.source | default (printf "images/home/%s.png" .name)) -}}
 {{- $srcset := slice -}}
 {{- $src := "" -}}
 {{- range .widths -}}

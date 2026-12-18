@@ -1,0 +1,94 @@
+.about-page {
+  padding-top: clamp(22px, 2.1vw, 36px);
+  overflow-wrap: anywhere;
+  border-bottom: 1px solid var(--ink);
+}
+.about-page [id] { scroll-margin-top: 24px }
+.about-page .mast { display: flex; align-items: center; justify-content: space-between; gap: 6px 24px; flex-wrap: wrap }
+.about-page h1 { font-size: clamp(3.2rem, 4.7vw, 4.3rem); line-height: 1.08; letter-spacing: -.045em }
+.about-page .mast nav { display: flex; flex-wrap: wrap; gap: 0 28px }
+.about-page h2 { font-size: clamp(30px, 2.7vw, 40px); line-height: 1.16; letter-spacing: -.033em; text-wrap: pretty }
+.about-page .link { max-width: 100% }
+.about-page p + .link { margin-top: 5px }
+.about-page p + p { margin-top: 14px }
+
+.storyhead {
+  display: grid;
+  grid-template-columns: 52fr 45fr;
+  gap: 19px 3%;
+  align-items: center;
+  padding: 34px 0 42px;
+}
+.storyhead .first { font: 500 clamp(29px, 2.52vw, 37px)/1.21 Lora, serif; letter-spacing: -.034em; text-wrap: balance }
+.storyhead img { grid-area: 1 / 2 / 3 / 3; min-width: 0 }
+.storyhead .lead { max-width: 62ch }
+.storyhead .status { font-size: clamp(15px, 1.14vw, 16px); color: var(--muted) }
+
+.about-page .letter {
+  display: grid;
+  grid-template-columns: 33fr 60fr;
+  gap: 0 7%;
+  padding: 33px 0 35px;
+  border-top: 1px solid var(--line);
+}
+.about-page #historia { border-top: 2px solid var(--ink) }
+.about-page .letter h2 { font-size: clamp(28px, 2.5vw, 36px) }
+.about-page .column { max-width: 66ch; font-size: clamp(17px, 1.33vw, 19px); line-height: 1.57 }
+.about-page strong { font-weight: 650 }
+#protest { grid-template-rows: auto 1fr }
+#protest .column { grid-area: 1 / 2 / 3 / 3 }
+#protest figure { margin: 18px 0 0; width: min(100%, 302px) }
+#protest img { aspect-ratio: 2.1; object-fit: cover; object-position: center bottom }
+#protest figcaption { font-size: 14px; color: var(--muted); margin-top: 5px }
+#protest figcaption a { text-decoration: underline; text-underline-offset: 3px }
+#co-dalej { align-items: center }
+.about-invite { background: var(--sky) }
+.about-invite .wrap { padding-block: 44px; display: grid; grid-template-columns: 26fr 50fr 24fr; align-items: center; gap: 4% }
+.about-invite .button { justify-self: end }
+
+@media (max-width: 1000px) {
+  .about-page .mast nav { gap: 0 16px }
+  .about-page .mast .link { font-size: 15px; gap: 4px }
+  .storyhead { grid-template-columns: 50fr 47fr; gap: 16px 3%; padding: 20px 0 32px }
+  .storyhead img { grid-row: 1 }
+  .storyhead .lead { grid-column: 1 / -1; max-width: none }
+  .about-page .letter { grid-template-columns: 34fr 62fr; column-gap: 4%; padding: 27px 0 }
+  .about-invite .wrap { grid-template-columns: 1fr auto; gap: 12px 32px; padding-block: 32px }
+  .about-invite .button { grid-area: 1 / 2 / 3 / 3 }
+}
+@media (max-width: 800px) {
+  .about-page .mast nav { gap: 0 14px }
+  .about-page .mast .link { font-size: 14px }
+}
+@media (max-width: 700px) {
+  .about-page { padding-top: 16px }
+  .about-page h1 { font-size: clamp(2.5rem, 10.8vw, 3.1rem) }
+  .about-page .mast { column-gap: 12px }
+  .about-page .mast nav { justify-content: space-between; width: 100%; gap: 0 9px }
+  .about-page h2, .about-page .letter h2 { font-size: clamp(26px, 7vw, 32px); line-height: 1.15 }
+  .storyhead, .about-page .letter, .about-invite .wrap { display: flex; flex-direction: column; align-items: stretch; gap: 0 }
+  .storyhead { padding: 14px 0 28px }
+  .storyhead .first { font-size: clamp(23px, 6.42vw, 31px); line-height: 1.24 }
+  .storyhead img { max-width: 425px; margin: 17px auto 18px }
+  .storyhead .lead p + p { margin-top: 12px }
+  .about-page .letter { padding: 24px 0 }
+  .about-page .letter h2 { margin-bottom: 13px }
+  .about-page .column { font-size: var(--body) }
+  #protest figure { width: min(100%, 425px); margin: 1px 0 14px }
+  #co-dalej { align-items: flex-start }
+  #co-dalej h2 { margin-bottom: 4px }
+  .about-invite .wrap { padding-block: 29px }
+  .about-invite p { margin-block: 12px 19px }
+}
+@media (max-width: 515px) {
+  .about-page .mast nav { justify-content: flex-start; column-gap: 21px }
+  .about-page .mast .link { font-size: 15px; min-height: 37px }
+}
+@media (max-width: 440px) {
+  .about-page .mast { align-items: flex-start; flex-direction: column; gap: 3px }
+  .storyhead { padding-top: 10px }
+}
+@media (max-width: 360px) {
+  .about-page .mast nav { column-gap: 12px }
+  .about-page .mast .link { font-size: 14px }
+}

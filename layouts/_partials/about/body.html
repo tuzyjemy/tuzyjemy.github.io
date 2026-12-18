@@ -1,0 +1,76 @@
+{{- $page := .page -}}
+{{- $copy := $page.Params.about -}}
+{{- $plain := .plain -}}
+{{- $right := "" -}}
+{{- if not $plain }}{{ $right = partial "redesign/arrow.html" "right" }}{{ end -}}
+{{- $block := dict "display" "block" -}}
+<div class="about-page">
+  <div class="wrap">
+    <div class="mast">
+      <h1>{{ $page.Title }}</h1>
+      {{ if not $plain }}
+        <nav aria-label="{{ $copy.shortcuts }}">
+          <a class="link" href="#historia"><span>{{ $copy.history }}</span>{{ partial "redesign/arrow.html" "down" }}</a>
+          {{ with $page.Site.GetPage "/postulaty" }}
+            <a class="link" href="{{ .RelPermalink }}"><span>{{ .Title }}</span>{{ $right }}</a>
+          {{ end }}
+          <a class="link" href="{{ partial "href.html" "/dolacz/#contact" }}"><span>{{ $copy.press }}</span>{{ $right }}</a>
+        </nav>
+      {{ end }}
+    </div>
+    <div class="storyhead" id="poczatek">
+      <p class="first">{{ $copy.opening }}</p>
+      {{ if not $plain }}
+        {{ partial "redesign/image.html" (dict "source" "images/about/at-the-table.png" "widths" (slice 480 800 1200) "sizes" "(max-width: 700px) min(89vw, 425px), min(42vw, 565px)" "alt" $copy.illustration "priority" true) }}
+      {{ end }}
+      <div class="lead">
+        {{ $page.Content }}
+        <p class="status">{{ $copy.status }}</p>
+      </div>
+    </div>
+    <section class="letter" id="historia" tabindex="-1">
+      <h2>{{ $copy.petition }}</h2>
+      <div class="column">
+        {{ $page.RenderString $block $copy.petition_text }}
+        <a class="link" href="{{ partial "href.html" "/publikacje/zbiorka-podpisow/" }}"><span>{{ $copy.signatures }}</span>{{ $right }}</a>
+      </div>
+    </section>
+    <section class="letter" id="protest">
+      <h2>{{ $copy.protest }}</h2>
+      {{ if not $plain }}
+        <figure>
+          <img src="/img/miting-gdansk-8_result.webp" alt="{{ $copy.photo }}" width="1280" height="960" loading="lazy">
+          <figcaption>{{ $copy.credit }} <a href="https://mostmedia.io/2026/09/08/bolee-200-inostrancev-protestovali-v-gdanske/">mostmedia.io</a></figcaption>
+        </figure>
+      {{ end }}
+      <div class="column">
+        {{ $page.RenderString $block $copy.protest_text }}
+        <a class="link" href="{{ partial "href.html" "/publikacje/protest-7-09-2026-rezultaty/" }}"><span>{{ $copy.report }}</span>{{ $right }}</a>
+      </div>
+    </section>
+    <section class="letter" id="orzeczenia">
+      <h2>{{ $copy.courts }}</h2>
+      <div class="column">
+        {{ $page.RenderString $block $copy.courts_text }}
+        <a class="link" href="{{ partial "href.html" "/orzeczenia/" }}"><span>{{ $copy.search }}</span>{{ $right }}</a>
+      </div>
+    </section>
+    <section class="letter" id="zespol">
+      <h2>{{ $copy.team }}</h2>
+      <div class="column">{{ $page.RenderString $block $copy.team_text }}</div>
+    </section>
+    <section class="letter" id="co-dalej">
+      <h2>{{ $copy.news }}</h2>
+      <div class="column">
+        <a class="link" href="{{ partial "href.html" "/publikacje/" }}"><span>{{ $copy.latest }}</span>{{ $right }}</a>
+      </div>
+    </section>
+  </div>
+  <section class="about-invite" id="dołącz-do-nas">
+    <div class="wrap">
+      <h2>{{ i18n "join" }}</h2>
+      <p>{{ $copy.invitation }}</p>
+      <a class="link button" href="{{ partial "href.html" "/dolacz/" }}"><span>{{ $copy.help }}</span>{{ $right }}</a>
+    </div>
+  </section>
+</div>

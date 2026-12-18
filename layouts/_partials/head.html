@@ -66,7 +66,7 @@
   {{ with resources.Get "css/redesign.css" | resources.ExecuteAsTemplate "css/redesign.css" . | minify | fingerprint }}
     <link rel="stylesheet" href="{{ .RelPermalink }}" integrity="{{ .Data.Integrity }}">
   {{ end }}
-  {{ if and .IsPage (in (slice "join" "postulates" "privacy") .Params.redesign_page) }}
+  {{ if and .IsPage (in (slice "join" "postulates" "privacy" "about") .Params.redesign_page) }}
     {{ with resources.Get (printf "css/%s.css" .Params.redesign_page) }}
       {{ with . | minify | fingerprint }}
         <link rel="stylesheet" href="{{ .RelPermalink }}" integrity="{{ .Data.Integrity }}">

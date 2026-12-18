@@ -234,8 +234,39 @@ collections:
         fields:
           - { name: title, label: Tytuł, widget: string, i18n: true }
           - { name: url, label: Adres, widget: string, i18n: true }
+          - { name: description, label: Opis strony, widget: text, i18n: true }
           - { name: lastmod, label: Data aktualizacji, widget: datetime, required: false, date_format: YYYY-MM-DD, time_format: false, i18n: duplicate }
-          - { name: body, label: Treść, widget: markdown, i18n: true }
+          - { name: layout, widget: hidden, default: about, i18n: duplicate }
+          - { name: redesign_page, widget: hidden, default: about, i18n: duplicate }
+          - { name: body, label: Wprowadzenie, widget: markdown, i18n: true }
+          - name: about
+            label: Treść strony
+            widget: object
+            i18n: true
+            fields:
+              - { name: shortcuts, label: Nawigacja, widget: string, i18n: true }
+              - { name: history, label: Odnośnik do historii, widget: string, i18n: true }
+              - { name: press, label: Kontakt dla mediów, widget: string, i18n: true }
+              - { name: opening, label: Zdanie otwierające, widget: string, i18n: true }
+              - { name: illustration, label: Opis ilustracji, widget: string, i18n: true }
+              - { name: status, label: Status inicjatywy, widget: string, i18n: true }
+              - { name: petition, label: Tytuł o petycji, widget: string, i18n: true }
+              - { name: petition_text, label: Petycja, widget: markdown, i18n: true }
+              - { name: signatures, label: Odnośnik do zbiórki, widget: string, i18n: true }
+              - { name: protest, label: Tytuł o proteście, widget: string, i18n: true }
+              - { name: photo, label: Opis zdjęcia, widget: string, i18n: true }
+              - { name: credit, label: Podpis autora zdjęcia, widget: string, i18n: true }
+              - { name: protest_text, label: Protest, widget: markdown, i18n: true }
+              - { name: report, label: Odnośnik do relacji, widget: string, i18n: true }
+              - { name: courts, label: Tytuł o orzeczeniach, widget: string, i18n: true }
+              - { name: courts_text, label: Orzeczenia, widget: markdown, i18n: true }
+              - { name: search, label: Odnośnik do bazy, widget: string, i18n: true }
+              - { name: team, label: Tytuł o zespole, widget: string, i18n: true }
+              - { name: team_text, label: Zespół, widget: markdown, i18n: true }
+              - { name: news, label: Tytuł o publikacjach, widget: string, i18n: true }
+              - { name: latest, label: Odnośnik do publikacji, widget: string, i18n: true }
+              - { name: invitation, label: Zaproszenie, widget: string, i18n: true }
+              - { name: help, label: Przycisk udziału, widget: string, i18n: true }
 
       - name: home
         label: Strona główna (tekst pod kafelkami)
