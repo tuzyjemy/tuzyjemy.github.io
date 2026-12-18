@@ -1,0 +1,368 @@
+asof: "2026-12-18"
+order: ["terminy", "oczekiwanie", "zezwolenia", "prawa-rodzin", "cyfryzacja", "urzedy"]
+chapters:
+  terminy:
+    quick: ["art-100d", "skarga"]
+    items: ["art-100d", "stare-wnioski", "pobyt-staly", "skarga"]
+  oczekiwanie:
+    quick: ["wiza-d", "bank"]
+    items: ["wiza-d", "dokument-podrozy", "bank"]
+  zezwolenia:
+    quick: ["kolejny-wniosek", "ud408"]
+    items: ["kolejny-wniosek", "ud408"]
+  prawa-rodzin:
+    quick: ["rodziny", "praca"]
+    items: ["rodziny", "praca", "firma", "wsparcie"]
+  cyfryzacja:
+    quick: ["system", "odciski"]
+    items: ["dokumenty", "odciski", "gminy", "system", "formularz", "rejestry"]
+  urzedy:
+    quick: ["jawne-dane", "pisma"]
+    items: ["jawne-dane", "kolejka", "sprawy-rodzinne", "pisma", "kadry", "grupa"]
+items:
+  art-100d:
+    sources: ["law", "eu"]
+    events: ["deadline"]
+  stare-wnioski:
+    sources: ["old"]
+    events: ["ks", "ksmeet", "ksreply", "ksnew"]
+  pobyt-staly:
+    sources: ["rule"]
+    events: ["resident"]
+  skarga:
+    sources: []
+    events: ["petition", "court", "courtR"]
+  wiza-d:
+    sources: ["visit"]
+    events: ["visa"]
+  dokument-podrozy:
+    sources: ["travel", "v"]
+    events: ["pass"]
+  bank:
+    sources: ["bank", "upo", "proof"]
+    events: ["bankS", "bankD", "digitalR", "bankR", "committee"]
+  kolejny-wniosek:
+    sources: ["rule"]
+    events: ["s", "sr", "repeat", "op", "committee"]
+  ud408:
+    sources: ["print", "status", "project", "family"]
+    events: ["udpost", "bill", "asw", "changes"]
+  rodziny:
+    sources: ["rule", "print", "status", "joint"]
+  praca:
+    sources: ["work"]
+  firma:
+    sources: []
+  wsparcie:
+    sources: []
+  dokumenty:
+    sources: []
+    events: ["apps", "appo", "appt", "appn"]
+  odciski:
+    sources: []
+    events: ["bio", "bioW", "bioR", "committee"]
+  gminy:
+    sources: ["pil"]
+    events: []
+  system:
+    sources: ["inpol"]
+    events: ["digital", "digitalR", "udR", "sys", "syso"]
+  formularz:
+    sources: ["sys"]
+    events: []
+  rejestry:
+    sources: ["kpa"]
+    events: ["auto", "digital", "ai", "autoR", "rca"]
+  jawne-dane:
+    sources: []
+    events: ["first", "plan", "figures", "refusal"]
+  kolejka:
+    sources: ["older"]
+    events: ["petition", "queue", "order", "refusal"]
+  sprawy-rodzinne:
+    sources: ["family"]
+    events: ["child", "petition", "childR", "committee"]
+  pisma:
+    sources: ["kpa", "b"]
+    events: ["petition", "letters", "letterR"]
+  kadry:
+    sources: ["data"]
+    events: ["first", "petition", "staff", "fund", "fundR"]
+  grupa:
+    sources: []
+    events: ["pf", "exchange"]
+family: ["rodziny", "praca", "firma", "wsparcie"]
+events:
+  s:
+    sources: ["sejm", "petition"]
+    timeline: ["sejm", "filing"]
+    archive_text: true
+  sr:
+    sources: ["reg"]
+    timeline: ["sejm", "referral"]
+    actor: "parliament"
+  op:
+    sources: ["beos"]
+    date: "2026-10-19"
+    actor: "experts"
+  committee:
+    sources: ["minute", "comm"]
+    timeline: ["sejm", "consideration"]
+    archive_text: true
+  bankS:
+    sources: ["petition"]
+    timeline: ["sejm", "filing"]
+    actor: "us"
+  bankD:
+    sources: ["dig"]
+    timeline: ["cyfryzacja", "submission"]
+    actor: "us"
+  bankR:
+    sources: ["udsc"]
+    timeline: ["cyfryzacja", "office"]
+    actor: "office"
+  visa:
+    sources: []
+    date: "2026-12-18"
+    actor: "parliament"
+  pass:
+    sources: []
+    date: "2026-10-05"
+    actor: "materials"
+  deadline:
+    sources: ["dem", "protest"]
+    date: "2026-09-07"
+    actor: "us"
+  resident:
+    sources: ["dem"]
+    date: "2026-09-07"
+    actor: "us"
+  ks:
+    sources: []
+    date: "2026-10-19"
+    actor: "author"
+  ksmeet:
+    sources: ["nov4"]
+    date: "2026-11-04"
+    actor: "us"
+  ksreply:
+    sources: []
+    date: "2026-11-10"
+    actor: "ministry"
+  ksnew:
+    sources: []
+    date: "2026-12-16"
+    actor: "us"
+  petition:
+    sources: ["file", "protest"]
+    timeline: ["puw-wrzesien", "handover"]
+    archive_text: true
+  court:
+    sources: ["oct"]
+    date: "2026-10-10"
+    actor: "department"
+  courtR:
+    sources: ["denied", "nov"]
+    timeline: ["puw-wrzesien", "reply"]
+    actor: "province"
+  repeat:
+    sources: ["dem"]
+    date: "2026-09-07"
+    actor: "us"
+  udpost:
+    sources: ["dem"]
+    date: "2026-09-07"
+    actor: "us"
+  bill:
+    sources: ["project", "print"]
+    date: "2026-12-11"
+    actor: "cabinet"
+  asw:
+    sources: ["status"]
+    date: "2026-12-16"
+    actor: "parliament"
+  changes:
+    sources: []
+    date: "2026-12-16"
+    actor: "us"
+  familyIntro:
+    sources: ["notice"]
+    date: "2026-12-14"
+    actor: "us"
+  family:
+    sources: []
+    date: "2026-12-18"
+    actor: "parliament"
+  apps:
+    sources: ["meet"]
+    timeline: ["puw-wrzesien", "meeting"]
+    actor: "meeting"
+  appo:
+    sources: ["oct"]
+    date: "2026-10-10"
+    actor: "department"
+  appt:
+    sources: []
+    date: "2026-10-26"
+    actor: "us"
+  appn:
+    sources: []
+    date: "2026-11-20"
+    actor: "department"
+  bio:
+    sources: ["petition"]
+    timeline: ["sejm", "filing"]
+    actor: "us"
+  bioW:
+    sources: ["june"]
+    timeline: ["puw-czerwiec", "filing"]
+    actor: "us"
+  bioR:
+    sources: ["reply"]
+    timeline: ["puw-czerwiec", "reply"]
+    actor: "province"
+  digital:
+    sources: ["dig"]
+    timeline: ["cyfryzacja", "submission"]
+    actor: "us"
+  digitalR:
+    sources: ["mc"]
+    timeline: ["cyfryzacja", "ministry"]
+    actor: "digital"
+  udR:
+    sources: ["udsc", "sep"]
+    timeline: ["cyfryzacja", "office"]
+    actor: "office"
+  sys:
+    sources: ["dem"]
+    date: "2026-09-07"
+    actor: "us"
+  syso:
+    sources: ["oct"]
+    date: "2026-10-10"
+    actor: "department"
+  auto:
+    sources: ["june"]
+    timeline: ["puw-czerwiec", "filing"]
+    actor: "us"
+  ai:
+    sources: ["udsc"]
+    timeline: ["cyfryzacja", "office"]
+    actor: "office"
+  autoR:
+    sources: ["reply"]
+    timeline: ["puw-czerwiec", "reply"]
+    actor: "province"
+  rca:
+    sources: []
+    date: "2026-10-05"
+    actor: "us"
+  first:
+    sources: ["june"]
+    timeline: ["puw-czerwiec", "filing"]
+    actor: "us"
+  figures:
+    sources: ["reply", "sep"]
+    timeline: ["puw-czerwiec", "reply"]
+    actor: "province"
+  plan:
+    sources: ["file"]
+    timeline: ["puw-wrzesien", "handover"]
+    actor: "us"
+  refusal:
+    sources: ["denied", "nov"]
+    timeline: ["puw-wrzesien", "reply"]
+    actor: "province"
+  queue:
+    sources: ["meet"]
+    timeline: ["puw-wrzesien", "meeting"]
+    actor: "meeting"
+  order:
+    sources: ["oct"]
+    date: "2026-10-10"
+    actor: "department"
+  child:
+    sources: ["petition"]
+    timeline: ["sejm", "filing"]
+    actor: "us"
+  childR:
+    sources: ["denied", "nov"]
+    timeline: ["puw-wrzesien", "reply"]
+    actor: "province"
+  letters:
+    sources: ["meet"]
+    timeline: ["puw-wrzesien", "meeting"]
+    actor: "province"
+  letterR:
+    sources: ["denied"]
+    timeline: ["puw-wrzesien", "reply"]
+    actor: "province"
+  staff:
+    sources: ["reply"]
+    timeline: ["puw-czerwiec", "reply"]
+    actor: "deputy"
+  fund:
+    sources: ["meet"]
+    timeline: ["puw-wrzesien", "meeting"]
+    actor: "province"
+  fundR:
+    sources: ["denied"]
+    timeline: ["puw-wrzesien", "reply"]
+    actor: "province"
+  pf:
+    sources: ["pfm"]
+    date: "2026-09-21"
+    actor: "forum"
+  exchange:
+    sources: ["nov4"]
+    date: "2026-11-04"
+    actor: "us"
+sources:
+  sejm: "/publikacje/petycja-sejm-legalizacja/"
+  june: "/publikacje/petycja-wojewoda-pomorski/"
+  dig: "/publikacje/wystapienie-cyfryzacja/"
+  dem: "/publikacje/postulaty-protestu-7-wrzesnia-2026/"
+  protest: "/publikacje/protest-7-09-2026-rezultaty/"
+  nov: "/publikacje/odpowiedz-wojewoda-pomorski-30-11-2026/"
+  sep: "/publikacje/odpowiedzi-na-petycje-wrzesien-2026/"
+  comm: "/publikacje/petycja-sejm-komisja-1-12-2026/"
+  meet: "/publikacje/spotkanie-28-09-2026-rezultaty/"
+  oct: "/publikacje/spotkanie-10-10-2026-rezultaty/"
+  nov4: "/publikacje/spotkanie-sterczewski-4-11-2026/"
+  notice: "/publikacje/posiedzenie-zespolu-18-12-2026/"
+  bank: "/publikacje/blokada-konta-bankowego/"
+  eu: "/publikacje/wyrok-tsue-c-254-25/"
+  law: "https://eli.gov.pl/api/acts/DU/2026/1293/text/U/D20261293Lj.pdf#page=55"
+  old: "https://www.gov.pl/web/udsc/zmiany-w-prawie-dotyczacym-cudzoziemcow"
+  visit: "https://mos.cudzoziemcy.gov.pl/baza-pytan-i-odpowiedzi/pytania-podstawowe/pytania-dotyczace-procedur/"
+  travel: "https://eli.gov.pl/api/acts/DU/2025/1079/text/U/D20251079Lj.pdf#page=334"
+  cz: "https://ipc.gov.cz/spravni-rizeni/preklenovaci-stitek/"
+  inpol: "https://www.gov.pl/web/uw-mazowiecki/nowosc---portal-cudzoziemca-inpol"
+  work: "https://www.mos.cudzoziemcy.gov.pl/baza-pytan-i-odpowiedzi/pozostale-zezwolenia-na-pobyt-czasowy/rodzina"
+  mc: "/pliki/odpowiedz-mc-2026-06-29-publiczna.pdf"
+  udsc: "/pliki/odpowiedz-udsc-2026-07-20-publiczna.pdf"
+  reply: "/pliki/odpowiedz-wojewoda-2026-09-24-publiczna.pdf"
+  file: "https://www.gov.pl/attachment/9b5b989d-9e33-4d1e-bfa3-31d5b80fced3"
+  denied: "https://www.gov.pl/attachment/57cdcc04-bf31-493a-a25d-9925dc7d570f"
+  beos: "https://orka.sejm.gov.pl/petycje.nsf/nazwa/X-1098beos/%24file/X-1098beos.pdf#page=7"
+  pfm: "https://forummigracyjne.org/legalizacja-pobytu-jak-uzdrowic-system/"
+  project: "https://www.gov.pl/web/premier/projekt-ustawy-o-zmianie-ustawy-o-cudzoziemcach2"
+  status: "https://www.sejm.gov.pl/Sejm10.nsf/PrzebiegProc.xsp?nr=3485"
+  minute: "https://www.sejm.gov.pl/sejm10.nsf/biuletyn.xsp?documentId=8476950C381C4BEFC1258EC8003F6C28"
+  print: "https://api.sejm.gov.pl/sejm/term10/prints/3485/3485.pdf"
+  reg: "https://www.sejm.gov.pl/sejm10.nsf/agent.xsp?symbol=PETYCJA&NrPetycji=BKSP-153-X-1098%2F26"
+  petition: "https://docs.google.com/document/d/1O8zeiE06pPdtiWbEQZr7_zSW-xCb2Eto/edit"
+  kpa: "https://eli.gov.pl/api/acts/DU/2025/1691/text.pdf"
+  family: "#rodziny"
+  rule: "#ud408"
+  joint: "#sprawy-rodzinne"
+  older: "#stare-wnioski"
+  data: "#jawne-dane"
+  sys: "#system"
+  v: "#wiza-d"
+  b: "#bank"
+  pil: "#odciski"
+  upo: "https://www.gov.pl/web/udsc/mos-qa"
+  proof: "https://eli.gov.pl/api/acts/DU/2025/1079/text/U/D20251079Lj.pdf#page=136"
+  flow: "/publikacje/spotkanie-10-10-2026-rezultaty/"
+family_events: ["familyIntro", "family"]

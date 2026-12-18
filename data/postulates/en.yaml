@@ -1,0 +1,432 @@
+ui:
+  context: "Residence permits in Poland"
+  date: "As of 18 December 2026"
+  topics: "Topics"
+  all: "All topics"
+  choose: "Choose a topic"
+  label: "Link to proposal"
+  copied: "Link copied"
+  question: "What else should change?"
+  invite: "What made it hard to get something done at your office? Has your office found a solution that might work in other regions?"
+  contact: "Tell us which office you dealt with and what happened. Please leave out personal details and do not send scans of documents."
+  telegram: "Follow us on Telegram"
+  intro1: "Some of us are in our second or third year of waiting for a residence decision. In the meantime we have jobs to do, businesses to run and children to raise. Sometimes we need to visit loved ones abroad and get back to Poland."
+  intro2: "These proposals grew out of our own experiences and conversations with staff at public offices. Some require changes to the law. Others are steps the offices can take themselves."
+  czech: "How does it work in Czechia?"
+  czech1: "In certain circumstances, people entitled to stay in Czechia while their applications are pending can get a bridging visa sticker in their passport, called a *překlenovací štítek*. It allows them to leave and return while it is valid."
+  czech2: "The Czech authorities set its validity, usually based on how long they expect the case to take. The 91-day D visa is our proposal for Poland."
+  flowid: "how-the-it-systems-work"
+chapters:
+  terminy:
+    title: "Deadlines and overdue cases"
+    intro: "Another month goes by. We open a letter from the office and find another request for documents instead of a decision."
+    alt: "A woman holding a letter checks a date on a wall calendar."
+    quick: ["Art. 100d", "courts"]
+  oczekiwanie:
+    title: "While we wait"
+    intro: "Our residence card has expired. How can we get back after visiting family abroad? What can we show the bank?"
+    alt: "A hand pauses at the zip of a travel bag with a passport and ticket on top."
+    quick: ["D visa", "banks"]
+  zezwolenia:
+    title: "Simpler permit rules"
+    intro: "The office has already checked our documents once. Which checks does it need to repeat?"
+    alt: "Someone takes documents out of an old blue folder for a new application."
+    quick: ["Reapply", "UD408"]
+  prawa-rodzin:
+    title: "Families of Polish citizens"
+    intro: "If a Polish woman’s husband is waiting for a decision and cannot take up a job, the whole family may have to live on one salary."
+    alt: "Parents and their daughter make biscuits together."
+    quick: ["Children", "work"]
+  cyfryzacja:
+    title: "Applications and digital records"
+    intro: "We submit a form online. Why does it end up in a paper file?"
+    alt: "A case officer looks at the highlighted field on screen and types on the keyboard."
+    quick: ["MOS", "fingerprints"]
+  urzedy:
+    title: "How offices work"
+    intro: "How many people are still waiting? How many cases have been closed? We want to see the figures for every region."
+    alt: "Two staff members sort new applications and older files at a shared desk."
+    quick: ["Data", "letters"]
+items:
+  art-100d:
+    title: "Bring back enforceable deadlines"
+    short: "We call for Article 100d to be repealed and effective protection against inaction and excessive delays to be restored."
+    life: "We have proof that we applied. Months later we still have no idea when the office will start work on our case."
+    body: |-
+      Until 4 March 2027, Article 100d of the Act on Assistance to Ukrainian Citizens stops the clock on the cases it covers before regional governors (voivodes). It also limits the remedies available for inaction and excessive delays. It applies to people of other nationalities too.
+
+      When an office misses a deadline, it should explain why and give a new date. If a transition period is needed, we want a public plan for clearing the backlog, with quarterly targets.
+
+      Law checked on 18 December 2026.
+  stare-wnioski:
+    title: "Applications filed before 27 April 2026"
+    short: "After the required checks, a voivode could grant temporary residence for two years, or three if the purpose of the stay justifies it."
+    life: "Some people who applied before 27 April 2026 are still waiting. Documents go out of date and some of us change jobs."
+    body: |-
+      We suggest a separate way to close these cases. Poland used a similar approach in 2022 for some overdue temporary residence and work permits.
+
+      - The voivode would check lawful stay on the filing date, formal requirements and security concerns.
+      - **Within 60 days of receiving the decision**, the employer would confirm the terms of employment. In other cases the permit holder would confirm that the purpose of the stay still applies.
+      - The voivode could later check compliance and revoke the permit if the conditions were not met.
+  pobyt-staly:
+    title: "Permanent residence and EU long-term resident status"
+    short: "Once applicants meet the conditions and security checks are complete, these cases should have priority and a binding deadline."
+    life: "After years of living in Poland, we apply for permanent residence. We may spend years waiting again."
+    body: "Applicants should be able to enforce the deadline. We also want to establish whether Polish and EU law allow these cases to be approved by default if the office does not act in time."
+  skarga:
+    title: "What happens after a court complaint?"
+    short: "The office should keep a working copy of the file and continue every step that does not require the original."
+    life: "We complain about inaction and learn that the office is waiting for the regional administrative court to return the file."
+    body: "The copy should be complete. If a step requires the original, the office should explain why and check whether it can get the necessary copy from the court. We also asked the Pomeranian office to revise its notice on this issue."
+  wiza-d:
+    title: "A D visa to return to Poland"
+    short: "Everyone lawfully awaiting a temporary residence decision should be able to apply in Poland, before leaving, for a 91-day national D visa for a fee."
+    life: "When someone close to us falls ill, we want to visit. A certificate confirming that we applied is not enough on its own to re-enter Poland."
+    body: |-
+      The voivode handling the case would issue the visa after the required checks, using the application certificate and documents already on file.
+
+      This would also cover pending cases, regardless of nationality, marital status or the grounds for applying.
+
+      Entry rules checked on 18 December 2026.
+  dokument-podrozy:
+    title: "A Polish travel document for foreign nationals"
+    short: "People awaiting temporary residence could apply for a Polish travel document if they meet the other conditions in Article 252a."
+    life: "A passport expires while the application is pending. Getting a new one in the country of origin is not always possible."
+    body: |-
+      Article 252a of the Act on Foreigners applies to nationals of certain countries. One condition is that they already hold one of the permits or other forms of status listed in the Act.
+
+      We want to extend it to people still applying for temporary residence. They would separately need grounds to re-enter Poland.
+
+      Law checked on 18 December 2026.
+  bank:
+    title: "How can we prove lawful stay to a bank or public office?"
+    short: "Banks and public offices should accept a passport stamp, a certificate from MOS or an official check of residence status."
+    life: "We applied on time and are staying lawfully. The bank wants a new card that the office has yet to issue."
+    body: |-
+      The rule should cover all institutions required by law to check residence status. They should be able to confirm lawful stay without seeing the entire case file.
+
+      After submitting an application in MOS, you can download a receipt (UPO). It confirms delivery. We want banks to accept the separate certificate available after a member of staff checks and validates the application. This certificate replaces the passport stamp.
+
+      As of 18 December 2026.
+  kolejny-wniosek:
+    title: "Another application, the same documents"
+    short: "A simpler process should be enough for a further temporary residence permit if nothing significant has changed and the office can verify this."
+    life: "We have worked for the same company, lived at the same address and paid contributions for years. We have to document it all again."
+    body: "The office could check its own files and the registers available to it. This should also cover people continuing to run a genuine, stable, verifiable sole proprietorship lawfully, including those working under business-to-business contracts."
+  ud408:
+    title: "Who should qualify for the 60-day procedure?"
+    short: "We want repeat applicants who previously obtained a temporary residence permit and have maintained uninterrupted lawful stay to qualify, even if the purpose of their stay has changed."
+    life: "After graduating in Poland, we start working here. The reason for staying has changed, but the office has already checked our circumstances."
+    body: |-
+      #### What does the government bill say?
+
+      **As of 18 December 2026, the procedure in bill UD408 is not in force.** It would cover certain temporary residence cases. The applicant’s country of citizenship would have to be on the list of eligible countries on the filing date and throughout the 60 days.
+
+      Under the bill, an application meeting the conditions would be granted in full if the voivode issued neither a decision nor an order ending the proceedings within 60 days. Time would run from filing. If the office requested a correction of formal defects within those 60 days, time would run from the day the defects were corrected.
+
+      **Approval by default does not mean the card would be ready to collect on day 60.** Before issuing it, the office would have to make all the required entries in the file, including those on security checks and compliance with identification requirements (Articles 112f and 240a).
+
+      #### What would the voivode have to do?
+
+      - **Within 14 days of filing**, send a summons to appear in person. The appointment itself could be later.
+      - **Within 30 days of filing**, request security information from the competent services. If the application lacked the data necessary for this request, the 30 days would start when those data were supplied.
+
+      For a child **under 13 on the filing date**, the voivode would not make this request. The exception concerns only this step (Article 1, point 3(b) of the bill).
+
+      #### What does Tu Żyjemy propose?
+
+      For repeat applicants, eligibility should depend on their history of lawful stay, individual circumstances and risk, regardless of nationality or permit category. A graduate moving from study to work could qualify too. We propose additional rules for families of Polish citizens.
+
+      We would keep both deadlines for the office and all mandatory security checks.
+
+      #### How should applicants be protected?
+
+      People need an effective right to appeal an adverse decision and safeguards for permits already granted.
+
+      If the government keeps a list of countries, we want it to justify the criteria, assess the impact on other queues and give offices additional staff and funding.
+  rodziny:
+    title: "Approval by default for families too"
+    short: "The 60-day procedure should cover every family member of a Polish citizen, including children. For pending cases, time would run from the date the changes took effect."
+    life: "A family that applied for a child a year ago may wait longer than one applying after the law changes."
+    body: |-
+      #### A spouse’s first application
+
+      Once the marriage has been verified, spouses of Polish citizens should qualify for approval by default on their first temporary residence application, regardless of their own nationality.
+
+      #### Families already waiting
+
+      The procedure is not in force. Under Article 2 of bill UD408, the previous rules would still apply to cases opened before the new law took effect and still without a final decision on that date.
+
+      We propose changing this provision. Families would not have to reapply. For family members, including children, the 60 days would start **on the day the new rules took effect**.
+
+      For a child under 13 on the filing date, the bill would waive the request to the security services. Our proposal covers children of all ages.
+
+      Bill status checked on 18 December 2026.
+  praca:
+    title: "The right to work from the wedding day"
+    short: "Spouses of Polish citizens should be free to work from the date of marriage, regardless of their grounds for entry and stay."
+    life: "An employer wants us to start next week. We are still waiting for a residence permit."
+    body: |-
+      A person granted temporary residence as the spouse of a Polish citizen may work without a work permit. Marriage and a first application alone are not always enough. We want the right to work to start on the wedding day even if no other entitlement applies.
+
+      As of 18 December 2026.
+  firma:
+    title: "Running a business and getting help to find work"
+    short: "Spouses of Polish citizens should be able to register as sole traders and use local employment office services (PUP)."
+    life: "After moving to Poland, one of us wants to open a hair salon. The other is looking for a course to change careers."
+    body: |-
+      **Self-employment.** We need consistent rules allowing a spouse to register a business and work on their own account.
+
+      **Employment services.** While awaiting a decision, a spouse should have access to help with finding work, retraining and developing skills.
+  wsparcie:
+    title: "Equal social rights for families"
+    short: "The same criteria should apply to a family whichever spouse makes the application."
+    life: "Should a family lose access to support simply because the other spouse signed the form?"
+    body: "The office should take account of marriage to a Polish citizen regardless of whether the spouse has a residence card or a visa."
+  dokumenty:
+    title: "Which documents should I prepare?"
+    short: "Before applying, everyone should have access to a checklist tailored to their circumstances."
+    life: "Two people apply for temporary residence and work permits. One has been with the same company for years. The other has just changed employers. Do they need the same documents?"
+    body: |-
+      At Tu Żyjemy we are developing an app that uses answers to a few questions to explain which documents to gather and how to prepare them.
+
+      The Foreigners Department of the Pomeranian Voivodeship Office (WSC PUW) provides information to help us. The app is still in development.
+  odciski:
+    title: "Fingerprints without waiting for a summons"
+    short: "Applicants could book their appointment when filing. The office could begin reviewing the case earlier if it can verify identity and the relevant facts."
+    life: "We send our application and then wait for a letter telling us when to come in."
+    body: |-
+      **Booking.** We want to book without a separate summons and be able to give fingerprints at a regional branch closer to home.
+
+      **Review.** Documents and registers could be enough to start and continue processing temporary and permanent residence applications before the visit. Fingerprints would still be required before the card is personalised or issued.
+  gminy:
+    title: "Help at the municipal office"
+    short: "Selected municipalities could pilot document checks, help with applications and fingerprint collection."
+    life: "Even a short visit to the regional office can mean taking a day off and travelling for hours."
+    body: "We also want to explore how municipalities could help people set up and verify a trusted profile (profil zaufany) when getting a PESEL number or registering an address. This pilot is separate from visits to branches of the voivode’s office."
+  system:
+    title: "One case in one system"
+    short: "Offices throughout Poland should use one system from application to decision. An expanded MOS could serve this purpose."
+    life: "After submitting a form through the Case Management Module (MOS), we want to know whether the officer has it and what is missing."
+    body: |-
+      #### What happens in Pomerania?
+
+      Staff explained in October 2026 that an application goes electronically from **MOS** to **EZD**, where the office manages correspondence and stores documents. The same application is printed to create a paper file.
+
+      Officers handle cases in the regional **Cudzoziemcy** system. The case number links it to EZD and the nationwide **POBYT** system, which records information including the grounds for stay. The extent of automatic data sharing still needs clarification.
+
+      At Tu Żyjemy we drew a working diagram of this process after the meeting on 10 October.
+
+      @flow
+
+      In Mazovia, applicants can check progress on the **inPOL** portal. We checked this on 18 December 2026.
+
+      #### How could MOS work?
+
+      Officers would see the full file, case history and register data in one place. Registers could be updated without retyping information. Applicants could see what has happened, what comes next and which documents to provide.
+  formularz:
+    title: "Fewer mistakes on the MOS form"
+    short: "MOS should check payment and technical photo requirements while the applicant fills out the form."
+    life: "The best time to learn a photo has the wrong format is while you can still replace it."
+    body: "We also need clearer field descriptions, corrected translations, better organised menus and alternative ways to sign in."
+  rejestry:
+    title: "Using registers and helping officers check documents"
+    short: "Before asking for a certificate, the office should check the data it can access. The system could flag gaps and corrections in ZUS RCA reports."
+    life: "We are collecting another contribution statement. A public register may already have the information."
+    body: |-
+      Where the office has legal and technical access to ZUS, tax, CEIDG or KRS records, it should use it. Otherwise we need to identify the legal or technical changes required.
+
+      #### An example using ZUS RCA reports
+
+      These are sample figures. The system could sort reports by period and link each entry to its source.
+
+      - **March.** A report is missing. A missing file alone does not establish that someone had no income or insurance.
+      - **June.** The contribution base was PLN 6,500 in the original report and PLN 7,200 after correction. The officer could open both versions.
+
+      We should examine where automation and AI can safely help and what legal requirements apply. The officer assesses the evidence. The office remains responsible for the decision.
+  jawne-dane:
+    title: "Public data and measurable results"
+    short: "Each office should publish a backlog plan with quarterly targets and report monthly how many people have waited over one, two or three years."
+    life: "An office issued thousands of decisions. Is the queue shorter? It is hard to tell without figures on new and pending applications."
+    body: |-
+      #### How should we measure the wait?
+
+      For us, waiting starts when the application reaches the office. Offices should measure the full wait separately from the time since the statutory clock started. We want to know when half the cases are closed and how long the slowest 10% take.
+
+      - **Monthly** — new applications, outcomes, and the number and age of pending cases. Separate figures for registration, summons, checks, issuing and delivering decisions and getting cards ready for collection.
+      - **Quarterly** — progress against targets, staffing and corrective action. For each missed target, give the reason, the department responsible and a new deadline.
+
+      Report separately for temporary residence, permanent residence and EU long-term resident status. In Pomerania we requested comparable figures from January 2020 and an assessment of how MOS changed the work.
+  kolejka:
+    title: "The oldest cases and new applications"
+    short: "Set time aside for the backlog, start work on new cases at registration and close cases ready for a decision."
+    life: "By the time a letter asks us for one missing document, several others may have expired."
+    body: |-
+      **Backlog.** Set separate completion dates for cases over three, two and one year old. To reduce the queue, offices must close more cases than they receive each quarter.
+
+      **New applications.** Take every possible step immediately, flag missing items and give a realistic decision date once they arrive. Close ready cases in both groups.
+
+      The system should alert managers after 30, 60 or 90 days without action, so they can identify the reason and decide the next step.
+  sprawy-rodzinne:
+    title: "Cases within one family"
+    short: "Offices should link children’s cases with those of parents and guardians. After each decision, check whether the others can be completed."
+    life: "The parents have permits. The child’s case is still waiting for news of the parents’ decisions."
+    body: |-
+      Our petition to the Sejm proposed simpler handling of cases involving minors whose parents or guardians live lawfully in Poland. Families should not have to resubmit documents already on file without good reason.
+
+      We also want offices to flag links and exchange information between spouses’ or long-term partners’ cases where one outcome affects another. This applies regardless of nationality.
+
+      A ready decision should not be delayed to issue every family decision on the same day. We want to know how many cases remain open over 30 days after the decision that removed the last obstacle.
+  pisma:
+    title: "Certificates and letters on time"
+    short: "Offices should track deadlines for issuing certificates and forwarding formal reminders (ponaglenia) and publish quarterly results."
+    life: "The bank’s deadline passes while we wait for a certificate confirming that our case is pending."
+    body: |-
+      Under Article 219 of the Code of Administrative Procedure (KPA), a refusal to issue a certificate takes the form of an order that can be challenged.
+
+      We want offices to register reminders and forward them to the competent authority on time when required. If the office considers a reminder inadmissible, it should explain what it did with the letter and why.
+
+      Law as of 18 December 2026.
+  kadry:
+    title: "More case officers and an account of spending"
+    short: "Offices with the longest waits need more case officers. They should show how extra posts and spending affect waiting times."
+    life: "The office sets up a helpline and buys software. Do staff have more time to review applications?"
+    body: |-
+      **Staffing.** We asked the Pomeranian voivode for more officers and a review of whether salaries attract and retain experienced staff. We want to compare posts, vacancies, responsibilities and workloads since 2020.
+
+      **Funding.** Compare spending under the Asylum, Migration and Integration Fund (FAMI) with goals and results. How many people were hired? Which manual tasks disappeared? Did waits for appointments, decisions or cards fall?
+
+      We want to see whether staff working on CUKR cards could temporarily help with other cases, subject to FAMI funding conditions.
+  grupa:
+    title: "An open national working group"
+    short: "We propose a nationwide group with a public work plan, materials and records of discussions and outcomes."
+    life: "A solution that worked in one region could help people elsewhere."
+    body: |-
+      We want residents, civic organisations, lawyers, employers and officials to share their experience. Everyone should be able to see the aims, stages, views, outcomes and non-confidential materials.
+
+      After each agreement, it should be clear who will carry it out and what has been done.
+actors:
+  us: "Tu Żyjemy"
+  parliament: "Polish Sejm"
+  experts: "Bureau of Research and Regulatory Impact Assessment of the Chancellery of the Sejm"
+  office: "Office for Foreigners"
+  author: "Author of an individual petition"
+  ministry: "Ministry of the Interior and Administration"
+  department: "Tu Żyjemy and WSC PUW"
+  province: "Pomeranian Voivodeship Office"
+  cabinet: "Council of Ministers"
+  meeting: "Tu Żyjemy and the Pomeranian Voivodeship Office"
+  digital: "Ministry of Digital Affairs"
+  deputy: "Deputy Voivode of Pomerania"
+  forum: "Polish Migration Forum Foundation"
+  materials: "Materials for the meeting at MSWiA"
+events:
+  sr: "The Sejm referred petition BKSP-153-X-1098/26 to the Petitions Committee."
+  op: "The expert reviewing our petition recommended assessing the impact and consulting the authorities handling these cases."
+  bankS: "In point 6 of our petition to the Sejm we asked institutions to accept a passport stamp, a MOS certificate or an official status check."
+  bankD: "We asked the Minister of Digital Affairs and the head of the Office for Foreigners (UdSC) to let authorised institutions check current residence status."
+  bankR: "The office said the different grounds for stay and data security requirements needed further analysis. It gave no implementation date."
+  visa: "We presented our proposal for a 91-day national D visa at a meeting of the Parliamentary Group on Migration Policy."
+  pass: "The meeting materials proposed extending Article 252a to people awaiting a temporary residence permit."
+  deadline: "In the national demands of the Gdańsk protest, we called on the government and Sejm to repeal Article 100d and restore protection against inaction."
+  resident: "In point 13 we called for binding deadlines and priority after checks for permanent residence and EU long-term resident cases."
+  ks: "In an individual petition to MSWiA, the author proposed a special process for overdue temporary residence cases and two-year permits."
+  ksmeet: "We presented the two-year option for pre-MOS cases to MP Franciszek Sterczewski and civic organisations."
+  ksreply: "In its reply to the individual petition the ministry left open the possibility of considering the idea in future. It announced no plans to introduce it."
+  ksnew: "We drafted an expanded version. The voivode could grant three years where the purpose of stay justified it."
+  court: "The department director said staff used to keep copies of files but the office stopped because of the workload."
+  courtR: "In point 9 of its reply, the office stood by its notice about resuming work after files return from court."
+  repeat: "In Gdańsk we repeated our call for simpler rules where circumstances are unchanged, including for sole traders."
+  udpost: "We proposed basing eligibility on residence history and individual circumstances regardless of nationality."
+  bill: "Government bill UD408 reached the Sejm. Its 60-day procedure would cover nationals of selected countries."
+  asw: "The Sejm referred paper 3485 to the Administration and Internal Affairs Committee for its first reading."
+  changes: "We drafted a proposal to include previous temporary permit holders with continuous lawful stay, even if their purpose of stay changed."
+  familyIntro: "We announced a meeting on families of Polish citizens. We had asked the group’s chair, MP Franciszek Sterczewski, to organise it."
+  family: "We presented six proposals on residence, work and family rights at a meeting of the Parliamentary Group on Migration Policy."
+  apps: "We presented the app idea. The office appointed a contact for our team."
+  appo: "We discussed whether complete applications prepared with the app could go straight to substantive review."
+  appt: "We sent the department a working list of questions about documents for temporary residence and work permits."
+  appn: "We discussed requirements for different employment situations. The answers inform the checklist we are preparing."
+  bio: "In points 1 and 2 of our petition to the Sejm we proposed changing the role of fingerprints and letting applicants book appointments at filing."
+  bioW: "We asked the Pomeranian voivode to explore earlier booking in our petition."
+  bioR: "The office said it could not offer earlier booking with current staffing."
+  digital: "We sent the Minister of Digital Affairs and the head of UdSC four proposals on data exchange, register checks, document analysis and residence status checks."
+  digitalR: "The ministry explained its role in connecting MOS to electronic identification services. MSWiA and UdSC are responsible for digitising proceedings."
+  udR: "The office backed data sharing and automation. It cited legal, financial and organisational constraints and gave no timetable."
+  sys: "Point 15 of our protest demands described how to connect MOS with EZD, POBYT and regional systems."
+  syso: "We traced an application through the systems and paper file. We drew two diagrams after the meeting."
+  auto: "We asked the Pomeranian voivode to review requests for documents available in registers and issue guidance on Article 220 KPA."
+  ai: "The office saw potential for tools to assist officers and stressed that the authority must assess each case."
+  autoR: "The office said its systems did not give staff access to ZUS or tax records."
+  rca: "We prepared an example of a ZUS RCA comparison for an officer. It is a proposed MOS feature."
+  first: "Our first petition to the Pomeranian voivode requested figures by stage, an assessment of staff shortages and the results of FAMI spending."
+  figures: "The office identified formal checks and substantive review as sources of delays. It did not say how long they took."
+  plan: "We requested a public plan with quarterly targets and monthly results from the Pomeranian voivode, an action schedule and a meeting within 30 days of the reply."
+  refusal: "The office refused to present a public backlog plan or publish the requested figures. It provided no schedule and planned no separate meeting on the reply."
+  queue: "We discussed the order of review. Staff explained how the shared queue works."
+  order: "We learned what happens after applicants supply missing documents and when a case joins the queue for substantive review."
+  child: "Point 5 of our petition to the Sejm proposed linking children’s cases with those of parents or guardians."
+  childR: "The office confirmed it can flag related cases and share information on their completion. It declined to publish figures on delays in these cases."
+  letters: "At our meeting the office announced plans to reinforce the team issuing certificates."
+  letterR: "In point 10 of its reply the office declined to publish quarterly figures on timely handling of correspondence."
+  staff: "The reply reported 124.5 full-time equivalent posts filled across the department, with no vacancies. Too few posts were identified as the main cause of delays."
+  fund: "The office said extra FAMI posts were intended primarily to process CUKR card applications."
+  fundR: "The office referred us to its September reply and said details of the FAMI project could be requested under public information rules."
+  pf: "The foundation published joint recommendations on residence permits. We helped prepare them with civic organisations and experts."
+  exchange: "We discussed with MP Franciszek Sterczewski and civic organisations how other regions could draw on the experience of Lesser Poland and Lower Silesia."
+scope:
+  skarga: "Point 9 of the September petition to the Pomeranian voivode."
+  bank: "Two letters in June. The committee considered the Sejm petition. Both authorities replied to the digital services submission."
+  kolejny-wniosek: "Points 3 and 4 of the Sejm petition · BKSP-153-X-1098/26"
+  rodziny: "One timeline for the six proposals grouped under four headings in this chapter."
+  jawne-dane: "Two petitions to the Pomeranian voivode. The September reply concerns the first and the November reply the second."
+  sprawy-rodzinne: "Children’s cases in the Sejm petition and family coordination in point 8 of the petition to the voivode."
+  grupa: "Our work with other organisations so far. The nationwide group remains a proposal."
+sources:
+  sejm: "Petition to the Sejm"
+  june: "Petition to the voivode"
+  dig: "Digital services submission"
+  dem: "Protest demands"
+  protest: "Protest report"
+  nov: "What the reply says"
+  sep: "Three replies explained"
+  comm: "Committee report"
+  meet: "Meeting report"
+  oct: "Report and workflow diagrams"
+  nov4: "Meeting report"
+  notice: "Meeting announcement"
+  bank: "When a bank blocked access to an account"
+  eu: "What did the CJEU rule in C-254/25?"
+  law: "Article 100d of the Act on Assistance to Ukrainian Citizens"
+  old: "The 2022 approach"
+  visit: "Re-entry rules for Poland"
+  travel: "Article 252a of the Act on Foreigners"
+  cz: "Czech Interior Ministry guidance"
+  inpol: "Mazovia’s inPOL portal"
+  work: "Current employment rules"
+  mc: "Ministry letter"
+  udsc: "UdSC letter"
+  reply: "Deputy voivode’s letter"
+  file: "Petition of 7 September"
+  denied: "The office’s reply"
+  beos: "Legal opinion, p. 7"
+  pfm: "Joint recommendations"
+  project: "Government overview"
+  status: "Progress in the Sejm"
+  minute: "Meeting transcript"
+  print: "Sejm paper 3485"
+  reg: "Petition record"
+  petition: "Petition text"
+  kpa: "Articles 37, 217, 219 and 220 KPA"
+  family: "Approval by default for families"
+  rule: "Who should qualify for the 60-day procedure?"
+  joint: "Linking family cases"
+  older: "A separate process for overdue applications"
+  data: "Public data and measurable results"
+  sys: "One case in one system"
+  v: "A D visa for return"
+  b: "Proving residence to a bank"
+  pil: "Earlier appointments"
+  upo: "MOS certificate and receipt"
+  proof: "Article 108 of the Act on Foreigners"
+  flow: "See how documents move through the office"

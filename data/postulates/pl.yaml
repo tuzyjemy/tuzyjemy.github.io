@@ -1,0 +1,432 @@
+ui:
+  context: "Legalizacja pobytu w Polsce"
+  date: "Stan na 18 grudnia 2026 r."
+  topics: "Tematy"
+  all: "Wszystkie tematy"
+  choose: "Wybierz temat"
+  label: "Link do postulatu"
+  copied: "Link skopiowany"
+  question: "Co jeszcze powinniśmy zmienić?"
+  invite: "Co utrudnia Ci załatwienie sprawy? A może Twój urząd znalazł rozwiązanie, które warto wprowadzić w innych województwach?"
+  contact: "Napisz, o jaki urząd chodzi i co się wydarzyło. Prosimy, nie przesyłaj danych osobowych ani skanów dokumentów."
+  telegram: "Obserwuj nas na Telegramie"
+  intro1: "Na decyzję w sprawie pobytu niektórzy z nas czekają już drugi albo trzeci rok. W tym czasie trzeba pracować, prowadzić firmę, wychowywać dzieci, czasem wyjechać do bliskich i wrócić do Polski."
+  intro2: "Z własnych doświadczeń i rozmów z pracownikami urzędów powstały propozycje, które przedstawiamy poniżej. Część wymaga zmiany prawa. Inne można wprowadzić w samych urzędach."
+  czech: "Jak rozwiązano to w Czechach?"
+  czech1: "W Czechach osoby, które w określonych przypadkach zachowują prawo pobytu podczas rozpatrywania wniosku, mogą otrzymać naklejkę wizową do paszportu — *překlenovací štítek*. Dopóki jest ważna, można wyjechać i wrócić do Czech."
+  czech2: "Termin ustala czeski urząd, zwykle na przewidywany czas postępowania. Wiza D na 91 dni to nasza propozycja dla Polski."
+  flowid: "jak-działają-systemy-informatyczne"
+chapters:
+  terminy:
+    title: "Terminy i zaległe sprawy"
+    intro: "Mija kolejny miesiąc. Otwieramy list z urzędu i znów znajdujemy w nim wezwanie zamiast decyzji."
+    alt: "Kobieta z listem w dłoni sprawdza datę w kalendarzu."
+    quick: ["Art. 100d", "skargi"]
+  oczekiwanie:
+    title: "Życie w czasie oczekiwania"
+    intro: "Karta pobytu straciła ważność. Jak wrócić z wyjazdu do bliskich i co pokazać w banku?"
+    alt: "Ręka na suwaku otwartej torby z paszportem i biletem."
+    quick: ["Wiza D", "bank"]
+  zezwolenia:
+    title: "Prostsze zasady uzyskania zezwolenia"
+    intro: "Skoro urząd już raz sprawdził nasze dokumenty, co musi sprawdzić ponownie?"
+    alt: "Dłonie wyjmują spięte dokumenty ze starej niebieskiej teczki."
+    quick: ["Wniosek", "UD408"]
+  prawa-rodzin:
+    title: "Prawa rodzin obywateli polskich"
+    intro: "Gdy mąż obywatelki Polski czeka na decyzję i nie może podjąć pracy, cała rodzina może być zmuszona do życia z jednej pensji."
+    alt: "Rodzice i córka wspólnie przygotowują ciasteczka."
+    quick: ["Dzieci", "praca"]
+  cyfryzacja:
+    title: "Wniosek, dokumenty i cyfryzacja"
+    intro: "Wysyłamy formularz przez internet. Dlaczego potem ten sam wniosek trafia do papierowej teczki?"
+    alt: "Inspektorka patrzy na zaznaczone pole formularza i wpisuje dane na klawiaturze."
+    quick: ["MOS", "odciski"]
+  urzedy:
+    title: "Organizacja pracy urzędów"
+    intro: "Ile osób wciąż czeka na decyzję? Ile spraw udało się zakończyć? Chcemy móc to sprawdzić w każdym województwie."
+    alt: "Dwoje pracowników rozdziela nowe wnioski i starsze teczki na wspólnym biurku."
+    quick: ["Dane", "pisma"]
+items:
+  art-100d:
+    title: "Przywrócenie obowiązku dotrzymywania terminów"
+    short: "Postulujemy uchylenie art. 100d i przywrócenie skutecznej ochrony przed bezczynnością i przewlekłością postępowań."
+    life: "Mamy potwierdzenie złożenia wniosku, ale od wielu miesięcy nie wiemy, kiedy urząd zajmie się naszą sprawą."
+    body: |-
+      Art. 100d ustawy o pomocy obywatelom Ukrainy wstrzymuje do 4 marca 2027 r. bieg terminów w objętych nim postępowaniach przed wojewodami. Ogranicza też możliwość dochodzenia praw w związku z bezczynnością i przewlekłością. Dotyczy również osób bez ukraińskiego obywatelstwa.
+
+      Gdy urząd nie dotrzymuje terminu, powinien wyjaśnić przyczynę opóźnienia i podać nowy termin załatwienia sprawy. Jeśli potrzebny jest okres przejściowy, oczekujemy publicznego planu likwidacji zaległości z celami na każdy kwartał.
+
+      Stan prawny sprawdziliśmy 18 grudnia 2026 r.
+  stare-wnioski:
+    title: "Wnioski sprzed 27 kwietnia 2026 r."
+    short: "Po wymaganych kontrolach wojewoda mógłby udzielić zezwolenia na pobyt czasowy na dwa lata lub na trzy, jeśli uzasadnia to cel pobytu."
+    life: "Część osób, które złożyły wnioski przed 27 kwietnia 2026 r., wciąż czeka na decyzję. W tym czasie dokumenty tracą aktualność, a niektórzy z nas zmieniają pracę."
+    body: |-
+      Proponujemy odrębny tryb zakończenia tych spraw. Podobne rozwiązanie Polska zastosowała w 2022 r. w części zaległych spraw o pobyt czasowy i pracę.
+
+      - Wojewoda sprawdzałby legalność pobytu w dniu złożenia wniosku, wymogi formalne i kwestie bezpieczeństwa.
+      - W ciągu **60 dni od doręczenia decyzji** pracodawca potwierdzałby warunki zatrudnienia. W pozostałych przypadkach osoba, która uzyskała zezwolenie, potwierdzałaby aktualność celu pobytu.
+      - Wojewoda mógłby później skontrolować spełnienie warunków i cofnąć zezwolenie, jeśli nie zostały spełnione.
+  pobyt-staly:
+    title: "Pobyt stały i pobyt rezydenta długoterminowego UE"
+    short: "Po spełnieniu warunków i zakończeniu kontroli bezpieczeństwa takie sprawy powinny mieć pierwszeństwo i wiążący termin."
+    life: "Po wielu latach życia w Polsce składamy wniosek o pobyt stały. Na decyzję znów możemy czekać latami."
+    body: "Termin powinien być taki, żeby można było skutecznie dochodzić jego dotrzymania. Osobno proponujemy sprawdzić, czy prawo polskie i unijne pozwala na milczące zakończenie takich postępowań."
+  skarga:
+    title: "Co ze sprawą po złożeniu skargi do sądu?"
+    short: "Urząd powinien zachować roboczą kopię akt i kontynuować wszystkie czynności, do których nie potrzebuje oryginałów."
+    life: "Składamy skargę na bezczynność. Teraz dowiadujemy się, że urząd czeka na zwrot akt z wojewódzkiego sądu administracyjnego."
+    body: "Chcemy, by w urzędzie zostawała pełna kopia robocza akt. Jeżeli konkretna czynność wymaga oryginału, urząd powinien wyjaśnić przyczynę i sprawdzić możliwość uzyskania potrzebnej kopii z sądu. Prosiliśmy też o zmianę komunikatu pomorskiego urzędu w tej sprawie."
+  wiza-d:
+    title: "Wiza D na powrót do Polski"
+    short: "Każdy, kto legalnie czeka na decyzję w sprawie pobytu czasowego, powinien móc przed wyjazdem wystąpić w Polsce o odpłatną wizę krajową typu D na 91 dni."
+    life: "Kiedy ktoś z bliskich choruje, chcemy móc go odwiedzić. Samo zaświadczenie o złożeniu wniosku nie wystarczy do ponownego wjazdu do Polski."
+    body: |-
+      Wojewoda prowadzący sprawę wydawałby wizę po wymaganych sprawdzeniach, na podstawie zaświadczenia o złożeniu wniosku i dokumentów z akt sprawy.
+
+      Rozwiązanie objęłoby również sprawy już w toku, niezależnie od obywatelstwa, stanu cywilnego i podstawy wniosku.
+
+      Zasady wjazdu sprawdziliśmy 18 grudnia 2026 r.
+  dokument-podrozy:
+    title: "Polski dokument podróży dla cudzoziemca"
+    short: "Osoby oczekujące na pobyt czasowy mogłyby wystąpić o polski dokument podróży, jeśli spełniają pozostałe warunki z art. 252a."
+    life: "W trakcie postępowania kończy się ważność paszportu. Nie każdy może wyrobić nowy w swoim kraju."
+    body: |-
+      Art. 252a ustawy o cudzoziemcach dotyczy obywateli określonych państw. Wśród warunków jest uzyskanie jednego z wymienionych w ustawie zezwoleń lub innego wskazanego w niej statusu.
+
+      Proponujemy rozszerzyć ten przepis na osoby, które dopiero ubiegają się o pobyt czasowy. Osobną kwestią pozostaje podstawa ponownego wjazdu do Polski.
+
+      Stan prawny sprawdziliśmy 18 grudnia 2026 r.
+  bank:
+    title: "Jak potwierdzić legalny pobyt w banku lub urzędzie?"
+    short: "Banki i urzędy powinny uznawać stempel w paszporcie, zaświadczenie z MOS lub wynik urzędowej weryfikacji legalności pobytu."
+    life: "Wniosek złożony w terminie, pobyt legalny. Bank żąda nowej karty, której urząd jeszcze nie wydał."
+    body: |-
+      Ta zasada powinna obowiązywać wszystkie instytucje, które mają ustawowy obowiązek sprawdzać status pobytowy. Uprawniona instytucja powinna móc potwierdzić, czy pobyt jest nadal legalny, bez dostępu do całych akt.
+
+      Po wysłaniu wniosku przez MOS można pobrać UPO. Potwierdza ono, że wniosek wpłynął do urzędu. Nam chodzi o zaświadczenie, które można pobrać po sprawdzeniu i zatwierdzeniu wniosku przez pracownika urzędu. Zastępuje ono stempel w paszporcie.
+
+      Stan na 18 grudnia 2026 r.
+  kolejny-wniosek:
+    title: "Kolejny wniosek, te same dokumenty"
+    short: "Przy kolejnym zezwoleniu na pobyt czasowy wystarczyłaby uproszczona procedura, jeśli sytuacja nie zmieniła się istotnie i urząd może to sprawdzić."
+    life: "Od lat pracujemy w tej samej firmie, mieszkamy pod tym samym adresem i płacimy składki. Znów trzeba udokumentować te same okoliczności."
+    body: "Urząd mógłby sprawdzić informacje w dostępnych rejestrach i we własnych aktach. Uproszczenia powinny też objąć osoby, które nadal legalnie prowadzą rzeczywistą, stabilną i możliwą do zweryfikowania jednoosobową działalność gospodarczą, w tym pracujące w modelu B2B."
+  ud408:
+    title: "Kogo powinna objąć procedura 60-dniowa?"
+    short: "Przy kolejnym wniosku proponujemy objąć procedurą osoby, które uzyskały już zezwolenie na pobyt czasowy i zachowały ciągłość legalnego pobytu, także po zmianie celu pobytu."
+    life: "Po studiach w Polsce podejmujemy tu pracę. Cel pobytu się zmienił, ale urząd już wcześniej sprawdzał naszą sytuację."
+    body: |-
+      #### Co przewiduje projekt rządowy?
+
+      **Na 18 grudnia 2026 r. procedura z projektu UD408 jeszcze nie obowiązuje.** Miałaby ona zastosowanie w określonych sprawach o pobyt czasowy. Kraj obywatelstwa wnioskodawcy musiałby być na liście państw objętych procedurą w dniu złożenia wniosku i przez cały okres 60 dni.
+
+      Zgodnie z projektem wniosek zostałby rozpatrzony pozytywnie, gdyby spełnione były warunki tej procedury, a wojewoda w ciągu 60 dni nie wydał decyzji ani postanowienia kończącego postępowanie. Termin biegłby od złożenia wniosku. Gdyby przed upływem tych 60 dni urząd wezwał do usunięcia braków formalnych, termin liczyłby się od ich usunięcia.
+
+      **Milczące zakończenie postępowania nie oznacza, że po 60 dniach można już odebrać kartę pobytu.** Zgodnie z projektem urząd wydałby kartę dopiero po odnotowaniu w aktach m.in. wyników niezbędnych sprawdzeń i dopełnienia obowiązków związanych z potwierdzeniem tożsamości (art. 112f i 240a).
+
+      #### Co w tym czasie miałby zrobić wojewoda?
+
+      - **W ciągu 14 dni od złożenia wniosku** wezwać wnioskodawcę do osobistego stawiennictwa. Sama wizyta mogłaby odbyć się później.
+      - **W ciągu 30 dni od złożenia wniosku** zwrócić się do właściwych służb o informacje dotyczące bezpieczeństwa. Gdyby we wniosku brakowało danych potrzebnych do wysłania zapytania, 30 dni liczyłoby się od ich uzupełnienia.
+
+      Jeśli w dniu złożenia wniosku dziecko **nie ukończyło 13 lat**, wojewoda nie występowałby o te informacje. Wyjątek dotyczyłby tylko tego zapytania (art. 1 pkt 3 lit. b).
+
+      #### Co proponujemy w Tu Żyjemy?
+
+      Przy kolejnym wniosku o pobyt czasowy powinny liczyć się historia legalnego pobytu, okoliczności sprawy i ryzyko, niezależnie od obywatelstwa i kategorii zezwolenia. Osoba, która po studiach podjęła pracę, również mogłaby skorzystać z tych zasad. Dla rodzin obywateli polskich proponujemy dodatkowe rozwiązania.
+
+      Chcemy zachować oba terminy przewidziane dla urzędu oraz wszystkie wymagane kontrole bezpieczeństwa.
+
+      #### Jak chronić prawa wnioskodawców?
+
+      Przepisy powinny gwarantować skuteczne odwołanie od niekorzystnego rozstrzygnięcia i chronić trwałość uzyskanego zezwolenia.
+
+      Jeśli rząd zachowa listę państw, oczekujemy uzasadnienia kryteriów, oceny wpływu zmian na pozostałe kolejki oraz zapewnienia urzędom dodatkowych środków i pracowników.
+  rodziny:
+    title: "Milcząca zgoda także dla rodzin"
+    short: "Procedura 60-dniowa powinna objąć wszystkich członków rodzin obywateli polskich, w tym dzieci. W sprawach już w toku termin liczyłby się od wejścia ustawy w życie."
+    life: "Rodzina, która złożyła wniosek dla dziecka rok temu, może czekać dłużej niż rodzina składająca go po zmianie prawa."
+    body: |-
+      #### Co proponujemy przy pierwszym wniosku małżonka?
+
+      Po weryfikacji małżeństwa małżonkowie obywateli polskich powinni móc skorzystać z milczącego zakończenia postępowania o pobyt czasowy już przy pierwszym wniosku, niezależnie od swojego obywatelstwa.
+
+      #### Rodziny, które już czekają
+
+      Ta procedura jeszcze nie obowiązuje. Zgodnie z art. 2 projektu UD408 do spraw rozpoczętych i niezakończonych decyzją ostateczną przed wejściem ustawy w życie nadal stosowano by dotychczasowe przepisy.
+
+      Proponujemy zmienić ten przepis. Rodziny nie musiałyby ponownie składać wniosku. Dla członków rodziny, w tym dzieci, 60 dni biegłoby **od dnia wejścia nowych przepisów w życie**.
+
+      Jeśli w dniu złożenia wniosku dziecko nie ukończyło 13 lat, projekt zwalniałby wojewodę z obowiązku wysłania zapytania do służb. Nasza propozycja obejmuje dzieci w każdym wieku.
+
+      Stan projektu sprawdziliśmy 18 grudnia 2026 r.
+  praca:
+    title: "Prawo do pracy od dnia ślubu"
+    short: "Małżonkowie obywateli polskich powinni móc pracować od dnia zawarcia małżeństwa, niezależnie od podstawy wjazdu i pobytu."
+    life: "Pracodawca chce nas zatrudnić od przyszłego tygodnia, a na zezwolenie na pobyt wciąż czekamy."
+    body: |-
+      Po uzyskaniu zezwolenia na pobyt czasowy jako małżonek obywatela Polski można pracować bez zezwolenia na pracę. Sam ślub i złożenie pierwszego wniosku o pobyt nie zawsze wystarczą. Zależy nam, by małżonek mógł podjąć pracę już w dniu ślubu, nawet jeśli nie ma innej podstawy do pracy.
+
+      Stan na 18 grudnia 2026 r.
+  firma:
+    title: "Własna firma i pomoc w znalezieniu pracy"
+    short: "Małżonkowie obywateli polskich powinni móc prowadzić jednoosobową działalność gospodarczą i korzystać ze wsparcia powiatowych urzędów pracy."
+    life: "Po przeprowadzce do Polski jedno z nas chce otworzyć zakład fryzjerski, drugie szuka kursu, który pozwoli zmienić zawód."
+    body: |-
+      **Własna firma.** Potrzebne są spójne zasady, które pozwolą małżonkowi polskiego obywatela zarejestrować działalność i pracować na własny rachunek.
+
+      **Pomoc urzędu pracy.** Podczas oczekiwania na decyzję małżonek powinien mieć dostęp do pomocy w znalezieniu zatrudnienia, zmianie zawodu i zdobywaniu kwalifikacji.
+  wsparcie:
+    title: "Równe prawa socjalne rodzin"
+    short: "Przy ocenie uprawnień rodziny powinny obowiązywać te same kryteria bez względu na to, które z małżonków składa wniosek."
+    life: "Czy ta sama rodzina powinna tracić prawo do wsparcia tylko dlatego, że wniosek podpisało drugie z małżonków?"
+    body: "Urząd powinien uwzględniać fakt pozostawania w małżeństwie z obywatelem Polski niezależnie od tego, czy małżonek ma kartę pobytu lub wizę."
+  dokumenty:
+    title: "Jakie dokumenty przygotować?"
+    short: "Przed złożeniem wniosku każdy powinien mieć dostęp do listy dokumentów dopasowanej do swojej sytuacji."
+    life: "Dwie osoby ubiegają się o pobyt czasowy i pracę. Jedna od lat pracuje w tej samej firmie, druga właśnie zmieniła pracodawcę. Czy obie potrzebują tych samych dokumentów?"
+    body: |-
+      W Tu Żyjemy tworzymy aplikację, która na podstawie odpowiedzi na kilka pytań pomoże ustalić, jakie dokumenty przygotować i jak je skompletować.
+
+      Korzystamy ze wsparcia informacyjnego Wydziału Spraw Cudzoziemców Pomorskiego Urzędu Wojewódzkiego (WSC PUW). Nasza aplikacja jest w trakcie przygotowania.
+  odciski:
+    title: "Odciski palców bez czekania na wezwanie"
+    short: "Termin wizyty wybieralibyśmy przy składaniu wniosku. Urząd mógłby już wcześniej rozpatrywać sprawę, jeśli może potwierdzić tożsamość i istotne okoliczności."
+    life: "Po wysłaniu wniosku czekamy na pismo, żeby dowiedzieć się, kiedy możemy przyjść do urzędu."
+    body: |-
+      **Rezerwacja wizyty.** Chcemy móc zapisać się bez osobnego wezwania i złożyć odciski również w delegaturze urzędu wojewódzkiego bliżej domu.
+
+      **Rozpatrywanie sprawy.** W sprawach o pobyt czasowy lub stały dokumenty i rejestry mogłyby wystarczyć do rozpoczęcia i prowadzenia postępowania przed wizytą. Obowiązek złożenia odcisków pozostałby w mocy. Trzeba byłoby go spełnić najpóźniej przed personalizacją lub wydaniem karty pobytu.
+  gminy:
+    title: "Pomoc w urzędzie gminy"
+    short: "W wybranych gminach warto pilotażowo umożliwić wstępne sprawdzenie dokumentów, pomoc przy wniosku i pobieranie odcisków palców."
+    life: "Nawet krótka wizyta w urzędzie wojewódzkim może oznaczać dzień wolny w pracy i kilka godzin w drodze."
+    body: "Z gminami chcemy też sprawdzić, jak umożliwić założenie i potwierdzenie profilu zaufanego przy nadawaniu numeru PESEL lub zameldowaniu. To propozycja pilotażu w gminach, odrębna od wizyt w delegaturach wojewody."
+  system:
+    title: "Jedna sprawa w jednym systemie"
+    short: "Urzędy w całej Polsce powinny prowadzić sprawy w jednym systemie, od złożenia wniosku do decyzji. Taką rolę mógłby pełnić rozbudowany MOS."
+    life: "Po wysłaniu wniosku przez Moduł Obsługi Spraw (MOS) chcemy wiedzieć, czy dokumenty dotarły do inspektora i czego jeszcze brakuje."
+    body: |-
+      #### Co dzieje się z wnioskiem na Pomorzu?
+
+      Jak wyjaśnili nam pracownicy urzędu w październiku 2026 r., wniosek z **MOS** trafia elektronicznie do **EZD**, gdzie urząd prowadzi korespondencję i przechowuje dokumenty. Ten sam wniosek jest też drukowany. Powstają papierowe akta.
+
+      Inspektorzy obsługują sprawy w regionalnym systemie **Cudzoziemcy**. Numer sprawy łączy go z EZD i ogólnopolskim systemem **POBYT**, w którym można sprawdzić m.in. podstawę pobytu. Zakres automatycznej wymiany danych między tymi systemami wymaga doprecyzowania.
+
+      Na podstawie rozmowy z 10 października przygotowaliśmy w Tu Żyjemy roboczy schemat obiegu dokumentów.
+
+      @flow
+
+      Na Mazowszu działa inne narzędzie. Na portalu **inPOL** wnioskodawca może sprawdzić etap swojej sprawy. Sprawdziliśmy to 18 grudnia 2026 r.
+
+      #### Jak mógłby działać MOS?
+
+      Inspektor miałby pełne akta, historię czynności i potrzebne dane z rejestrów w jednym miejscu. Dane trafiałyby do rejestrów bez przepisywania. Wnioskodawca widziałby, co już zrobiono, co będzie dalej i które dokumenty trzeba uzupełnić.
+  formularz:
+    title: "Mniej błędów w formularzu MOS"
+    short: "MOS powinien sprawdzać opłatę i wymagania techniczne zdjęcia już podczas składania wniosku."
+    life: "O tym, że zdjęcie ma zły format, najlepiej dowiedzieć się, kiedy wciąż można je wymienić."
+    body: "Potrzebne są też czytelniejsze opisy pól, poprawione tłumaczenia, uporządkowane listy wyboru i alternatywne sposoby logowania do MOS."
+  rejestry:
+    title: "Dane z rejestrów i pomoc w sprawdzaniu dokumentów"
+    short: "Zanim urząd poprosi o zaświadczenie, powinien sprawdzić dostępne mu dane. System mógłby też wskazywać inspektorowi braki i korekty w raportach ZUS RCA."
+    life: "Kompletujemy kolejne zaświadczenie o składkach. Tymczasem potrzebna informacja może już być w rejestrze publicznym."
+    body: |-
+      Jeśli urząd ma prawo i techniczną możliwość sprawdzenia danych w ZUS, administracji skarbowej, CEIDG lub KRS, powinien z niej korzystać. Gdy nie ma dostępu, trzeba ustalić, jakie zmiany prawne lub techniczne są potrzebne.
+
+      #### Przykład z raportów ZUS RCA
+
+      To przykładowe dane. System mógłby porządkować raporty według okresów i przy każdej pozycji wskazywać dokument źródłowy.
+
+      - **Marzec** — w zestawie brakuje raportu. Sam brak pliku nie świadczy o braku dochodu ani ubezpieczenia.
+      - **Czerwiec** — podstawa składek w pierwotnym raporcie wynosiła 6 500 zł, a po korekcie 7 200 zł. Inspektor mógłby otworzyć obie wersje.
+
+      Warto sprawdzić, do których zadań można bezpiecznie wykorzystać automatyzację i sztuczną inteligencję oraz jakie wymogi prawne muszą spełniać takie narzędzia. Znaczenie dokumentów ocenia inspektor. Za decyzję odpowiada urząd.
+  jawne-dane:
+    title: "Jawne dane i mierzalne wyniki"
+    short: "Każdy urząd powinien ogłosić plan likwidacji zaległości z celami na kwartał i co miesiąc pokazywać, ile osób czeka na decyzję ponad rok, dwa lub trzy lata."
+    life: "Urząd wydał tysiące decyzji. Czy kolejka się skróciła? Bez informacji o nowych wnioskach i sprawach w toku trudno to ocenić."
+    body: |-
+      #### Jak mierzyć czas oczekiwania?
+
+      Dla nas oczekiwanie zaczyna się, gdy wniosek trafia do urzędu. Urząd powinien osobno mierzyć pełny czas i czas od chwili, gdy zaczyna biec ustawowy termin. Chcemy wiedzieć, po jakim czasie kończy się połowa spraw i jak długo czeka 10% osób, których postępowania trwają najdłużej.
+
+      - **Co miesiąc** — nowe wnioski, wyniki zakończonych spraw, liczba i wiek spraw w toku. Oddzielnie czas rejestracji, wezwania, sprawdzenia dokumentów, wydania i doręczenia decyzji oraz przygotowania karty do odbioru.
+      - **Co kwartał** — wykonanie planu, obsada wydziału i działania naprawcze. Jeśli celu nie osiągnięto, urząd powinien podać przyczynę, odpowiedzialny wydział i nowy termin.
+
+      Dane należy publikować osobno dla pobytu czasowego, stałego i rezydenta długoterminowego UE. Na Pomorzu wystąpiliśmy też o porównywalne zestawienia od stycznia 2020 r. i o ocenę, jak zmieniła się praca po wprowadzeniu MOS.
+  kolejka:
+    title: "Najstarsze sprawy i nowe wnioski"
+    short: "Zarezerwujmy czas na zaległe sprawy. Przy nowych wnioskach urząd powinien zacząć pracę od razu po rejestracji i kończyć sprawy gotowe do decyzji."
+    life: "Zanim dostaniemy wezwanie do uzupełnienia jednego dokumentu, kilka pozostałych może już stracić aktualność."
+    body: |-
+      **Zaległości.** Potrzebne są osobne daty zakończenia spraw starszych niż trzy lata, dwa lata i rok. Żeby kolejka malała, w każdym kwartale trzeba kończyć więcej spraw, niż przybywa nowych.
+
+      **Nowe wnioski.** Urząd powinien od razu wykonać możliwe czynności, wskazać braki, a po ich uzupełnieniu podać realny termin rozstrzygnięcia. Sprawy gotowe do decyzji warto kończyć w obu grupach.
+
+      System powinien wskazywać kierownictwu sprawy, w których od 30, 60 lub 90 dni nie wykonano żadnej czynności. To sygnał, żeby sprawdzić przyczynę i ustalić kolejny krok.
+  sprawy-rodzinne:
+    title: "Sprawy jednej rodziny"
+    short: "Urząd powinien powiązać sprawy dzieci, rodziców i opiekunów. Po każdej decyzji warto od razu sprawdzić, czy można zakończyć pozostałe sprawy."
+    life: "Rodzice otrzymali zezwolenia. W sprawie dziecka urząd wciąż czeka na informację o wyniku ich postępowania."
+    body: |-
+      W petycji do Sejmu zaproponowaliśmy uproszczenie spraw małoletnich dzieci rodziców lub opiekunów legalnie przebywających w Polsce. Dokumentów dostępnych w aktach nie powinno się bez potrzeby składać ponownie.
+
+      W urzędach zależy nam na oznaczaniu powiązań i wymianie informacji również w sprawach małżonków oraz partnerów w trwałym związku, jeśli jedno rozstrzygnięcie ma wpływ na drugie. Dotyczy to rodzin niezależnie od obywatelstwa.
+
+      Gotowa sprawa nie powinna czekać tylko po to, by cała rodzina dostała decyzje tego samego dnia. Chcemy wiedzieć, ile spraw pozostaje bez rozstrzygnięcia ponad 30 dni od decyzji usuwającej ostatnią przeszkodę.
+  pisma:
+    title: "Zaświadczenia i pisma na czas"
+    short: "Urząd powinien pilnować terminów wydawania zaświadczeń i przekazywania ponagleń, a co kwartał publikować wyniki."
+    life: "Zanim dostaniemy zaświadczenie o toczącym się postępowaniu, mija termin wyznaczony przez bank."
+    body: |-
+      Zgodnie z art. 219 KPA urząd odmawia wydania zaświadczenia w drodze postanowienia. Można na nie złożyć zażalenie.
+
+      Chcemy, by urząd rejestrował ponaglenia i na czas przekazywał je właściwemu organowi, gdy wymagają tego przepisy. Jeżeli uznaje, że ponaglenie nie podlega rozpatrzeniu, powinien wyjaśnić, co zrobił z pismem i na jakiej podstawie.
+
+      Stan prawny na 18 grudnia 2026 r.
+  kadry:
+    title: "Więcej inspektorów i rozliczenie wydatków"
+    short: "Potrzeba więcej inspektorów tam, gdzie sprawy czekają najdłużej. Urzędy powinny pokazywać, jak dodatkowe etaty i wydatki wpływają na czas oczekiwania."
+    life: "Powstaje infolinia, urząd kupuje oprogramowanie. Czy pracownikom zostaje więcej czasu na rozpatrywanie wniosków?"
+    body: |-
+      **Kadry.** Poprosiliśmy Wojewodę Pomorskiego o zwiększenie liczby inspektorów i ocenę, czy wynagrodzenia pozwalają zatrudniać i utrzymać doświadczonych pracowników. Chcemy porównać liczbę etatów i wakatów, podział obowiązków i liczbę spraw na pracownika od 2020 r.
+
+      **Finansowanie.** W projektach Funduszu Azylu, Migracji i Integracji (FAMI) warto zestawiać wydatki z celami i wynikami. Ile osób zatrudniono? Których czynności nie trzeba już wykonywać ręcznie? Czy krócej czekamy na wezwanie, decyzję lub kartę?
+
+      Chcemy sprawdzić, czy osoby zajmujące się kartami pobytu CUKR mogłyby czasowo pomagać przy innych sprawach. Trzeba przy tym uwzględnić warunki finansowania stanowisk z FAMI.
+  grupa:
+    title: "Otwarta grupa robocza dla całej Polski"
+    short: "Proponujemy ogólnopolską grupę roboczą z publicznym planem prac, materiałami i informacją o wykonaniu ustaleń."
+    life: "Rozwiązanie, które sprawdziło się w jednym województwie, może przydać się mieszkańcom pozostałych regionów."
+    body: |-
+      Chcemy połączyć doświadczenia mieszkańców, organizacji społecznych, prawników, pracodawców i urzędników. Każdy powinien móc poznać cele, etapy prac, stanowiska, wyniki rozmów i materiały nieobjęte poufnością.
+
+      Po każdym uzgodnieniu powinno być wiadomo, kto zajmie się jego realizacją i co udało się zrobić.
+actors:
+  us: "Tu Żyjemy"
+  parliament: "Sejm RP"
+  experts: "Biuro Ekspertyz i Oceny Skutków Regulacji Kancelarii Sejmu"
+  office: "Urząd do Spraw Cudzoziemców"
+  author: "Autorka indywidualnej petycji"
+  ministry: "Ministerstwo Spraw Wewnętrznych i Administracji"
+  department: "Tu Żyjemy i Wydział Spraw Cudzoziemców PUW"
+  province: "Pomorski Urząd Wojewódzki"
+  cabinet: "Rada Ministrów"
+  meeting: "Tu Żyjemy i Pomorski Urząd Wojewódzki"
+  digital: "Ministerstwo Cyfryzacji"
+  deputy: "Wicewojewoda pomorski"
+  forum: "Fundacja Polskie Forum Migracyjne"
+  materials: "Materiały na spotkanie w MSWiA"
+events:
+  sr: "Sejm skierował petycję BKSP-153-X-1098/26 do Komisji do Spraw Petycji."
+  op: "W opinii dotyczącej naszej petycji ekspert zalecił ocenę skutków zmian i konsultacje z instytucjami prowadzącymi postępowania."
+  bankS: "W pkt 6 petycji do Sejmu zaproponowaliśmy, by przy sprawdzaniu legalności pobytu instytucje uznawały również stempel, zaświadczenie z MOS lub wynik urzędowej weryfikacji."
+  bankD: "Zwróciliśmy się do Ministra Cyfryzacji i Szefa UdSC o umożliwienie uprawnionym instytucjom sprawdzania aktualnego statusu pobytowego."
+  bankR: "Urząd wskazał, że różne podstawy pobytu i wymogi bezpieczeństwa danych wymagają dalszej analizy. Nie podał terminu wdrożenia."
+  visa: "Przedstawiliśmy propozycję wizy krajowej typu D na 91 dni podczas posiedzenia Parlamentarnego Zespołu ds. Polityki Migracyjnej."
+  pass: "W materiałach na spotkanie w MSWiA znalazła się propozycja rozszerzenia art. 252a na osoby czekające na zezwolenie na pobyt czasowy."
+  deadline: "W ogólnopolskiej części postulatów protestu w Gdańsku zwróciliśmy się do rządu i Sejmu o uchylenie art. 100d i przywrócenie ochrony przed bezczynnością."
+  resident: "W pkt 13 postulatów protestu upomnieliśmy się o wiążące terminy i pierwszeństwo po zakończeniu kontroli w sprawach pobytu stałego i rezydenta długoterminowego UE."
+  ks: "W indywidualnej petycji do MSWiA autorka zaproponowała szczególny tryb zakończenia zaległych spraw o pobyt czasowy i zezwolenia na dwa lata."
+  ksmeet: "Na spotkaniu z posłem Franciszkiem Sterczewskim i organizacjami społecznymi przedstawiliśmy dwuletni wariant dla spraw sprzed uruchomienia MOS."
+  ksreply: "W odpowiedzi na indywidualną petycję ministerstwo dopuściło możliwość rozważenia pomysłu w przyszłości. Nie zapowiedziało jego wprowadzenia."
+  ksnew: "Przygotowaliśmy rozszerzony wariant. Jeżeli uzasadnia to cel pobytu, wojewoda mógłby udzielić zezwolenia na trzy lata."
+  court: "Dyrektor wydziału wyjaśniła, że urząd wcześniej robił kopie akt dla pracowników, ale zrezygnował z tej praktyki ze względu na nakład pracy."
+  courtR: "W pkt 9 odpowiedzi urząd podtrzymał komunikat o podejmowaniu czynności po zwrocie akt z sądu."
+  repeat: "W Gdańsku ponowiliśmy postulat uproszczeń dla osób, których sytuacja się nie zmieniła, w tym dla prowadzących jednoosobową działalność gospodarczą."
+  udpost: "Zaproponowaliśmy oparcie dostępu do procedury na historii pobytu i okolicznościach sprawy, niezależnie od obywatelstwa."
+  bill: "Do Sejmu wpłynął rządowy projekt UD408. Procedura 60-dniowa miałaby objąć obywateli wybranych państw."
+  asw: "Sejm skierował druk nr 3485 do pierwszego czytania w Komisji Administracji i Spraw Wewnętrznych."
+  changes: "Przygotowaliśmy propozycję objęcia procedurą osób, które otrzymały już zezwolenie na pobyt czasowy i zachowały ciągłość legalnego pobytu, również po zmianie celu pobytu."
+  familyIntro: "Zapowiedzieliśmy posiedzenie poświęcone rodzinom obywateli polskich. O jego zorganizowanie zwróciliśmy się do przewodniczącego zespołu, posła Franciszka Sterczewskiego."
+  family: "Na posiedzeniu Parlamentarnego Zespołu ds. Polityki Migracyjnej przedstawiliśmy sześć propozycji dotyczących pobytu, pracy i praw rodzin obywateli polskich."
+  apps: "Przedstawiliśmy pomysł aplikacji. Urząd wyznaczył osobę do kontaktu z naszym zespołem."
+  appo: "Rozmawialiśmy o tym, czy kompletne wnioski przygotowane z pomocą aplikacji mogłyby od razu trafić do rozpatrzenia merytorycznego."
+  appt: "Przekazaliśmy wydziałowi roboczy zestaw pytań o dokumenty potrzebne do uzyskania zezwolenia na pobyt czasowy i pracę."
+  appn: "Omówiliśmy wymagania w różnych sytuacjach zawodowych. Odpowiedzi wykorzystujemy przy opracowywaniu listy dokumentów."
+  bio: "W pkt 1 i 2 petycji do Sejmu zaproponowaliśmy zmianę roli odcisków palców i prawo do wyboru terminu wizyty już przy składaniu wniosku."
+  bioW: "W petycji do Wojewody Pomorskiego poprosiliśmy o sprawdzenie, czy można wcześniej rezerwować wizyty w urzędzie."
+  bioR: "Urząd uznał, że przy obecnej liczbie pracowników nie może zorganizować wcześniejszej rezerwacji wizyt."
+  digital: "Do Ministra Cyfryzacji i Szefa UdSC skierowaliśmy cztery propozycje dotyczące wymiany danych, sprawdzania rejestrów, pomocy w analizie dokumentów i weryfikacji statusu pobytowego."
+  digitalR: "Ministerstwo wyjaśniło, że jego zadaniem jest integracja MOS z usługami identyfikacji elektronicznej. Za cyfryzację postępowań odpowiadają MSWiA i UdSC."
+  udR: "Urząd poparł rozwój wymiany danych i automatyzacji. Wskazał ograniczenia prawne, finansowe i organizacyjne. Nie przedstawił harmonogramu."
+  sys: "W pkt 15 postulatów protestu opisaliśmy, jak połączyć MOS z EZD, POBYT i systemami wojewódzkimi."
+  syso: "Prześledziliśmy drogę wniosku między systemami a papierową teczką. Na podstawie rozmowy opracowaliśmy dwa schematy."
+  auto: "Poprosiliśmy Wojewodę Pomorskiego o przegląd wezwań do składania dokumentów dostępnych w rejestrach i wytyczne dla pracowników dotyczące art. 220 KPA."
+  ai: "Urząd dostrzegł możliwość wykorzystania narzędzi wspomagających inspektorów. Zaznaczył, że indywidualna ocena należy do organu."
+  autoR: "Urząd poinformował, że używane systemy nie dają pracownikom dostępu do danych ZUS i urzędu skarbowego."
+  rca: "Przygotowaliśmy przykład zestawienia raportów ZUS RCA dla inspektora. To koncepcja funkcji MOS."
+  first: "W pierwszej petycji do Wojewody Pomorskiego poprosiliśmy o statystyki kolejnych etapów sprawy, ocenę braków kadrowych i efektów wydatków z FAMI."
+  figures: "Urząd wskazał dwa miejsca powstawania opóźnień — kontrolę formalną i rozpatrywanie merytoryczne. Nie podał, jak długo trwają te etapy."
+  plan: "Przekazaliśmy Wojewodzie Pomorskiemu żądanie publicznego planu z kwartalnymi celami i comiesięcznym zestawieniem wyników. Poprosiliśmy też o harmonogram działań i spotkanie w ciągu 30 dni od odpowiedzi."
+  refusal: "Urząd odmówił przedstawienia publicznego planu likwidacji zaległości i publikowania wnioskowanych statystyk. Nie przedstawił harmonogramu i nie zaplanował osobnego spotkania w sprawie odpowiedzi."
+  queue: "Omówiliśmy kolejność rozpatrywania wniosków. Pracownicy opisali, jak działa wspólna kolejka."
+  order: "Dowiedzieliśmy się, co dzieje się po uzupełnieniu dokumentów i kiedy sprawa trafia do kolejki do rozpatrzenia merytorycznego."
+  child: "W pkt 5 petycji do Sejmu zaproponowaliśmy powiązanie spraw małoletnich dzieci ze sprawami ich rodziców lub opiekunów."
+  childR: "Urząd potwierdził, że może oznaczać powiązane sprawy i przekazywać informacje o ich zakończeniu. Odmówił publikowania danych o opóźnieniach w tych sprawach."
+  letters: "Podczas spotkania z nami urząd zapowiedział wzmocnienie zespołu wydającego zaświadczenia."
+  letterR: "W pkt 10 odpowiedzi urząd odmówił publikowania kwartalnych danych o terminowości obsługi pism."
+  staff: "W odpowiedzi podał, że w całym wydziale obsadzono 124,5 etatu i nie było wakatów. Za główną przyczynę opóźnień uznał zbyt małą liczbę etatów."
+  fund: "Na spotkaniu urząd wyjaśnił, że dodatkowe stanowiska finansowane z FAMI mają służyć przede wszystkim obsłudze wniosków o karty CUKR."
+  fundR: "Urząd odesłał nas do wrześniowej odpowiedzi. Wskazał, że o informacje dotyczące projektu FAMI można wystąpić w trybie dostępu do informacji publicznej."
+  pf: "Fundacja opublikowała wspólne rekomendacje dotyczące legalizacji pobytu. Uczestniczyliśmy w ich opracowaniu razem z organizacjami społecznymi i ekspertami."
+  exchange: "Z posłem Franciszkiem Sterczewskim i organizacjami społecznymi rozmawialiśmy o wykorzystaniu w innych regionach doświadczeń Małopolski i Dolnego Śląska."
+scope:
+  skarga: "Punkt 9 wrześniowej petycji do Wojewody Pomorskiego."
+  bank: "Dwa czerwcowe pisma. Komisja rozpatrywała petycję do Sejmu, a oba urzędy odpowiedziały na wystąpienie w sprawie cyfryzacji."
+  kolejny-wniosek: "Punkty 3 i 4 petycji do Sejmu · BKSP-153-X-1098/26"
+  rodziny: "Wspólna historia sześciu propozycji, które zebraliśmy w czterech punktach tej części."
+  jawne-dane: "Dwie petycje do Wojewody Pomorskiego. Odpowiedź wrześniowa dotyczy pierwszej, listopadowa drugiej."
+  sprawy-rodzinne: "Sprawy dzieci w petycji do Sejmu i koordynacja spraw rodzinnych w pkt 8 petycji do wojewody."
+  grupa: "Dotychczasowa współpraca z organizacjami. Utworzenie ogólnopolskiej grupy pozostaje naszą propozycją."
+sources:
+  sejm: "Petycja do Sejmu"
+  june: "Petycja do wojewody"
+  dig: "Wystąpienie w sprawie cyfryzacji"
+  dem: "Postulaty protestu"
+  protest: "Relacja z protestu"
+  nov: "Omówienie odpowiedzi"
+  sep: "Omówienie trzech odpowiedzi"
+  comm: "Relacja z komisji"
+  meet: "Relacja ze spotkania"
+  oct: "Relacja i schematy obiegu dokumentów"
+  nov4: "Relacja ze spotkania"
+  notice: "Zapowiedź posiedzenia"
+  bank: "Kiedy bank zablokował dostęp do konta"
+  eu: "Co orzekł TSUE w sprawie C-254/25?"
+  law: "Art. 100d ustawy o pomocy obywatelom Ukrainy"
+  old: "Rozwiązanie z 2022 r."
+  visit: "Zasady powrotu do Polski"
+  travel: "Art. 252a ustawy o cudzoziemcach"
+  cz: "Informacja czeskiego MSW"
+  inpol: "Portal inPOL na Mazowszu"
+  work: "Obecne zasady zatrudnienia"
+  mc: "Pismo ministerstwa"
+  udsc: "Pismo UdSC"
+  reply: "Pismo wicewojewody"
+  file: "Petycja z 7 września"
+  denied: "Odpowiedź urzędu"
+  beos: "Opinia prawna, s. 7"
+  pfm: "Wspólne rekomendacje"
+  project: "Opis projektu rządowego"
+  status: "Przebieg prac w Sejmie"
+  minute: "Zapis posiedzenia"
+  print: "Druk sejmowy nr 3485"
+  reg: "Karta petycji"
+  petition: "Tekst petycji"
+  kpa: "Art. 37, 217, 219 i 220 KPA"
+  family: "Milcząca zgoda także dla rodzin"
+  rule: "Kogo powinna objąć procedura 60-dniowa?"
+  joint: "Jak powiązać sprawy całej rodziny?"
+  older: "Osobny tryb dla zaległych wniosków"
+  data: "Jawne dane i mierzalne wyniki"
+  sys: "Jedna sprawa w jednym systemie"
+  v: "Wiza D na powrót do Polski"
+  b: "Potwierdzenie pobytu w banku"
+  pil: "Wcześniejsza rezerwacja wizyty"
+  upo: "Zaświadczenie i UPO w MOS"
+  proof: "Art. 108 ustawy o cudzoziemcach"
+  flow: "Zobacz, jak przebiega obieg dokumentów w urzędzie"

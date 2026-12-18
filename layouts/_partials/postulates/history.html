@@ -1,0 +1,58 @@
+{{- $lang := site.Language.Lang }}
+{{- $text := index hugo.Data.postulates $lang }}
+{{- $data := hugo.Data.postulates.layout }}
+{{- $key := .key }}
+{{- $plain := .plain }}
+{{- $family := .family }}
+{{- $log := .events }}
+{{- $history := i18n "archive_history" }}
+<details class="case-history" id="{{ $key }}--historia"{{ if or $family $plain }} open{{ end }}{{ if $family }} data-family{{ end }}>
+  <summary>
+    {{- if $family }}{{ range after 1 $data.family }}<span class="alias" aria-hidden="true" id="{{ . }}--historia"></span>{{ end }}{{ end -}}
+    {{ $history }} ({{ len $log }}){{ if not $plain }}{{ partial "redesign/arrow.html" "down" }}{{ end }}
+  </summary>
+  <div class="case-body">
+    {{ if not $plain }}<div class="case-heading">
+      <span>{{ $history }}</span>
+      <button type="button" class="case-close" aria-label="{{ i18n "archive_close" }}">×</button>
+    </div>{{ end }}
+    <h4>{{ .title }}</h4>
+    {{ with index $text.scope $key }}<p class="case-ref">{{ . }}</p>{{ end }}
+    <ol>
+      {{ range $i, $id := $log }}
+        {{- $event := index $data.events $id }}
+        {{- $date := $event.date }}
+        {{- $actor := "" }}
+        {{- $description := "" }}
+        {{- /* Use the same chronology as the publication archive. Topic-specific
+              excerpts distinguish different points in a single letter. */}}
+        {{- with $event.timeline }}
+          {{- $timeline := index hugo.Data.timelines (index . 0) }}
+          {{- $entry := index (where $timeline.events "id" (index . 1)) 0 }}
+          {{- $date = $entry.date }}
+          {{- if $event.archive_text }}
+            {{- $description = index $entry.description $lang }}
+            {{- $actor = $entry.actor }}
+            {{- if reflect.IsMap $actor }}{{ $actor = index $actor $lang }}{{ end }}
+          {{- end }}
+        {{- end }}
+        {{- if not $event.archive_text }}
+          {{- $actor = index $text.actors $event.actor }}
+          {{- $description = index $text.events $id }}
+        {{- end }}
+        {{- if not (and $actor $date $description) }}{{ errorf "Incomplete postulates event %s (%s)" $id $lang }}{{ end }}
+        <li data-event="{{ $id }}" id="{{ $key }}--{{ $id }}">
+          <time datetime="{{ $date }}">
+            {{- if $family }}{{ range after 1 $data.family }}<span class="alias" aria-hidden="true" id="{{ . }}--{{ $id }}"></span>{{ end }}{{ end -}}
+            <a class="event-date" href="#{{ $key }}--{{ $id }}">{{ time.Format "2 January 2006" $date }}</a>
+            {{- if and (not $plain) (eq (add $i 1) (len $log)) }}<span class="case-sr"> · {{ i18n "archive_latest" }}</span>{{ end }}
+          </time>
+          <div>
+            <strong>{{ $actor }}</strong> {{ $description }}
+            {{ with $event.sources }}<div class="evidence">{{ partial "postulates/links.html" (dict "keys" . "plain" $plain) }}</div>{{ end }}
+          </div>
+        </li>
+      {{ end }}
+    </ol>
+  </div>
+</details>

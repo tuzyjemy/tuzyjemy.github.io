@@ -1,0 +1,66 @@
+{{- $page := .page }}
+{{- $plain := .plain }}
+{{- $copy := index hugo.Data.postulates $page.Language.Lang }}
+{{- $ui := $copy.ui }}
+{{- $data := hugo.Data.postulates.layout }}
+<div class="postulates wrap" id="start" data-copied="{{ $ui.copied }}">
+  <div class="prologue">
+    <div class="hero">
+      <div class="meta"><span>{{ $ui.context }}</span><time datetime="{{ $data.asof }}">{{ $ui.date }}</time></div>
+      {{ $parts := split $page.Title " " }}
+      <h1>{{ index $parts 0 }} <span>{{ delimit (after 1 $parts) " " }}</span></h1>
+      <div class="lead"><p>{{ $ui.intro1 }}</p><p>{{ $ui.intro2 }}</p></div>
+    </div>
+    <nav class="toc" id="tematy" aria-label="{{ $ui.choose }}" tabindex="-1">
+      <div class="toc-title">{{ $ui.choose }}</div>
+      <ol>
+        {{ range $i, $id := $data.order }}
+          {{ $chapter := index $copy.chapters $id }}
+          <li>
+            <a class="topic" href="#{{ $id }}">{{ if not $plain }}<span class="n">{{ printf "%02d" (add $i 1) }}</span>{{ end }}<span>{{ $chapter.title }}</span>{{ if not $plain }}{{ partial "redesign/arrow.html" "down" }}{{ end }}</a>
+            <div class="quick">
+              {{ range $j, $key := (index $data.chapters $id).quick }}
+                {{ if $j }}<span aria-hidden="true"> · </span>{{ end }}
+                <a href="#{{ $key }}">{{ index $chapter.quick $j }}</a>
+              {{ end }}
+            </div>
+          </li>
+        {{ end }}
+      </ol>
+    </nav>
+  </div>
+  {{ range $i, $id := $data.order }}
+    {{ $chapter := index $copy.chapters $id }}
+    {{ $group := index $data.chapters $id }}
+    <section class="chapter" id="{{ $id }}" tabindex="-1">
+      <div class="ch-head">
+        {{ if not $plain }}
+          {{ $art := resources.Get (printf "images/postulates/scene-%d.webp" (add $i 1)) | fingerprint }}
+          <img width="{{ $art.Width }}" height="{{ $art.Height }}" src="{{ $art.RelPermalink }}" alt="{{ $chapter.alt }}">
+        {{ end }}
+        <div>
+          <h2><span class="n">{{ printf "%02d" (add $i 1) }}</span> {{ $chapter.title }}</h2>
+          <p>{{ $chapter.intro }}</p>
+        </div>
+      </div>
+      {{ range $group.items }}
+        {{ partial "postulates/item.html" (dict "key" . "plain" $plain "page" $page) }}
+      {{ end }}
+      {{ if in $group.items (index $data.family 0) }}
+        {{ partial "postulates/history.html" (dict "key" (index $data.family 0) "events" $data.family_events "title" $chapter.title "family" true "plain" $plain) }}
+      {{ end }}
+      <a class="return" href="#tematy">{{ if not $plain }}{{ partial "redesign/arrow.html" "up" }}{{ end }}{{ $ui.all }}</a>
+    </section>
+  {{ end }}
+  <section class="outro" id="kontakt">
+    <h2>{{ $ui.question }}</h2>
+    <div>
+      <p>{{ $ui.invite }}</p><p>{{ $ui.contact }}</p>
+      <div class="sources">
+        <a href="mailto:contact@tuzyjemy.pl">contact@tuzyjemy.pl{{ if not $plain }}{{ partial "redesign/arrow.html" "right" }}{{ end }}</a>
+        <a href="https://t.me/tu_zyjemy" target="_blank" rel="noopener">{{ $ui.telegram }}{{ if not $plain }}{{ partial "redesign/arrow.html" "out" }}{{ end }}</a>
+      </div>
+    </div>
+  </section>
+  {{ if not $plain }}<div class="trail"><span></span><a href="#tematy" class="jump">{{ partial "redesign/arrow.html" "up" }}{{ $ui.topics }}</a></div>{{ end }}
+</div>

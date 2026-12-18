@@ -1,0 +1,12 @@
+{{- $data := hugo.Data.postulates.layout }}
+{{- $text := index hugo.Data.postulates site.Language.Lang }}
+{{- $plain := .plain }}
+{{- range .keys }}
+  {{- $url := index $data.sources . }}
+  {{- if hasPrefix $url "/publikacje/" }}
+    {{- $url = partial "href.html" $url }}
+    {{- if eq . "flow" }}{{ $url = printf "%s#%s" $url $text.ui.flowid }}{{ end }}
+  {{- end }}
+  {{- $local := hasPrefix $url "#" }}
+  <a href="{{ $url }}"{{ if not $local }} target="_blank" rel="noopener noreferrer"{{ end }}>{{ index $text.sources . }}{{ if not $plain }}{{ partial "redesign/arrow.html" (cond (hasPrefix $url "https:") "out" "right") }}{{ end }}</a>{{ if $plain }}<br>{{ end }}
+{{- end }}

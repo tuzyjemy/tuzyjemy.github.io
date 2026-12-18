@@ -1,0 +1,6 @@
+{{ define "main" }}
+  {{ with resources.Get "css/history.css" | minify | fingerprint }}
+    <link rel="stylesheet" href="{{ .RelPermalink }}" integrity="{{ .Data.Integrity }}">
+  {{ end }}
+  {{ partial "postulates/page.html" (dict "page" . "plain" false) }}
+{{ end }}

@@ -1,0 +1,5 @@
+{{ define "main" }}
+  {{ partial "postulates/page.html" (dict "page" . "plain" true) }}
+  <hr>
+  <a class="back" href="{{ (.OutputFormats.Get "html").Permalink }}">{{ .Title }}</a>
+{{ end }}
