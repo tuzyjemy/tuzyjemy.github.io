@@ -1,3 +1,18 @@
+# Privacy, missing pages and fallback navigation
+privacy_checked = "Перевірено"
+privacy_question = "Маєте питання щодо своїх даних?"
+privacy_delete = "Як попросити видалити дані"
+privacy_contents = "На цій сторінці"
+privacy_visit = "Відвідування сайту"
+privacy_stats = "Статистика й cookie"
+missing_code = "Помилка 404"
+missing_title = "Ми не знайшли цю сторінку"
+missing_hint = "Перевірте адресу. Можливо, посилання застаріло."
+redirect_open = "Перейти на сторінку"
+redirect_choose = "Виберіть тип матеріалу"
+privacy_links = "Посилання та переклади"
+privacy_contact = "Питання щодо ваших даних"
+
 supporters_protest_2026 = "Підтримали протест 7.09.2026"
 # Homepage supporters
 supporters_title = "Нас підтримують"

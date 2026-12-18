@@ -1,3 +1,18 @@
+# Privacy, missing pages and fallback navigation
+privacy_checked = "Checked"
+privacy_question = "Questions about your data?"
+privacy_delete = "How to request deletion"
+privacy_contents = "On this page"
+privacy_visit = "Visiting the site"
+privacy_stats = "Statistics and cookies"
+missing_code = "Error 404"
+missing_title = "Page not found"
+missing_hint = "Check the address. The link may be out of date."
+redirect_open = "Go to page"
+redirect_choose = "Choose a resource type"
+privacy_links = "Links and translations"
+privacy_contact = "Questions about your data"
+
 supporters_protest_2026 = "Supported the protest on 7 September 2026"
 # Homepage supporters
 supporters_title = "Our supporters"

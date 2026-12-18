@@ -1,0 +1,42 @@
+{{ define "main" }}
+  {{ $ids := .Params.anchors }}
+  {{ $translations := dict }}
+  {{ range .AllTranslations }}
+    {{ $translations = merge $translations (dict .Language.Lang .Params.anchors) }}
+  {{ end }}
+  <div class="wrap privacy" data-anchors="{{ $translations | jsonify }}">
+    <div class="hero">
+      <div>
+        <h1>{{ .Title }}</h1>
+        <time datetime="{{ .Lastmod.Format "2006-01-02" }}">{{ i18n "privacy_checked" }} {{ time.Format ":date_long" .Lastmod }}</time>
+        <p>{{ .Description }}</p>
+      </div>
+      <div class="ask">
+        {{ partial "redesign/image.html" (dict "name" "objects/envelope" "widths" (slice 96 128 192) "sizes" "(max-width: 700px) 64px, 96px") }}
+        <b>{{ i18n "privacy_question" }}</b>
+        <a class="mail" href="mailto:{{ site.Params.email }}">{{ site.Params.email }}</a>
+        <a class="link" href="#{{ $ids.deletion }}"><span>{{ i18n "privacy_delete" }}</span>{{ partial "redesign/arrow.html" "down" }}</a>
+      </div>
+    </div>
+    <details class="fold">
+      <summary>{{ i18n "privacy_contents" }}{{ partial "redesign/arrow.html" "down" }}</summary>
+      <nav aria-label="{{ i18n "privacy_contents" }}">{{ template "privacy-links" . }}</nav>
+    </details>
+    <div class="paper-grid">
+      <nav class="map" aria-label="{{ i18n "privacy_contents" }}">
+        <div class="kicker">{{ i18n "privacy_contents" }}</div>
+        {{ template "privacy-links" . }}
+      </nav>
+      <div class="prose">
+        {{ .Content }}
+        <a class="link up" href="#top"><span>{{ i18n "reader_back" }}</span>{{ partial "redesign/arrow.html" "up-arrow" }}</a>
+      </div>
+    </div>
+  </div>
+{{ end }}
+
+{{ define "privacy-links" }}
+  {{ range slice "visit" "stats" "links" "contact" }}
+    <a href="#{{ index $.Params.anchors . }}"><span>{{ i18n (printf "privacy_%s" .) }}</span>{{ partial "redesign/arrow.html" "down" }}</a>
+  {{ end }}
+{{ end }}

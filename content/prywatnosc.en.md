@@ -1,52 +1,58 @@
 ---
 title: "Privacy"
 url: "/en/privacy/"
-description: "How we use data on tuzyjemy.pl and our social media accounts, and how to ask us to delete your data."
+description: "We do not keep our own database of website users. You can read Tu Żyjemy without an account or ads. We count views on selected pages. The site works even if you block analytics."
 date: 2026-11-01
-lastmod: 2026-12-14
+lastmod: 2026-12-18
+type: privacy
+redesign_page: privacy
+hide_link_translations: true
+anchors:
+  visit: personal-data
+  stats: visit-statistics
+  hosting: hosting
+  links: external-links-and-translations
+  deletion: data-deletion
+  contact: contact
 ---
 
-tuzyjemy.pl does not use cookies, does not store anything in your browser and does not show ads. We don't ask for consent to tracking, because we don't track anyone.
+{{< privacy-section "visit" "When you visit the site" "hosting" >}}
+We use [GitHub Pages](https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection) to host our site. GitHub sees which page you open or file you download. It logs your IP address for security, even if you do not have a GitHub account.
 
-## How we use personal data {#personal-data}
+Keep personal details out of searches. Your search terms may appear in your browser history and in the page address. Anyone you share that link with may see what you searched for.
 
-You can read all the content on our static website without creating an account or signing in through social media.
+[GitHub privacy statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement)
+{{< /privacy-section >}}
 
-We use our own account IDs and credentials to manage our official Facebook, Instagram and Threads profiles. These details let us sign in, publish and manage posts, and view aggregate statistics.
+{{< privacy-section "stats" "Why we count page views" >}}
+GoatCounter helps us see which resources people read most and in which languages. On the homepage and selected resources, the browser sends only the page path to the counter. GoatCounter also sees your IP address when the browser connects.
 
-We do not compile our own databases of followers’ personal information or track individual activity. Each social media platform’s privacy policy applies when you use that platform.
+We do not count clicks or downloads. We do not send search terms, the page title or the address of the page you came from.
 
-## Visit statistics
+<details class="counter">
+<summary>How does the counter work?</summary>
 
-To know which materials are read and in which languages, we use [GoatCounter](https://www.goatcounter.com/) — an open-source statistics tool that does not use cookies and does not store IP addresses.
+We skip catalogues, the court decisions database, contact pages, this page and simplified versions for translation. We also skip addresses with query parameters or a fragment after “#”.
 
-For each page view, GoatCounter sees:
+The counter works without cookies. If your browser still has an opt-out from the previous counter, we honour it.
 
-- the address of the page visited,
-- the site the visitor came from (e.g. Telegram or a search engine),
-- the type of browser and operating system, and the screen size,
-- the approximate country, determined from the IP address — the address itself is not stored.
+GoatCounter says it keeps the site name, IP address and browser information in memory for up to 8 hours to recognise repeat visits. It does not save the IP address in its analytics database.
 
-We also count clicks on downloadable files (e.g. PDFs) and on links leading off the site, for example to Telegram. We only see totals — we cannot tell who visited the site or what any particular person read.
+</details>
 
-Details: [GoatCounter privacy policy](https://www.goatcounter.com/help/privacy).
+[How GoatCounter processes data](https://www.goatcounter.com/help/privacy)
+{{< /privacy-section >}}
 
-If you block statistics scripts (for example with an ad blocker), the site works just the same.
+{{< privacy-section "links" "Links and translations" >}}
+The language menu opens our own translations. If you follow a separate Google Translate link, Google receives the page address, the source and target languages and connection details.
 
-## Hosting
+Links to public authorities, media outlets and our Facebook, Instagram, Threads, X and Telegram profiles take you to other services. Their own privacy policies apply there.
+{{< /privacy-section >}}
 
-The site is served by GitHub Pages. Like any server, GitHub receives technical information about the connection when a page is displayed, including the IP address — under [GitHub's own privacy statement](https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement). We have no access to this data.
+{{< privacy-section "contact" "Questions about your data" "deletion" >}}
+To ask for access to your data or request deletion, email [{email}](mailto:{email}). Tell us which data you mean.
 
-Fonts and all other parts of the site load from our own domain, not from third-party servers.
+**Please leave documents, case numbers and PESEL numbers out of your first message.**
 
-## External links and translations
-
-The site contains links to other services — public authorities, media, Telegram, Google Translate. Once you follow them, that service's privacy rules apply. "Translate" links open the page through Google Translate, so Google sees that connection.
-
-## How to request deletion of your data {#data-deletion}
-
-To find out what personal data we process about you or to ask us to delete it, email [contact@tuzyjemy.pl](mailto:contact@tuzyjemy.pl). Tell us which data you mean and where it appears. If your request concerns a specific post, you can include a link.
-
-## Contact
-
-If you write to us by e-mail or on Telegram, we see what you send and use it only to reply and for our joint activities. Privacy questions: [contact@tuzyjemy.pl](mailto:contact@tuzyjemy.pl).
+We use messages you send by email or Telegram to reply or plan joint activities.
+{{< /privacy-section >}}

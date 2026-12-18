@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="{{ .Language.Lang }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="referrer" content="no-referrer">
+  <meta name="robots" content="noindex, follow">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ i18n "missing_title" }} · {{ site.Title }}</title>
+  <link rel="icon" href="{{ "favicon.svg" | relURL }}" type="image/svg+xml">
+  {{ $shared := resources.Get "css/redesign.css" | resources.ExecuteAsTemplate "css/redesign.css" . }}
+  {{ range slice $shared (resources.Get "css/not-found.css") }}
+    {{ with . | minify | fingerprint }}
+      <link rel="stylesheet" href="{{ .RelPermalink }}" integrity="{{ .Data.Integrity }}">
+    {{ end }}
+  {{ end }}
+  {{ $menu := resources.Get "js/redesign.js" | js.Build (dict "minify" true) | fingerprint }}
+  {{ with resources.Get "js/not-found.js" | js.Build (dict "minify" true) | fingerprint }}
+    <script defer src="{{ .RelPermalink }}" integrity="{{ .Data.Integrity }}"
+            data-src="{{ $menu.RelPermalink }}" data-integrity="{{ $menu.Data.Integrity }}"></script>
+  {{ end }}
+</head>
+<body id="top" tabindex="-1">
+  <a class="skip-link" href="#tresc">{{ i18n "skip_to_content" }}</a>
+  {{ partial "redesign/header.html" . }}
+  <main class="wrap missing" id="tresc" tabindex="-1">
+    <div>
+      <div class="code">{{ i18n "missing_code" }}</div>
+      <h1>{{ i18n "missing_title" }}</h1>
+      <p>{{ i18n "missing_hint" }}</p>
+      <nav class="exits" aria-label="{{ i18n "menu_label" }}">
+        <a class="link button" href="{{ site.Home.RelPermalink }}">{{ partial "redesign/arrow.html" "left" }}{{ i18n "home" }}</a>
+        {{ range slice "publikacje" "pomoc" }}
+          <a class="link" href="{{ partial "href.html" (printf "/%s/" .) }}">
+            <span>{{ i18n (printf "menu_%s" .) }}</span>{{ partial "redesign/arrow.html" "right" }}
+          </a>
+        {{ end }}
+      </nav>
+    </div>
+    {{ $file := (resources.Get "images/open-file.webp").Resize "820x webp q92" }}
+    <img src="{{ $file.RelPermalink }}" width="{{ $file.Width }}" height="{{ $file.Height }}" alt="">
+  </main>
+  {{ partial "redesign/footer.html" . }}
+</body>
+</html>

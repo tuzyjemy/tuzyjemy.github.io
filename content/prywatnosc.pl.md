@@ -1,52 +1,58 @@
 ---
 title: "Prywatność"
 url: "/prywatnosc/"
-description: "Jak korzystamy z danych na stronie tuzyjemy.pl i na naszych profilach społecznościowych. Jak poprosić o usunięcie danych."
+description: "Nie prowadzimy własnej bazy użytkowników strony. Z Tu Żyjemy możesz korzystać bez konta i bez reklam. Na wybranych stronach liczymy odsłony. Serwis działa też po zablokowaniu statystyk."
 date: 2026-11-01
-lastmod: 2026-12-14
+lastmod: 2026-12-18
+type: privacy
+redesign_page: privacy
+hide_link_translations: true
+anchors:
+  visit: przetwarzanie-danych
+  stats: statystyki-odwiedzin
+  hosting: hosting
+  links: odnośniki-zewnętrzne-i-tłumaczenia
+  deletion: usuwanie-danych
+  contact: kontakt
 ---
 
-Strona tuzyjemy.pl nie używa ciasteczek (cookies), nie zapisuje niczego w Twojej przeglądarce i nie wyświetla reklam. Nie prosimy o zgodę na śledzenie, bo nikogo nie śledzimy.
+{{< privacy-section "visit" "Gdy odwiedzasz stronę" "hosting" >}}
+Tu Żyjemy działa na [GitHub Pages](https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection). GitHub widzi, którą stronę otwierasz lub jaki plik pobierasz. Ze względów bezpieczeństwa zapisuje Twój adres IP, nawet jeśli nie masz tam konta.
 
-## Przetwarzanie danych osobowych {#przetwarzanie-danych}
+Nie wpisuj danych osobowych w wyszukiwarkę. Wyszukiwane hasło może zostać w historii przeglądarki i w adresie strony. Jeśli wyślesz komuś taki link, ta osoba może zobaczyć, czego szukasz.
 
-Serwis tuzyjemy.pl to statyczna strona informacyjna. Możesz czytać wszystkie materiały bez zakładania konta i logowania przez media społecznościowe.
+[Polityka prywatności GitHub](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement)
+{{< /privacy-section >}}
 
-Do prowadzenia oficjalnych profili na Facebooku, Instagramie i Threads używamy identyfikatorów naszych kont i danych logowania. Dzięki nim możemy publikować materiały, zarządzać wpisami i sprawdzać zbiorcze statystyki.
+{{< privacy-section "stats" "Po co nam statystyki?" >}}
+Dzięki GoatCounter wiemy, które materiały czytacie najczęściej i w jakich językach. Na stronie głównej i w wybranych materiałach przeglądarka wysyła do licznika tylko ścieżkę strony. Przy tym połączeniu GoatCounter widzi też Twój adres IP.
 
-Nie tworzymy własnych baz danych osobowych obserwujących ani nie śledzimy aktywności poszczególnych osób. Gdy korzystasz z serwisów społecznościowych, obowiązują w nich zasady prywatności danej platformy.
+Nie liczymy kliknięć ani pobrań. Nie przesyłamy treści wyszukiwania, tytułu strony ani adresu, z którego tu trafiasz.
 
-## Statystyki odwiedzin
+<details class="counter">
+<summary>Jak działa licznik?</summary>
 
-Żeby wiedzieć, które materiały są czytane i w jakich językach, korzystamy z [GoatCounter](https://www.goatcounter.com/) — otwartoźródłowego narzędzia statystyk, które nie używa ciasteczek i nie zapisuje adresów IP.
+Nie liczymy odsłon katalogów, bazy orzeczeń, stron kontaktowych, tej strony ani uproszczonych wersji do tłumaczenia. Pomijamy też adresy z parametrami lub fragmentem po znaku „#”.
 
-GoatCounter widzi przy każdej odsłonie:
+Licznik działa bez plików cookie. Jeśli w przeglądarce masz zapisane wcześniejsze ustawienie wyłączające statystyki, nadal je uwzględniamy.
 
-- adres odwiedzanej podstrony,
-- stronę, z której przyszła osoba odwiedzająca (np. Telegram, wyszukiwarka),
-- rodzaj przeglądarki i systemu, rozmiar ekranu,
-- przybliżony kraj, ustalany na podstawie adresu IP — sam adres nie jest zapisywany.
+Według GoatCounter do rozpoznawania kolejnych wizyt służą adres IP, nazwa strony i informacje o przeglądarce. Usługa przechowuje je w pamięci do 8 godzin. Adresu IP nie zapisuje w bazie statystyk.
 
-Liczymy też kliknięcia w pliki do pobrania (np. PDF) i w odnośniki prowadzące poza stronę, np. do Telegramu. Widzimy wyłącznie zbiorcze liczby — nie jesteśmy w stanie ustalić, kto odwiedził stronę ani co czytała konkretna osoba.
+</details>
 
-Szczegóły: [polityka prywatności GoatCounter](https://www.goatcounter.com/help/privacy).
+[Jak GoatCounter przetwarza dane](https://www.goatcounter.com/help/privacy)
+{{< /privacy-section >}}
 
-Jeśli blokujesz skrypty statystyk (np. wtyczką do blokowania reklam), strona działa tak samo.
+{{< privacy-section "links" "Linki i tłumaczenia" >}}
+W menu języka wybierasz jedną z naszych wersji strony. Jeśli klikniesz osobny link do Tłumacza Google, Google otrzyma adres materiału, języki tłumaczenia i dane połączenia.
 
-## Hosting
+Linki do urzędów, mediów i naszych profili na Facebooku, Instagramie, Threads, X i Telegramie prowadzą poza tuzyjemy.pl. Tam obowiązują zasady prywatności danego serwisu.
+{{< /privacy-section >}}
 
-Strona jest udostępniana przez GitHub Pages. Jak każdy serwer, GitHub otrzymuje przy wyświetleniu strony techniczne informacje o połączeniu, w tym adres IP — zgodnie z [własnymi zasadami prywatności GitHub](https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement). Nie mamy dostępu do tych danych.
+{{< privacy-section "contact" "Kontakt w sprawie danych" "deletion" >}}
+Chcesz uzyskać dostęp do swoich danych lub poprosić o ich usunięcie? Napisz na [{email}](mailto:{email}). Wskaż, o które dane chodzi.
 
-Czcionki i pozostałe elementy strony ładują się z naszej domeny, nie z serwerów zewnętrznych.
+**W pierwszej wiadomości nie wysyłaj dokumentów, numeru sprawy ani numeru PESEL.**
 
-## Odnośniki zewnętrzne i tłumaczenia
-
-Strona zawiera odnośniki do innych serwisów — urzędów, mediów, Telegramu, Tłumacza Google. Po przejściu do nich obowiązują zasady prywatności danego serwisu. Odnośniki „przetłumacz” otwierają stronę przez Tłumacza Google, więc Google widzi wtedy to połączenie.
-
-## Usuwanie danych osobowych {#usuwanie-danych}
-
-Jeśli chcesz dowiedzieć się, jakie Twoje dane przetwarzamy, lub poprosić o ich usunięcie, napisz na [contact@tuzyjemy.pl](mailto:contact@tuzyjemy.pl). Wskaż, o jakie dane chodzi i gdzie się znajdują. Jeśli sprawa dotyczy konkretnego wpisu, możesz dołączyć link.
-
-## Kontakt
-
-Jeśli piszesz do nas e-mailem lub przez Telegram, widzimy to, co nam wyślesz, i używamy tego tylko do odpowiedzi i wspólnych działań. Pytania o prywatność: [contact@tuzyjemy.pl](mailto:contact@tuzyjemy.pl).
+Wiadomości z poczty i Telegrama wykorzystujemy, żeby odpowiedzieć lub uzgodnić wspólne działania.
+{{< /privacy-section >}}

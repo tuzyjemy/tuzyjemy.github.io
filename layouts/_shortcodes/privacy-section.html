@@ -1,0 +1,5 @@
+{{- $ids := .Page.Params.anchors -}}
+<section id="{{ index $ids (.Get 0) }}" tabindex="-1">
+  <h2{{ with .Get 2 }} id="{{ index $ids . }}" tabindex="-1"{{ end }}>{{ .Get 1 }}</h2>
+  {{ .Page.RenderString (dict "display" "block") (replace .Inner "{email}" site.Params.email) }}
+</section>
