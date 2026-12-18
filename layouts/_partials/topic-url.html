@@ -8,8 +8,16 @@
     {{- $collection = "pomoc" -}}
   {{- end -}}
 {{- end -}}
+{{- /* These topics have static filtered catalogues in every language. */ -}}
+{{- $sections := dict "Poradniki" "/poradniki" "Wzory pism" "/wzory" -}}
 {{- $url := $page.Site.Home.RelPermalink -}}
-{{- with $page.Site.GetPage (printf "/%s" $collection) -}}
-  {{- $url = printf "%s?temat=%s" .RelPermalink ($topic | urlquery) -}}
+{{- if and (eq $collection "pomoc") (index $sections $topic) -}}
+  {{- with $page.Site.GetPage (index $sections $topic) -}}
+    {{- $url = .RelPermalink -}}
+  {{- end -}}
+{{- else -}}
+  {{- with $page.Site.GetPage (printf "/%s" $collection) -}}
+    {{- $url = printf "%s?temat=%s" .RelPermalink ($topic | urlquery) -}}
+  {{- end -}}
 {{- end -}}
 {{- return $url -}}

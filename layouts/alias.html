@@ -1,18 +1,43 @@
+{{- $help := and .Page.IsSection (eq .Page.Section "pomoc") -}}
 <!doctype html>
-<html lang="{{ .Page.Language.LanguageCode }}">
+<html lang="{{ .Page.Language.Lang }}">
 <head>
-  <title>{{ .Permalink }}</title>
-  <link rel="canonical" href="{{ .Permalink }}">
   <meta charset="utf-8">
-  {{ if and .Page.IsSection (eq .Page.Section "pomoc") }}
-    {{/* Keep bookmarked filters when migrating the old help URLs. */}}
-    <meta name="referrer" content="no-referrer">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta name="robots" content="noindex, follow">
+  <title>{{ .Page.Title }}</title>
+  <link rel="canonical" href="{{ .Permalink }}">
+  {{ if $help }}
+    {{/* Preserve only supported search controls. The catalogue resolves legacy topics. */}}
     <script>
-      if (location.search || location.hash) {
-        location.replace(document.querySelector('link[rel="canonical"]').href + location.search + location.hash);
-      }
+      const target = new URL(document.querySelector('link[rel="canonical"]').href);
+      const params = new URLSearchParams(location.search);
+      const topic = params.get('temat');
+      if (['Poradniki', 'Wzory pism', 'Petycje'].includes(topic)) target.searchParams.set('temat', topic);
+      const query = params.get('q');
+      if (query) target.searchParams.set('q', query);
+      if (['#top', '#tresc'].includes(location.hash)) target.hash = location.hash;
+      location.replace(target.href);
     </script>
+  {{ else }}
+    <meta http-equiv="refresh" content="0; url={{ .Permalink }}">
   {{ end }}
-  <meta http-equiv="refresh" content="0; url={{ .Permalink }}">
 </head>
+<body>
+  <main>
+    <a href="{{ .Permalink }}">{{ i18n "redirect_open" }} — {{ .Page.Title }}</a>
+    {{ if $help }}
+      {{/* A static host cannot read ?temat without JS. Offer the real filtered pages. */}}
+      <h1>{{ i18n "redirect_choose" }}</h1>
+      <ul>
+        {{ range slice "/poradniki" "/wzory" "/wzory/petycja-przewleklosc" }}
+          {{ with $.Page.Site.GetPage . }}
+            <li><a href="{{ .RelPermalink }}">{{ .Title }}</a></li>
+          {{ end }}
+        {{ end }}
+      </ul>
+    {{ end }}
+  </main>
+</body>
 </html>
