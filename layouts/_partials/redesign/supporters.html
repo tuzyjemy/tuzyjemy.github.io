@@ -14,6 +14,6 @@
     {{ end }}
   </ul>
   <a class="link" href="{{ partial "href.html" "/dolacz/#organizations" }}">
-    <span>{{ hugo.Data.campaign.pl.calls.organisation.linkTitle }}</span>{{ partial "redesign/arrow.html" "right" }}
+    <span>{{ (index hugo.Data.homepage .Language.Lang).partner }}</span>{{ partial "redesign/arrow.html" "right" }}
   </a>
 </section>

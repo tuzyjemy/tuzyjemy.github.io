@@ -165,6 +165,12 @@ a:focus-visible, summary:focus-visible { outline: 3px solid var(--accent); outli
   .head, .wide { gap: 20px }
   .head { min-height: 82px }
 }
+/* Translated menu labels need extra room before the mobile breakpoint. */
+@media (min-width: 1081px) and (max-width: 1379px) {
+  html:not(:lang(pl)) .head { --brand: clamp(138px, 13vw, 170px); font-size: clamp(14px, 1.24vw, 16px) }
+  html:not(:lang(pl)) :is(.head, .wide) { gap: clamp(13px, 1.32vw, 18px) }
+  html:not(:lang(pl)) .head .topjoin { font-size: inherit; padding-inline: 14px }
+}
 @media (max-width: 1080px) {
   .wide { display: none }
   .menumob { display: block }
@@ -237,6 +243,15 @@ h1 span::after, .joincopy em::after {
   .welcome { font-size: var(--body); line-height: 1.47; margin: 23px 0 20px; max-width: 45ch }
   .drawing { margin: 0; width: calc(100% + 2 * var(--gutter)); align-self: center }
   .intro .button { padding-inline: 21px; gap: 16px }
+}
+
+/* Balance longer translated headlines against the width of the drawing. */
+@media (min-width: 701px) {
+  .intro:lang(en) h1 { font-size: min(4.94vw, 70px) }
+  .intro:is(:lang(ru), :lang(be)) h1 { font-size: min(5.04vw, 72px) }
+}
+@media (max-width: 369px) {
+  .intro:lang(en) h1 { font-size: 11vw }
 }
 
 /* Current initiative */
@@ -560,6 +575,7 @@ footer { padding-block: 36px; font-size: 15px; font-weight: 500 }
   align-items: baseline;
   column-gap: 22px;
 }
+.foot nav, .legal { flex-wrap: wrap }
 .foot-row { justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px 24px }
 .reach { align-items: center; gap: 40px }
 .foot a:not(.brand) {
@@ -605,6 +621,7 @@ footer { padding-block: 36px; font-size: 15px; font-weight: 500 }
   .contact b { flex-basis: 100%; font-size: 12px }
   .contact a { font-size: 17px }
   .foot nav { display: grid; grid-template-columns: repeat(2, 1fr); gap: 0 15px; width: min(100%, 410px); justify-items: start }
+  .foot nav a:not(.brand) { white-space: normal; text-wrap: pretty; line-height: 1.35; padding-block: 4px }
   .networks { column-gap: 18px }
 }
 @media (max-width: 417px) {

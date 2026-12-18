@@ -1,8 +1,13 @@
 {{ $catalog := .CurrentSection.RelPermalink }}
+{{ $key := .File.TranslationBaseName }}
+{{ $lang := .Language.Lang }}
+{{ $entry := index hugo.Data.archive.entries $key | default dict }}
+{{ $pl := index (where .AllTranslations "Language.Lang" "pl") 0 | default . }}
+{{ $alt := index ($entry.alt | default dict) $lang | default .Title }}
 <article class="publication">
   <header class="publication-head">
     <div class="trail">
-      <nav aria-label="Ścieżka nawigacji">
+      <nav aria-label="{{ i18n "reader_trail" }}">
         <a href="{{ .Site.Home.RelPermalink }}">{{ i18n "home" }}</a>
         <span aria-hidden="true">/</span>
         <a href="{{ $catalog }}">{{ i18n "menu_publikacje" }}</a>
@@ -14,30 +19,32 @@
     <h1>{{ partial "redesign/text.html" .Title }}</h1>
     {{ with .Description }}<p class="lead">{{ partial "redesign/text.html" . }}</p>{{ end }}
     <div class="credits">
-      {{ with .Params.autor }}<strong>{{ . }}</strong>{{ end }}
+      {{ with .Params.autor }}<strong>{{ if eq . "Zespół Tu Żyjemy" }}{{ i18n "publication_team" }}{{ else }}{{ . }}{{ end }}</strong>{{ end }}
       {{ if not .Date.IsZero }}
         <span>{{ i18n "published" }} <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "02.01.2006" }}</time></span>
       {{ end }}
       {{ with .Params.event_date }}
-        <span>Wydarzenie <time datetime="{{ . }}">{{ time.Format "02.01.2006" . }}</time></span>
+        <span>{{ i18n "archive_event" }} <time datetime="{{ . }}">{{ time.Format "02.01.2006" . }}</time></span>
       {{ end }}
     </div>
   </header>
 
-  {{ with .Params.illustration }}
+  {{ with or .Params.illustration $pl.Params.illustration }}
     <div class="illustration">
       {{ partial "redesign/image.html" (dict "source" .image "widths" (slice 420 768 1120 1500)
-        "quality" 90 "sizes" "min(90vw, 748px)" "priority" true "alt" .alt) }}
+        "quality" 90 "sizes" "min(90vw, 748px)" "priority" true "alt" ($.Params.illustration.alt | default $alt)) }}
     </div>
   {{ end }}
 
-  {{ $source := index hugo.Data.homepage.sources .File.ContentBaseName | default dict }}
+  {{ $source := index hugo.Data.homepage.sources $key | default dict }}
   {{ if or .Params.data_odpowiedzi .Params.sygnatura $source.url }}
     <div class="record">
       {{ with .Params.data_odpowiedzi }}<p><b>{{ i18n "meta_data_odpowiedzi" }}</b> {{ . }}</p>{{ end }}
       {{ with .Params.sygnatura }}<p>{{ i18n "meta_sygnatura" }} {{ . }}</p>{{ end }}
       {{ with or $source.url .Params.zrodlo }}
-        <a class="link" href="{{ . }}"><span>{{ $source.label | default (i18n "meta_zrodlo") }}</span>{{ partial "redesign/arrow.html" "out" }}</a>
+        <a class="link" href="{{ . }}" {{ with $source.lang }}hreflang="{{ . }}"{{ end }}>
+          <span>{{ i18n ($source.label | default "meta_zrodlo") }}{{ with $source.format }} ({{ . }}){{ end }}</span>{{ partial "redesign/arrow.html" "out" }}
+        </a>
       {{ end }}
     </div>
   {{ end }}
@@ -50,7 +57,20 @@
     </details>
   {{ end }}
   <div class="prose">
-    {{ replaceRE `(?s)(<table\b.*?</table>)` `<div class="table-wrap">$1</div>` .Content | safeHTML }}
+    {{- /* A translated report may lack the credited photo already used by the archive. */}}
+    {{ if and $entry.credit $entry.caption (not (in .Content "<figure")) (not $pl.Params.illustration) }}
+      {{ with findRESubmatch `<figure[^>]*>\s*<img src="/img/([^"]+)"` $pl.Content 1 }}
+        <figure>
+          {{ partial "redesign/image.html" (dict "source" (printf "photos/%s" (index . 0 1)) "widths" (slice 420 768 1120 1448)
+            "quality" 87 "sizes" "min(90vw, 748px)" "alt" $alt) }}
+          <figcaption><p>{{ index $entry.caption $lang }}, {{ time.Format "2.01.2006" $entry.event_date }} · {{ i18n "archive_photo" }}
+            <a href="{{ $entry.credit_url }}">{{ $entry.credit }}</a></p></figcaption>
+        </figure>
+      {{ end }}
+    {{ end }}
+    {{ $table := printf `<div class="table-wrap" tabindex="0" data-scroll="%s">$1</div>` (i18n "publication_scroll" | htmlEscape) }}
+    {{ $diagram := printf `<a data-zoom="%s" $1>` (i18n "publication_zoom" | htmlEscape) }}
+    {{ .Content | replaceRE `(?s)(<table\b.*?</table>)` $table | replaceRE `<a (href="[^"]+\.svg"[^>]*)>` $diagram | safeHTML }}
     {{ partial "correspondence.html" . }}
   </div>
   {{ with .Params.pliki }}
@@ -59,14 +79,14 @@
     </div>
   {{ end }}
   {{ partial "archive/history.html" . }}
-  <div class="sharing" hidden>
+  <div class="sharing" data-share-failed="{{ i18n "publication_share_failed" }}" data-manual="{{ i18n "publication_manual" }}" hidden>
     <button type="button" class="btn" data-copy data-copied-label="{{ i18n "copied" }}">
       <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
         <path d="M10 13.8a5 5 0 0 0 7 0l3-3a5 5 0 0 0-7-7L11.5 5M14 10.2a5 5 0 0 0-7 0l-3 3a5 5 0 0 0 7 7l1.5-1.2"/>
       </svg>
-      Kopiuj link
+      {{ i18n "publication_copy" }}
     </button>
-    <button type="button" class="btn" data-share hidden>Udostępnij {{ partial "redesign/arrow.html" "out" }}</button>
+    <button type="button" class="btn" data-share hidden>{{ i18n "publication_share" }} {{ partial "redesign/arrow.html" "out" }}</button>
     <span role="status"></span>
   </div>
 </article>

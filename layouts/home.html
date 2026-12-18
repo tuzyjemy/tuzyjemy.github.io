@@ -1,155 +1,91 @@
 {{ define "main" }}
-{{- /* Kampania: struktura z data/campaign/layout.yaml, teksty z pliku
-       językowego obok. Patrz partial „campaign.html". */ -}}
-{{ $k := partial "campaign.html" . }}
-{{ $publications := partial "collection-pages.html" (dict "collection" "publikacje" "ctx" .) }}
-{{ $featured := false }}
-{{ if and $k $publications }}
-  {{ $featured = index $publications 0 }}
-{{ end }}
-<div class="shell">
-
-  {{ with $k }}
-
-  {{ if $featured }}
-  <section class="campaign-compact" aria-labelledby="hero-heading">
-    <div class="campaign-intro">
-      <h1 id="hero-heading">{{ .naglowek }}</h1>
-      <p>{{ .intro }}</p>
-    </div>
-    {{ with $featured }}
-      {{ $displayDate := time.AsTime (.Params.event_date | default .Date) }}
-      {{ $dateParts := partial "date-parts.html" (dict "date" $displayDate "lang" $.Language.Lang) }}
-      <section class="campaign-meeting" aria-labelledby="meeting-heading">
-        <div class="meeting-date">
-          <time datetime="{{ $displayDate.Format "2006-01-02" }}">{{ $displayDate.Format "02.01" }}</time>
-          <span>{{ $dateParts.weekday }} · {{ $displayDate.Format "2006" }}</span>
-        </div>
-        <div>
-          <div class="kicker">{{ i18n "latest_publications" }}</div>
-          <h2 id="meeting-heading">{{ .Title }}</h2>
-          <p>{{ .Description | default (.Summary | plainify | truncate 160) }}</p>
-          {{ if ne .Language.Lang $.Language.Lang }}<span class="tag tag-plain" title="{{ i18n "translations_missing" }}">{{ upper .Language.Lang }}</span>{{ end }}
-          <a class="card-link" href="{{ .RelPermalink }}">{{ i18n "read_more" }} &rarr;</a>
-        </div>
-      </section>
-    {{ end }}
-    <div class="campaign-history">
-      <span>{{ .historySummary }}</span>
-      <a href="{{ partial "href.html" .link }}">{{ .linkTytul }} &rarr;</a>
-    </div>
-  </section>
-  {{ else }}
-  <section class="hero" aria-labelledby="hero-heading">
-    <div class="hero-copy">
-      {{ with .kicker }}<div class="kicker">{{ . }}</div>{{ end }}
-      <h1 id="hero-heading">{{ .naglowek }}</h1>
-      {{ with .wstep }}
-        <p class="lead">{{ . }}
-          {{- with $k.zastrzezenie }} <span class="lead-medium">{{ . }}</span>{{ end }}
-          {{- with $k.zasada }} {{ . }}{{ end }}
-        </p>
-      {{ end }}
-      {{ with .opis }}
-        {{ range $i, $par := split (trim . "\n") "\n\n" }}
-          <p class="lead lead-sub">{{ trim $par "\n" }}</p>
-        {{ end }}
-      {{ end }}
-      {{ with .meta }}
-        <div class="meta-row">
-          {{ range . }}<span>{{ . }}</span>{{ end }}
-        </div>
-      {{ end }}
-      {{- /* Zgłoszenie zgromadzenia i zasady udziału. To fakty o wydarzeniu,
-             tak samo jak termin i adres, więc stoją w głównej kolumnie —
-             a nie w panelu zgłoszeń, gdzie ciemne tło zjadało ich czytelność. */ -}}
-      {{ with .registerUrl }}
-        <ul class="hero-assurance">
-          <li><a href="{{ . }}" target="_blank" rel="noopener">{{ i18n "attend_registered" }}</a></li>
-        </ul>
-      {{ end }}
-
-      {{- /* Gdyby coś się zmieniło w ostatniej chwili, napiszemy o tym na
-             Telegramie — strona jest statyczna i nie odświeży się sama. */ -}}
-      {{ with $.Site.Params.telegram }}
-        <p class="hero-telegram">{{ i18n "campaign_telegram" }}
-          <a href="{{ . }}" rel="noopener">@{{ path.Base . }}</a></p>
-      {{ end }}
-      {{ if or .link .rules }}
-        <div class="hero-actions">
-          {{ with .link }}
-            <a class="btn btn-solid" href="{{ partial "href.html" . }}">{{ $k.linkTytul | default (i18n "read_more") }}</a>
-          {{ end }}
-          {{ with .rules }}
-            <a class="btn" href="{{ partial "href.html" . }}">{{ i18n "rules_button" }}</a>
-          {{ end }}
-        </div>
-      {{ end }}
-    </div>
-    {{ with .udzial }}
-      {{ partial "attend.html" (dict "u" . "ctx" $) }}
-    {{ end }}
-  </section>
-  {{ end }}
-  {{ end }}
-
-  {{/* Keep the remaining publications in date order without repeating the lead. */}}
-  {{ with $featured }}
-    {{ $publications = where $publications "RelPermalink" "ne" .RelPermalink }}
-  {{ end }}
-  {{ if $publications }}
-    <div class="section-head">
-      <h2>{{ i18n "latest_publications" }}</h2>
-      <a href="{{ partial "href.html" "/publikacje/" }}">{{ i18n "all_publications" }} &rarr;</a>
-    </div>
-    <section class="cards" aria-label="{{ i18n "latest_publications" }}">
-      {{ range first 3 $publications }}
-        <article class="card">
-          <div class="card-status">{{ .Date.Format "02.01.2006" }}</div>
-          <h3><a href="{{ .RelPermalink }}">{{ .Title }}</a></h3>
-          <p>{{ .Description | default (.Summary | plainify | truncate 160) }}</p>
-          {{ if ne .Language.Lang $.Language.Lang }}<span class="tag tag-plain" title="{{ i18n "translations_missing" }}">{{ upper .Language.Lang }}</span>{{ end }}
-          <a class="card-link" href="{{ .RelPermalink }}">{{ i18n "read_more" }} &rarr;</a>
-        </article>
-      {{ end }}
-    </section>
-  {{ end }}
-
-  {{ with $k.wezwania }}
-  <div class="section-head">
-    <h2>{{ i18n "help_now" }}</h2>
-    <a href="{{ partial "href.html" "/dolacz/" }}">{{ i18n "join" }} &rarr;</a>
+{{ $copy := index hugo.Data.homepage .Language.Lang }}
+<section class="wrap opening">
+  <div class="intro">
+    <h1 id="hero-heading">{{ $copy.headline }} <em>{{ $copy.shared }} <span>{{ $copy.place }}</span></em></h1>
+    <p class="welcome">{{ partial "redesign/text.html" $copy.welcome }}</p>
+    <a class="link button" href="#dzialania"><span>{{ $copy.actions }}</span>{{ partial "redesign/arrow.html" "down" }}</a>
   </div>
-  <section class="cards" aria-label="{{ i18n "help_now" }}">
-    {{ range . }}
-      <article class="card{{ if .pilne }} urgent{{ end }}">
-        {{ with .status }}<div class="card-status">{{ . }}</div>{{ end }}
-        <h3>{{ .tytul }}</h3>
-        {{ with .opis }}<p>{{ . }}</p>{{ end }}
-        {{ if .link }}
-          <a class="card-link" href="{{ partial "href.html" .link }}">{{ .linkTytul | default (i18n "read_more") }} &rarr;</a>
+  <div class="drawing">
+    {{ partial "redesign/image.html" (dict "name" "07a-stroke" "widths" (slice 420 720 960 1440)
+        "sizes" "(max-width: 700px) 100vw, (max-width: 1400px) 50vw, 704px" "alt" $copy.drawing "priority" true) }}
+  </div>
+</section>
+
+<section class="issue" id="dzialania" tabindex="-1">
+  <div class="wrap">
+    {{ with $copy.issue }}
+      <div class="issuehead">
+        <div class="rubric">{{ .label }}</div>
+        <h2>{{ .title }}</h2>
+      </div>
+      <p>{{ partial "redesign/text.html" .text }}</p>
+      <div class="issuelinks">
+        {{ range .links }}
+          <a class="link" href="{{ if .topic }}{{ partial "topic-url.html" (dict "page" $ "topic" .topic) }}{{ else if eq .path "/nasze-postulaty/" }}{{ ($.Site.GetPage "/postulaty").RelPermalink }}{{ else }}{{ partial "href.html" .path }}{{ end }}"><span>{{ .title }}</span>{{ partial "redesign/arrow.html" "right" }}</a>
         {{ end }}
-      </article>
+      </div>
     {{ end }}
-  </section>
-  {{ end }}
+  </div>
+</section>
 
-  {{ partial "supporters.html" . }}
-
-  <div class="section-head"><h2>{{ i18n "useful_resources" }}</h2></div>
-  <section class="resource-grid" aria-label="{{ i18n "useful_resources" }}">
-    {{ range slice "orzeczenia" "pomoc" }}
-      {{ with $.Site.GetPage (printf "/%s" .) }}
-        <a class="kb-tile" href="{{ .RelPermalink }}">
-          <h3>{{ .Title }}</h3>
-          <p>{{ .Description }}</p>
-        </a>
+<section class="knowledge wrap" id="wiedza" tabindex="-1">
+  <h2>{{ partial "redesign/text.html" $copy.knowledge.title }}</h2>
+  <div class="entries">
+    {{ range $copy.knowledge.items }}
+      {{ $href := "" }}
+      {{ if .topic }}
+        {{ $href = partial "topic-url.html" (dict "page" $ "topic" .topic) }}
+      {{ else }}
+        {{ $href = partial "href.html" .path }}
       {{ end }}
+      <a class="entry" href="{{ $href }}">
+        <span class="spot {{ .image }}">
+          {{ partial "redesign/image.html" (dict "name" (printf "objects/%s" .image) "widths" (slice 96 128 192 256)
+              "sizes" "(max-width: 500px) 19vw, (max-width: 1240px) 110px, 128px") }}
+        </span>
+        <h3>{{ partial "redesign/text.html" .title }}</h3>
+        <span class="description">{{ partial "redesign/text.html" .text }}</span>
+        {{ partial "redesign/arrow.html" "right" }}
+      </a>
     {{ end }}
-  </section>
+  </div>
+</section>
 
-  {{ with .Content }}
-    <div class="prose" style="margin-top:40px">{{ . }}</div>
+<section class="news wrap" id="publikacje" tabindex="-1">
+  <h2>{{ partial "redesign/text.html" $copy.news }}</h2>
+  {{ $pages := partial "collection-pages.html" (dict "collection" "publikacje" "ctx" .) }}
+  {{ range first 3 (where $pages "Draft" false) }}
+    {{ partial "redesign/story.html" . }}
   {{ end }}
-</div>
+  <a class="link all" href="{{ partial "href.html" "/publikacje/" }}"><span>{{ i18n "all_publications" }}</span>{{ partial "redesign/arrow.html" "right" }}</a>
+</section>
+
+<section class="participate" id="udzial" tabindex="-1">
+  <div class="wrap invitation">
+    <span class="spot chair">
+      {{ partial "redesign/image.html" (dict "name" "objects/chair" "widths" (slice 150 220 316 448 632)
+          "sizes" "(max-width: 700px) 149px, (max-width: 930px) 29vw, (max-width: 1264px) 25vw, 316px") }}
+    </span>
+    <div class="joincopy">
+      <h2>{{ $copy.invite_title }} <span>{{ $copy.also }} <em>{{ $copy.you }}</em></span></h2>
+      <p>{{ partial "redesign/text.html" $copy.invitation }}</p>
+      <a class="link button" href="{{ partial "href.html" "/dolacz/" }}"><span>{{ i18n "join" }}</span>{{ partial "redesign/arrow.html" "right" }}</a>
+    </div>
+  </div>
+</section>
+
+{{ partial "redesign/supporters.html" . }}
+
+<section class="about" id="o-nas" tabindex="-1">
+  <div class="wrap">
+    <span class="spot cup">
+      {{ partial "redesign/image.html" (dict "name" "objects/cup" "widths" (slice 80 160 256 320)
+          "sizes" "(max-width: 760px) 70px, (max-width: 1080px) 123px, 160px") }}
+    </span>
+    <h2>{{ $copy.about.title }}</h2>
+    <p>{{ partial "redesign/text.html" $copy.about.text }}</p>
+    <a class="link" href="{{ partial "href.html" "/o-nas/" }}"><span>{{ $copy.about.more }}</span>{{ partial "redesign/arrow.html" "right" }}</a>
+  </div>
+</section>
 {{ end }}

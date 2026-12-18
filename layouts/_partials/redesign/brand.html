@@ -1,1 +1,1 @@
-<a class="brand" href="{{ if .IsHome }}#top{{ else }}{{ .Site.Home.RelPermalink }}{{ end }}" aria-label="{{ site.Title }} — {{ if .IsHome }}wróć na górę{{ else }}{{ i18n "home" }}{{ end }}"><span></span><span></span></a>
+<a class="brand" href="{{ if .IsHome }}#top{{ else }}{{ .Site.Home.RelPermalink }}{{ end }}" aria-label="{{ site.Title }} — {{ if .IsHome }}{{ (index hugo.Data.homepage .Language.Lang).back_top }}{{ else }}{{ i18n "home" }}{{ end }}"><span></span><span></span></a>

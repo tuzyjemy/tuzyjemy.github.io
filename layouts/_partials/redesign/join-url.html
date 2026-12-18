@@ -1,4 +1,4 @@
-{{- if and .IsHome (eq .Language.Lang "pl") -}}
+{{- if .IsHome -}}
   #udzial
 {{- else -}}
   {{- partial "href.html" "/dolacz/" -}}

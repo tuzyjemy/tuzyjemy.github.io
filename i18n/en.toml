@@ -322,6 +322,18 @@ catalogue_empty = "No results"
 catalogue_showall = "Show all materials"
 
 # Publications and case histories
+publication_read = "Read the article"
+publication_announcement = "Read the announcement"
+publication_team = "Tu Żyjemy team"
+publication_copy = "Copy link"
+publication_share = "Share"
+publication_share_failed = "Sharing failed. Copy the link instead."
+publication_manual = "Copy manually"
+publication_followups = "What happened after the meeting?"
+publication_related = "Related publications"
+publication_zoom = "Enlarge diagram"
+publication_scroll = "Scroll the table horizontally ↔"
+
 archive_all = "All"
 archive_search = "Search publications…"
 archive_filters = "Filter publications"

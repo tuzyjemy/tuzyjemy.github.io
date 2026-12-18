@@ -8,24 +8,28 @@
   {{ if and (eq .confirmed true) .date .kind .actor .description .url }}
     {{ $url := .url }}
     {{ $parsed := urls.Parse $url }}
-    {{ if or (hasPrefix $url "/publikacje/") (eq $parsed.Host (urls.Parse $.Site.Home.Permalink).Host) }}
-      {{ $url = printf "%s/" (strings.TrimSuffix "/" $parsed.Path) }}
+    {{ $local := or (not $parsed.Host) (eq $parsed.Host (urls.Parse $.Site.Home.Permalink).Host) }}
+    {{ if and $local (hasPrefix $parsed.Path "/publikacje/") }}
+      {{ $url = partial "href.html" $parsed.Path }}
+      {{ with $parsed.RawQuery }}{{ $url = printf "%s?%s" $url . }}{{ end }}
+      {{ with $parsed.Fragment }}{{ $url = printf "%s#%s" $url . }}{{ end }}
     {{ end }}
-    {{ if and (findRE "^https?://[^/]|^/[^/]" .url) (not (in $used $url)) }}
-      {{ $used = $used | append $url }}
-      {{ $events = $events | append . }}
+    {{ $identity := cond $local (printf "%s/" (strings.TrimSuffix "/" (urls.Parse $url).Path)) $url }}
+    {{ if and (findRE "^https?://[^/]|^/[^/]" .url) (not (in $used $identity)) }}
+      {{ $used = $used | append $identity }}
+      {{ $events = $events | append (merge . (dict "href" $url)) }}
     {{ end }}
   {{ end }}
 {{ end }}
 {{ with $events }}
   <section class="followups" aria-labelledby="followups">
-    <h2 id="followups">Co dalej po spotkaniu?</h2>
+    <h2 id="followups">{{ i18n "publication_followups" }}</h2>
     <ol>
       {{ range sort . "date" "asc" }}
         <li>
           <time datetime="{{ time.Format "2006-01-02" .date }}">{{ time.Format "02.01.2006" .date }}</time>
           <div>
-            <h3><a href="{{ .url }}">{{ .kind }}</a></h3>
+            <h3><a href="{{ .href }}">{{ .kind }}</a></h3>
             <strong>{{ .actor }}</strong>
             <p>{{ .description }}</p>
           </div>
@@ -51,7 +55,7 @@
 <div class="more">
   <div>
     {{ with first 3 (append $others $close) }}
-      <h2>Powiązane publikacje</h2>
+      <h2>{{ i18n "publication_related" }}</h2>
       {{ range . }}
         <a class="next-story" href="{{ .RelPermalink }}">
           <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "02.01.2006" }}</time>
@@ -60,6 +64,6 @@
         </a>
       {{ end }}
     {{ end }}
-    <a class="link all" href="{{ .CurrentSection.RelPermalink }}">Wszystkie publikacje {{ partial "redesign/arrow.html" "right" }}</a>
+    <a class="link all" href="{{ .CurrentSection.RelPermalink }}">{{ i18n "all_publications" }} {{ partial "redesign/arrow.html" "right" }}</a>
   </div>
 </div>

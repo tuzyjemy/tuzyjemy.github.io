@@ -17,7 +17,7 @@
       </div>
     </div>
     <div class="foot-row">
-      <nav aria-label="{{ if eq .Language.Lang "pl" }}Nawigacja w stopce{{ else }}{{ i18n "menu_label" }}{{ end }}">
+      <nav aria-label="{{ (index hugo.Data.homepage .Language.Lang).footer_menu }}">
         {{ partial "redesign/menu.html" . }}
         <a href="{{ partial "redesign/join-url.html" . }}">{{ i18n "join" }}</a>
       </nav>

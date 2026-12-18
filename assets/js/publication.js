@@ -13,7 +13,7 @@ if (navigator.share) {
     try {
       await navigator.share({ title: document.title, url });
     } catch (error) {
-      if (error.name !== 'AbortError') status.textContent = 'Nie udało się udostępnić. Skopiuj link.';
+      if (error.name !== 'AbortError') status.textContent = sharing.dataset.shareFailed;
     }
   });
 }
@@ -36,7 +36,7 @@ for (const button of document.querySelectorAll('[data-copy]')) {
       feedback.textContent = button.dataset.copiedLabel;
       timer = setTimeout(() => { feedback.textContent = ''; }, 3000);
     } catch {
-      feedback.textContent = 'Skopiuj ręcznie';
+      feedback.textContent = sharing.dataset.manual;
       const field = document.createElement('textarea');
       field.readOnly = true;
       field.setAttribute('aria-label', feedback.textContent);

@@ -322,6 +322,18 @@ catalogue_empty = "Ничего не найдено"
 catalogue_showall = "Показать все материалы"
 
 # Publications and case histories
+publication_read = "Читать публикацию"
+publication_announcement = "Читать анонс"
+publication_team = "Команда Tu Żyjemy"
+publication_copy = "Скопировать ссылку"
+publication_share = "Поделиться"
+publication_share_failed = "Не удалось поделиться. Скопируйте ссылку."
+publication_manual = "Скопируйте вручную"
+publication_followups = "Что было после встречи?"
+publication_related = "Связанные публикации"
+publication_zoom = "Увеличить схему"
+publication_scroll = "Прокрутите таблицу по горизонтали ↔"
+
 archive_all = "Все"
 archive_search = "Поиск публикаций…"
 archive_filters = "Фильтры публикаций"

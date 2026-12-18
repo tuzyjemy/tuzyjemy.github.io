@@ -121,113 +121,25 @@ collections:
 
   - divider: true
 
-  # =========================================================== KAMPANIA
-  - name: kampania
-    label: Kampania na stronie głównej (RU, UK, BE, EN)
-    label_singular: Kampania
+  - name: homepage
+    label: Strona główna — treść
     publish: false
     i18n: true
     files:
-      - name: uklad
-        label: Układ i wydarzenie (bez tekstów)
-        file: data/campaign/layout.yaml
-        description: >-
-          Daty, godziny, adresy i przełączniki. Teksty są w osobnym wpisie,
-          żeby zmiana terminu nie wymagała ruszania pięciu tłumaczeń.
-        fields:
-          - { name: active, label: Kampania aktywna, widget: boolean, default: true }
-          - { name: link, label: Dokument kampanii (ścieżka), widget: string }
-          - { name: rules, label: Zasady udziału (ścieżka), widget: string, required: false }
-          - name: meeting
-            label: Spotkanie robocze (bez zapisów)
-            widget: object
-            required: false
-            fields:
-              - { name: date, label: Data, widget: datetime, date_format: YYYY-MM-DD, time_format: false }
-              - { name: link, label: Publikacja o spotkaniu (ścieżka), widget: string, required: false }
-          - name: event
-            label: Wydarzenie
-            widget: object
-            required: false
-            fields:
-              - { name: url, label: Adres w Mobilizonie, widget: string }
-              - { name: date, label: Data, widget: datetime, date_format: YYYY-MM-DD, time_format: false }
-              - { name: timeStart, label: Godzina rozpoczęcia, widget: string }
-              - { name: timeEnd, label: Godzina zakończenia, widget: string, required: false }
-              - { name: place, label: Miejsce, widget: string }
-              - { name: address, label: Adres, widget: string }
-              - { name: registerUrl, label: Wpis w wykazie zgromadzeń (BIP), widget: string, required: false }
-          - name: calls
-            label: Karty „Wspólnie możemy więcej”
-            widget: list
-            fields:
-              - { name: id, label: Identyfikator (łączy z tekstami), widget: string }
-              - { name: link, label: Odnośnik, widget: string }
-              - { name: urgent, label: Pilne, widget: boolean, required: false, default: false }
-
-      - name: teksty
-        label: Teksty kampanii
-        file: data/campaign/{{ $L }}.yaml
-        i18n: true
-        fields:
-          - { name: kicker, label: Nadtytuł, widget: string, required: false, i18n: true }
-          - { name: heading, label: Nagłówek, widget: string, i18n: true }
-          - { name: intro, label: Krótkie wprowadzenie, widget: text, required: false, i18n: true }
-          - { name: meetingLabel, label: Spotkanie — etykieta, widget: string, required: false, i18n: true }
-          - { name: meetingTitle, label: Spotkanie — tytuł, widget: string, required: false, i18n: true }
-          - { name: meetingBody, label: Spotkanie — opis, widget: text, required: false, i18n: true }
-          - { name: historySummary, label: Krótkie podsumowanie protestu, widget: text, required: false, i18n: true }
-          - { name: body, label: Opis (pusty wiersz dzieli akapity), widget: text, i18n: true }
-          - { name: linkTitle, label: Napis na przycisku, widget: string, required: false, i18n: true }
-          - { name: meta, label: Wiersz z terminem i miejscem, widget: list, required: false, i18n: true }
-          - { name: voteHeading, label: Panel zgłoszeń — nagłówek, widget: string, required: false, i18n: true }
-          - { name: voteBody, label: Panel zgłoszeń — opis, widget: text, required: false, i18n: true }
-          - name: calls
-            label: Teksty kart
-            widget: object
-            i18n: true
-            fields:
-
-              - name: volunteer
-                label: Karta dla wolontariuszy
-                widget: object
-                i18n: true
-                fields:
-                  - { name: status, label: Status, widget: string, required: false, i18n: true }
-                  - { name: title, label: Tytuł, widget: string, i18n: true }
-                  - { name: body, label: Opis, widget: text, i18n: true }
-                  - { name: linkTitle, label: Napis na odnośniku, widget: string, required: false, i18n: true }
-
-              - name: organisation
-                label: Karta dla organizacji
-                widget: object
-                i18n: true
-                fields:
-                  - { name: status, label: Status, widget: string, required: false, i18n: true }
-                  - { name: title, label: Tytuł, widget: string, i18n: true }
-                  - { name: body, label: Opis, widget: text, i18n: true }
-                  - { name: linkTitle, label: Napis na odnośniku, widget: string, required: false, i18n: true }
-
-              - name: story
-                label: Karta „dane”
-                widget: object
-                i18n: true
-                fields:
-                  - { name: status, label: Status, widget: string, required: false, i18n: true }
-                  - { name: title, label: Tytuł, widget: string, i18n: true }
-                  - { name: body, label: Opis, widget: text, i18n: true }
-                  - { name: linkTitle, label: Napis na odnośniku, widget: string, required: false, i18n: true }
-
-
-  - name: homepage
-    label: Strona główna — treść PL
-    publish: false
-    i18n: false
-    files:
       - name: homepage
         label: Sekcje strony
-        file: data/homepage/pl.yaml
+        file: data/homepage/{{ $L }}.yaml
+        i18n: true
         fields:
+          - { name: headline, label: "Nagłówek — pierwsza linia", widget: string, i18n: true }
+          - { name: shared, label: "Nagłówek — druga linia", widget: string, i18n: true }
+          - { name: place, label: "Nagłówek — podkreślenie", widget: string, i18n: true }
+          - { name: invite_title, label: "Zaproszenie — pierwsza linia", widget: string, i18n: true }
+          - { name: also, label: "Zaproszenie — druga linia", widget: string, i18n: true }
+          - { name: you, label: "Zaproszenie — podkreślenie", widget: string, i18n: true }
+          - { name: partner, label: "Link do współpracy", widget: string, i18n: true }
+          - { name: back_top, label: "Powrót na górę", widget: string, i18n: true }
+          - { name: footer_menu, label: "Nawigacja w stopce", widget: string, i18n: true }
           - { name: actions, label: "Nasze działania", widget: string, i18n: true }
           - { name: welcome, label: "Wprowadzenie", widget: text, i18n: true }
           - { name: drawing, label: "Opis ilustracji", widget: text, i18n: true }
@@ -324,13 +236,12 @@ collections:
               - { name: help, label: Przycisk udziału, widget: string, i18n: true }
 
       - name: home
-        label: Strona główna (metadane, tekst dodatkowy poza PL)
+        label: Strona główna (metadane)
         file: content/_index.{{ $L }}.md
         i18n: true
         fields:
           - { name: title, label: Tytuł, widget: string, i18n: true }
           - { name: description, label: Opis (lead i meta), widget: text, required: false, i18n: true }
-          - { name: body, label: Tekst dodatkowy (tylko RU UK BE EN), widget: markdown, required: false, i18n: true }
 
       - name: dolacz
         label: Działaj z nami

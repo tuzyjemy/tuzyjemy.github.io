@@ -1,30 +1,31 @@
-{{ $id := printf "story-%s" .File.ContentBaseName }}
+{{ $key := .File.TranslationBaseName }}
+{{ $id := printf "story-%s" $key }}
 {{ $category := partial "kind-label.html" (.Params.material_kind | default "aktualnosci") }}
-{{ $read := "Czytaj publikację" }}
+{{ $read := i18n "publication_read" }}
 {{ if .Params.event_date }}
-  {{ $category = "Zapowiedź" }}
-  {{ $read = "Czytaj zapowiedź" }}
+  {{ $category = i18n "archive_announcement" }}
+  {{ $read = i18n "publication_announcement" }}
 {{ else if eq .Params.material_kind "odpowiedzi" }}
-  {{ $category = "Odpowiedź urzędu" }}
+  {{ $category = i18n "archive_reply" }}
 {{ else if in (.Params.tematy | default slice) "Petycje" }}
-  {{ $category = "Petycja" }}
+  {{ $category = i18n "archive_petition" }}
 {{ else if in (.Params.tematy | default slice) "Analizy" }}
-  {{ $category = "Analiza" }}
+  {{ $category = i18n "archive_analysis" }}
 {{ end }}
-{{ with index hugo.Data.archive.entries .File.TranslationBaseName }}
+{{ with index hugo.Data.archive.entries $key }}
   {{ $category = i18n (print "archive_" .kind) }}
 {{ end }}
 <article class="story" aria-labelledby="{{ $id }}">
   <div class="byline">
     <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "02.01.2006" }}</time>
-    <span>{{ $category }}</span>
+    <span>{{ $category }}{{ if ne .Language.Lang site.Language.Lang }} · {{ upper .Language.Lang }}{{ end }}</span>
   </div>
   <h3 id="{{ $id }}"><a href="{{ .RelPermalink }}" lang="{{ .Language.Lang }}">{{ partial "redesign/text.html" .Title }}</a></h3>
   <p lang="{{ .Language.Lang }}">{{ partial "redesign/text.html" (or .Description (.Summary | plainify)) }}</p>
   <div class="articlelinks">
     <a class="link" href="{{ .RelPermalink }}" aria-describedby="{{ $id }}"><span>{{ $read }}</span>{{ partial "redesign/arrow.html" "right" }}</a>
-    {{ with index hugo.Data.homepage.sources .File.ContentBaseName }}
-      <a class="link source" href="{{ .url }}" aria-describedby="{{ $id }}"><span>{{ .label }}</span>{{ partial "redesign/arrow.html" "out" }}</a>
+    {{ with index hugo.Data.homepage.sources $key }}
+      <a class="link source" href="{{ .url }}" {{ with .lang }}hreflang="{{ . }}"{{ end }} aria-describedby="{{ $id }}"><span>{{ i18n .label }}{{ with .format }} ({{ . }}){{ end }}</span>{{ partial "redesign/arrow.html" "out" }}</a>
     {{ end }}
   </div>
   {{ with .Params.obrazek }}

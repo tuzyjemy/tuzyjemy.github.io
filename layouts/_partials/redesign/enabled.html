@@ -2,4 +2,4 @@
 {{- $publication := and .IsPage (eq .Section "publikacje") -}}
 {{- $register := and .IsSection (eq .Section "orzeczenia") -}}
 {{- $service := and .IsPage (in (slice "join" "postulates" "privacy" "about") .Params.redesign_page) -}}
-{{- return (or $service (and .IsSection (eq .Section "publikacje")) $register (partial "catalogue/enabled.html" .) (partial "reader/enabled.html" .) (and (eq .Language.Lang "pl") (or .IsHome $publication))) -}}
+{{- return (or $service (and .IsSection (eq .Section "publikacje")) $register (partial "catalogue/enabled.html" .) (partial "reader/enabled.html" .) .IsHome $publication) -}}

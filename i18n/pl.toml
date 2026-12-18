@@ -324,6 +324,18 @@ catalogue_empty = "Brak wyników"
 catalogue_showall = "Pokaż wszystkie materiały"
 
 # Publications and case histories
+publication_read = "Czytaj publikację"
+publication_announcement = "Czytaj zapowiedź"
+publication_team = "Zespół Tu Żyjemy"
+publication_copy = "Kopiuj link"
+publication_share = "Udostępnij"
+publication_share_failed = "Nie udało się udostępnić. Skopiuj link."
+publication_manual = "Skopiuj ręcznie"
+publication_followups = "Co dalej po spotkaniu?"
+publication_related = "Powiązane publikacje"
+publication_zoom = "Powiększ schemat"
+publication_scroll = "Przewiń tabelę w poziomie ↔"
+
 archive_all = "Wszystkie"
 archive_search = "Szukaj publikacji…"
 archive_filters = "Filtruj publikacje"

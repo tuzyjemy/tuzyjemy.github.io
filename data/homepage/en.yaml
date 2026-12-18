@@ -1,0 +1,46 @@
+headline: "Different stories."
+shared: "One shared"
+place: "home."
+invite_title: "There’s room"
+also: "for"
+you: "you, too."
+partner: "Let’s talk about working together"
+back_top: "back to top"
+footer_menu: "Footer navigation"
+actions: Our work
+welcome: Tu Żyjemy is a grassroots civic initiative started by people who live in Poland. Together, we work for change on issues that affect our daily lives.
+drawing: Four residents sit around a table. The woman on the left speaks with one palm turned upwards. A man in a blue jumper smiles at her. A man wearing glasses takes notes and the woman on the right listens.
+issue:
+  label: What are we working on?
+  title: Timely decisions on residence permits
+  text: It’s hard to plan for the future when you wait years for a decision on a residence permit. Residents, employers and public authorities all benefit when offices work efficiently and procedures are transparent.
+  links:
+    - title: Read our proposals
+      path: /nasze-postulaty/
+    - title: See what we’ve done
+      topic: Nasze działania
+knowledge:
+  title: Resources you can use
+  items:
+    - title: Guides
+      text: Find out what to do next, step by step.
+      image: book
+      path: /poradniki/
+    - title: Letter templates
+      text: Find a template for writing to a public office or court.
+      image: envelope
+      path: /wzory/
+    - title: Court decisions
+      text: See how courts have handled cases like yours.
+      image: court
+      path: /orzeczenia/
+    - title: Statistics and analysis
+      text: Compare waiting times and how different offices work.
+      image: analysis
+      topic: Analizy
+news: What’s new?
+invitation: You can help with translations, preparing materials or organising meetings.
+about:
+  title: Who are we?
+  text: It started with problems we faced ourselves. We met others in similar situations and decided to work together. That’s how Tu Żyjemy began, as an independent grassroots initiative of people living in Poland. Today we’re working to make the residence permit process more efficient.
+  more: More about us

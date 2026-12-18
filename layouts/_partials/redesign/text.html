@@ -1,2 +1,6 @@
 {{- /* Keep short Polish prepositions and conjunctions with the next word. */ -}}
-{{- return (replaceRE `(?i)(^|\s)([aiouwz]) ` "$1$2 " .) -}}
+{{- $text := . -}}
+{{- if eq site.Language.Lang "pl" -}}
+  {{- $text = replaceRE `(?i)(^|\s)([aiouwz]) ` "$1$2 " $text -}}
+{{- end -}}
+{{- return $text -}}

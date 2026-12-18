@@ -1,0 +1,120 @@
+// Run offline against a production build: node tests/redesign.cjs public
+const assert = require('node:assert/strict');
+const fs = require('node:fs');
+const path = require('node:path');
+const { chromium } = require('playwright');
+
+const root = path.resolve(process.argv[2] || 'public');
+const origin = 'https://tuzyjemy.pl';
+const locales = {
+  pl: ['publikacje', 'o-nas', 'orzeczenia', 'poradniki-i-wzory'],
+  ru: ['publikatsii', 'o-proekte', 'resheniya-sudov', 'instruktsii-i-obraztsy'],
+  uk: ['publikatsii', 'pro-proiekt', 'rishennya-sudiv', 'instruktsii-i-zrazky'],
+  be: ['publikatsyi', 'pra-praekt', 'rashenni-sudou', 'instruktsyi-i-uzory'],
+  en: ['publications', 'about', 'court-decisions', 'guides-and-templates']
+};
+const file = url => path.join(root, decodeURIComponent(url), url.endsWith('/') ? 'index.html' : '');
+const errors = [];
+
+async function checkLocale(context, lang) {
+  const page = await context.newPage();
+  page.on('pageerror', error => errors.push(page.url() + ': ' + error.message));
+  const home = lang === 'pl' ? '/' : '/' + lang + '/';
+  const [archive, about, courts, guides] = locales[lang].map(slug => home + slug + '/');
+  const join = home + 'dolacz/';
+  const folder = path.dirname(file(archive));
+  const articles = fs.readdirSync(folder, { recursive: true })
+    .filter(name => name !== 'index.html' && name.endsWith(path.sep + 'index.html'))
+    .filter(name => !/<meta\s+http-equiv=["']?refresh/i.test(fs.readFileSync(path.join(folder, name), 'utf8')))
+    .map(name => archive + name.split(path.sep).slice(0, -1).join('/') + '/');
+  assert(articles.length, archive);
+
+  for (const url of [home, ...articles]) {
+    const isHome = url === home;
+    await page.goto(url);
+    const aboutLink = isHome ? '#o-nas' : about;
+    const joinLink = isHome ? '#udzial' : join;
+    const actions = (isHome ? '' : home) + '#dzialania';
+    const result = await page.evaluate(async isHome => {
+      await document.fonts.ready;
+      const links = selector => [...document.querySelectorAll(selector + ' a')].map(a => a.getAttribute('href'));
+      return {
+        width: document.documentElement.scrollWidth,
+        lang: document.documentElement.lang.split('-')[0],
+        heading: document.querySelector(isHome ? '.opening h1' : '.publication h1')?.textContent.trim(),
+        body: !!document.querySelector(isHome ? '.opening .welcome' : '.publication .prose'),
+        menu: ['.wide', '.menumob nav', '.foot nav'].map(links),
+        join: document.querySelector('.head > .topjoin')?.getAttribute('href'),
+        languages: Object.fromEntries([...document.querySelectorAll('.languages a[hreflang]')]
+          .filter(a => a.origin === location.origin)
+          .map(a => [a.hreflang, a.pathname])),
+        targets: [...new Set([...document.links].filter(a => a.origin === location.origin)
+          .map(a => a.pathname + a.hash))]
+      };
+    }, isHome);
+    assert.equal(result.width, 320, url);
+    assert.equal(result.lang, lang, url);
+    assert(result.heading && result.body, url);
+    assert.equal(result.join, joinLink, url);
+    for (const [i, menu] of result.menu.entries()) {
+      for (const href of [actions, archive, courts, guides, aboutLink, ...(i ? [joinLink] : [])]) {
+        assert(menu.includes(href), url + ' menu ' + i + ' missing ' + href);
+      }
+    }
+    for (const [locale, [name]] of Object.entries(locales)) {
+      const base = locale === 'pl' ? '/' : '/' + locale + '/';
+      const translated = base + name + '/' + url.slice(archive.length);
+      assert.equal(result.languages[locale], isHome || !fs.existsSync(file(translated)) ? base : translated, url);
+    }
+    for (const target of result.targets) {
+      const [pathname, hash] = target.split('#');
+      const dest = file(pathname);
+      assert(fs.existsSync(dest), url + ' → ' + target);
+      if (hash) {
+        const ids = [...fs.readFileSync(dest, 'utf8').matchAll(/\sid=["']?([^\s"'>]+)/g)];
+        assert(ids.some(m => m[1] === decodeURIComponent(hash)), url + ' → ' + target);
+      }
+    }
+    // Sample the responsive breakpoints and mobile menu once per layout and language.
+    if (!isHome && url !== articles[0]) continue;
+    if (isHome) {
+      assert(result.targets.includes(about) && result.targets.includes(join), url);
+      await page.locator('.opening a[href="#dzialania"]').click();
+      assert.equal(await page.locator(':target').getAttribute('id'), 'dzialania');
+      await page.locator('.menumob summary').click();
+      await page.locator('.menumob .topjoin').click();
+      assert.equal(await page.locator(':target').getAttribute('id'), 'udzial');
+    }
+    for (const width of [390, 768, 1081, 1440, 320]) {
+      await page.setViewportSize({ width, height: 844 });
+      assert.equal(await page.evaluate(() => document.documentElement.scrollWidth), width, url);
+    }
+    await page.locator('.menumob summary').click();
+    assert(await page.locator('.menumob nav').isVisible());
+    assert.equal(await page.evaluate(() => document.documentElement.scrollWidth), 320, url + ' mobile menu');
+    await page.locator('.menumob a[href="' + aboutLink + '"]').click();
+    await page.waitForURL(isHome ? home + '#o-nas' : about);
+  }
+  await page.close();
+  console.log(lang, 'home and', articles.length, 'publications passed');
+}
+
+chromium.launch(process.env.CHROME_BIN ? { executablePath: process.env.CHROME_BIN } : { channel: 'chrome' })
+  .then(async browser => {
+    try {
+      const context = await browser.newContext({ baseURL: origin, viewport: { width: 320, height: 844 }, reducedMotion: 'reduce' });
+      context.setDefaultTimeout(6000);
+      await context.route('**/*', route => {
+        const url = new URL(route.request().url());
+        if (url.origin !== origin) return route.abort();
+        const target = file(url.pathname);
+        if (!fs.existsSync(target)) {
+          errors.push(url.pathname);
+          return route.abort();
+        }
+        return route.fulfill({ path: target });
+      });
+      await Promise.all(Object.keys(locales).map(lang => checkLocale(context, lang)));
+      assert.deepEqual(errors, []);
+    } finally { await browser.close(); }
+  }).catch(error => { console.error(error); process.exitCode = 1; });

@@ -322,6 +322,18 @@ catalogue_empty = "Нічога не знойдзена"
 catalogue_showall = "Паказаць усе матэрыялы"
 
 # Publications and case histories
+publication_read = "Чытаць публікацыю"
+publication_announcement = "Чытаць анонс"
+publication_team = "Каманда Tu Żyjemy"
+publication_copy = "Скапіяваць спасылку"
+publication_share = "Падзяліцца"
+publication_share_failed = "Не ўдалося падзяліцца. Скапіюйце спасылку."
+publication_manual = "Скапіюйце ўручную"
+publication_followups = "Што было пасля сустрэчы?"
+publication_related = "Звязаныя публікацыі"
+publication_zoom = "Павялічыць схему"
+publication_scroll = "Пракруціце табліцу па гарызанталі ↔"
+
 archive_all = "Усе"
 archive_search = "Пошук публікацый…"
 archive_filters = "Фільтры публікацый"
