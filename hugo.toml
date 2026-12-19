@@ -125,7 +125,7 @@ summaryLength = 30
     weight = 3
     title = "Tu Żyjemy"
     [languages.en.params]
-      opis = "A knowledge base and shared actions for migrants' rights."
+      opis = "Practical resources and collective action for migrants’ rights."
     [languages.en.permalinks.page]
       publikacje = "/publications/:contentbasename/"
       wzory = "/templates/:contentbasename/"
