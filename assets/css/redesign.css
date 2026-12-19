@@ -315,6 +315,25 @@ h1 span::after, .joincopy em::after {
   .issuelinks .link { font-size: clamp(15px, 4.1vw, 16px) }
 }
 
+/* Keep links directly below the paragraph when the translated heading is taller. */
+@media (min-width: 701px) {
+  .issue:is(:lang(ru), :lang(uk), :lang(be), :lang(en)) .wrap {
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: auto 1fr;
+    gap: 14px 5%;
+  }
+  .issue:is(:lang(ru), :lang(uk), :lang(be), :lang(en)) .issuehead h2 {
+    font-size: min(3.28vw, 46px);
+    line-height: 1.13;
+  }
+}
+@media (min-width: 701px) and (max-width: 930px) {
+  .issue:is(:lang(ru), :lang(uk), :lang(be), :lang(en)) .wrap { grid-template-columns: 44fr 56fr; gap: 12px 4% }
+  .issue:is(:lang(ru), :lang(uk), :lang(be), :lang(en)) .issuehead { grid-row: span 2 }
+  .issue:is(:lang(ru), :lang(uk), :lang(be), :lang(en)) .issuehead h2 { font-size: 4.1vw }
+  .issue:is(:lang(ru), :lang(uk), :lang(be), :lang(en)) p { grid-area: auto }
+}
+
 /* Each object keeps the optical scale and position of the approved artwork. */
 .spot { display: block; position: relative; aspect-ratio: 1; mix-blend-mode: multiply }
 .spot img { position: absolute; top: 0; left: 0 }
