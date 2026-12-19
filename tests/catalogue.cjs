@@ -74,9 +74,9 @@ async function checkLanguage(page, lang, paths) {
     assert.equal(await page.locator('.catalogue-notes .notice').count(), index === 0 ? 0 : 1);
     assert.equal(await page.locator('meta[name=referrer]').getAttribute('content'), 'no-referrer');
     assert.equal(await page.locator('script[data-goatcounter]').count(), 0);
-    const menus = '.wide, .menumob nav, footer nav';
+    const menus = '.wide, .menumob nav';
     const active = await page.locator(menus).locator('a[aria-current]').evaluateAll(links => links.map(a => a.pathname));
-    assert.deepEqual(active, [hub, hub, hub]);
+    assert.deepEqual(active, [hub, hub]);
     for (const width of [320, 390, 768, 1080, 1081, 1440]) {
       await page.setViewportSize({ width, height: 844 });
       await page.evaluate(() => document.fonts.ready);

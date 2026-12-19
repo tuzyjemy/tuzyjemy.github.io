@@ -28,7 +28,7 @@ async function check(browser) {
     await page.goto(route);
     const prefix = route === '/o-nas/' ? '/' : route.slice(0, 4);
     const current = 'a[aria-current="page"]';
-    for (const nav of ['.wide', '.menumob', 'footer nav']) {
+    for (const nav of ['.wide', '.menumob']) {
       assert.equal(await page.locator(nav + ' ' + current).getAttribute('href'), route);
     }
     assert.deepEqual(await page.locator('.languages a').evaluateAll(as => as.map(a => a.pathname)), routes);

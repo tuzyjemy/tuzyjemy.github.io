@@ -61,7 +61,6 @@ summaryLength = 30
 # ---------------------------------------------------------------------------
 [params]
   # Zmień na własne dane przed publikacją.
-  telegram = "https://t.me/tu_zyjemy"
   email = "contact@tuzyjemy.pl"
   phone = "+48 730 927 292"
   # Wydarzenie, na które zbieramy zgłoszenia, ustawia się w
@@ -91,6 +90,10 @@ summaryLength = 30
     name = "Threads"
     account = "@tuzyjemy"
     url = "https://www.threads.com/@tuzyjemy"
+  [[params.social]]
+    name = "Telegram"
+    account = "@tu_zyjemy"
+    url = "https://t.me/tu_zyjemy"
   [[params.social]]
     name = "X"
     account = "@tu_zyjemy"

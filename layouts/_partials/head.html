@@ -102,7 +102,7 @@
        go od razu, nie czekając na arkusz stylów. */ -}}
 <link rel="preload" href="{{ "fonts/inter/inter-latin-wght-normal.woff2" | relURL }}" as="font" type="font/woff2" crossorigin>
 
-{{ with resources.Get "css/main.css" | minify | fingerprint }}
+{{ with slice (resources.Get "css/main.css") (resources.Get "css/footer.css") | resources.Concat "css/legacy.css" | minify | fingerprint }}
   <link rel="stylesheet" href="{{ .RelPermalink }}" integrity="{{ .Data.Integrity }}">
 {{ end }}
 {{ end }}

@@ -4,7 +4,7 @@
 button,input {font:inherit;color:inherit;background:none;border:0;padding:0;min-width:0}
 button {cursor:pointer}
 button:focus-visible {outline:3px solid var(--accent);outline-offset:3px}
-.head nav [aria-current],.foot nav [aria-current] {color:var(--accent);text-decoration:underline 2px;text-underline-offset:.48em}
+.head nav [aria-current] {color:var(--accent);text-decoration:underline 2px;text-underline-offset:.48em}
 .catalog {padding:clamp(22px,2.1vw,36px) 0 0;border-bottom:1px solid var(--ink);min-height:64vh;overflow-wrap:anywhere}
 .catalog-head,.toolbar,.finder,.filters,.summary,.stamp,.actions,.actions a,.actions button,#restart {display:flex;align-items:center}
 .catalog-head,.toolbar {justify-content:space-between}

@@ -90,8 +90,8 @@ async function checkPage(page, lang, url, title, keys) {
   assert.equal(await page.locator('.reading details[open], .reading .link-lang').count(), 0);
   assert.equal(await page.locator('[data-copy]').count(), keys.length);
   assert.equal(await page.locator('.doc-label').count(), keys.length === 2 ? 2 : 0);
-  const hubLinks = '.hub, .ends a:first-child, .wide [aria-current], .menumob nav [aria-current], footer nav [aria-current]';
-  assert.deepEqual(await page.locator(hubLinks).evaluateAll(links => links.map(a => a.pathname)), Array(5).fill(hubs[lang]));
+  const hubLinks = '.hub, .ends a:first-child, .wide [aria-current], .menumob nav [aria-current]';
+  assert.deepEqual(await page.locator(hubLinks).evaluateAll(links => links.map(a => a.pathname)), Array(4).fill(hubs[lang]));
   const related = await page.locator('.related').evaluate(a => a.pathname);
   assert(related !== url && Object.hasOwn(documents, related.split('/').at(-2)));
   if (url.includes('zaswiadczenie')) assert(!related.includes('skarga-wsa'));

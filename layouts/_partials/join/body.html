@@ -45,6 +45,18 @@
     {{ end }}
   </div>
 </div>
+<section class="resources">
+  <div id="pobytrack" tabindex="-1">
+    <h2>Kalendarz pobytu</h2>
+    <p>{{ $copy.calendar }}</p>
+    <a class="external" href="https://t.me/pobytrack">{{ $copy.regions }} @pobytrack{{ if not .plain }}{{ partial "redesign/arrow.html" "out" }}{{ end }}</a>
+  </div>
+  <div id="guides" tabindex="-1">
+    <h2>{{ $copy.individual }}</h2>
+    <p>{{ $page.RenderString $copy.guide }}</p>
+    <a class="external" href="{{ partial "href.html" "/pomoc/" }}">{{ $copy.all_guides }}{{ if not .plain }}{{ partial "redesign/arrow.html" "right" }}{{ end }}</a>
+  </div>
+</section>
 <section class="reach-us" id="contact" tabindex="-1">
   <div>
     <h2 id="contact-heading" tabindex="-1">{{ i18n "contact" }}</h2>
@@ -62,21 +74,8 @@
     <div class="newslink">
       <p>{{ $copy.news }}</p>
       <div class="profile-links">
-        {{ with $params.telegram }}<a href="{{ . }}">Telegram</a>{{ end }}
         {{ range $params.social }}<a href="{{ .url }}">{{ .name }}</a> {{ end }}
       </div>
     </div>
-  </div>
-</section>
-<section class="resources">
-  <div id="pobytrack" tabindex="-1">
-    <h2>Kalendarz pobytu</h2>
-    <p>{{ $copy.calendar }}</p>
-    <a class="external" href="https://t.me/pobytrack">{{ $copy.regions }} @pobytrack{{ if not .plain }}{{ partial "redesign/arrow.html" "out" }}{{ end }}</a>
-  </div>
-  <div id="guides" tabindex="-1">
-    <h2>{{ $copy.individual }}</h2>
-    <p>{{ $page.RenderString $copy.guide }}</p>
-    <a class="external" href="{{ partial "href.html" "/pomoc/" }}">{{ $copy.all_guides }}{{ if not .plain }}{{ partial "redesign/arrow.html" "right" }}{{ end }}</a>
   </div>
 </section>

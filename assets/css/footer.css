@@ -1,0 +1,61 @@
+.foot, .foot .contact, .foot .social-links, .foot .legal, .foot a {
+  display: flex;
+  align-items: center;
+}
+.foot {
+  --brand: clamp(120px, 11vw, 150px);
+  justify-content: space-between;
+  gap: 12px;
+  padding-block: 20px;
+  font-size: 15px;
+  font-weight: 500;
+}
+.foot a { min-height: 44px }
+.foot a:not(.brand) {
+  white-space: nowrap;
+  text-decoration: underline 1px;
+  text-underline-offset: .22em;
+}
+.foot a:hover { color: var(--accent) }
+.foot .contact { gap: 18px; font-size: 16px; font-weight: 600 }
+.foot .contact-link { font-size: 13px; font-weight: 650; letter-spacing: .08em; text-transform: uppercase }
+@media (min-width: 1081px) {
+  .foot a.contact-link:not(:hover, :focus-visible) { text-decoration: none }
+}
+.foot .social-links a { justify-content: center; width: 42px }
+.foot .social-links svg { width: 19px; height: 19px }
+.foot .legal { gap: 20px; color: var(--muted) }
+.foot .legal svg, .foot .legal .cc-mark { display: none }
+
+@media (max-width: 1140px) {
+  .foot { font-size: 14px }
+  .foot .contact { gap: 12px; font-size: 15px }
+  .foot .social-links a { width: 36px }
+  .foot .legal { gap: 14px }
+}
+@media (max-width: 1080px) {
+  .foot .contact a:not(.contact-link) { display: none }
+  .foot .contact-link { font-size: 16px; font-weight: 600; letter-spacing: normal; text-transform: none }
+}
+@media (max-width: 760px) {
+  .foot { padding-block: 12px }
+  .foot .social-links { display: none }
+}
+@media (max-width: 560px) {
+  .foot { --brand: clamp(100px, 30vw, 132px); gap: 6px }
+  .foot .legal { gap: 0; margin-right: -10px }
+  .foot .legal a { width: 44px; justify-content: center; text-decoration: none }
+  .foot .legal a span { display: none }
+  .foot .legal svg { display: block }
+  .foot .legal .cc-mark {
+    display: grid;
+    place-items: center;
+    width: 21px;
+    height: 21px;
+    border: 1.7px solid;
+    border-radius: 50%;
+    font-size: 10px;
+    font-weight: 750;
+    letter-spacing: -.05em;
+  }
+}

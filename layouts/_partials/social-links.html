@@ -1,10 +1,5 @@
-{{- $profiles := slice -}}
-{{- with .Site.Params.telegram -}}
-  {{- $profiles = $profiles | append (dict "name" "Telegram" "url" . "account" (printf "@%s" (path.Base .))) -}}
-{{- end -}}
-{{- $profiles = $profiles | append .Site.Params.social -}}
 <div class="social-links">
-  {{ range $profiles }}
+  {{ range .Site.Params.social }}
     {{ $label := printf "%s · %s" .name .account }}
     {{ $icon := resources.Get (printf "icons/%s.svg" (lower .name)) }}
     <a href="{{ .url }}" rel="me noopener" aria-label="{{ $label }}" title="{{ $label }}">

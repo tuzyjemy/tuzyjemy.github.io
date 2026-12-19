@@ -22,6 +22,33 @@ async function checkLocale(context, lang) {
   const home = lang === 'pl' ? '/' : '/' + lang + '/';
   const [archive, about, courts, guides, proposals] = locales[lang].map(slug => home + slug + '/');
   const join = home + 'dolacz/';
+  for (const route of [home, join, join + '#contact', home + 'tematy/']) {
+    await page.goto(route);
+    const joining = route.startsWith(join);
+    assert.equal(await page.locator('footer nav').count(), 0);
+    assert.equal(await page.locator('footer .legal a').count(), 2);
+    assert.equal(await page.locator('footer .contact, footer .social-links').count(), joining ? 0 : 2);
+    const profiles = page.locator(joining ? '#contact .profile-links a' : 'footer .social-links a');
+    assert.deepEqual(await profiles.evaluateAll(links => links.map(a => a.hostname)),
+      ['www.facebook.com', 'www.instagram.com', 'www.threads.com', 't.me', 'x.com'], route);
+    if (joining) {
+      assert.equal(await page.locator('.resources + #contact:last-child').count(), 1);
+    } else {
+      assert.equal(await page.locator('.foot .contact-link').getAttribute('href'), join + '#contact');
+    }
+    for (const width of [320, 390, 561, 761, 1024, 1081, 1141, 1440]) {
+      await page.setViewportSize({ width, height: 844 });
+      await page.evaluate(() => document.fonts.ready);
+      const row = await page.locator('.foot a:visible').evaluateAll(links => {
+        const rects = links.map(a => a.getBoundingClientRect());
+        return rects.length >= 3 && rects.every((r, i) =>
+          r.left >= 0 && r.right <= innerWidth && Math.abs(r.y - rects[0].y) < 1 &&
+          (!i || r.left >= rects[i - 1].right));
+      });
+      assert(row, route + ' footer at ' + width);
+    }
+  }
+  await page.setViewportSize({ width: 320, height: 844 });
   const folder = path.dirname(file(archive));
   const articles = fs.readdirSync(folder, { recursive: true })
     .filter(name => name !== 'index.html' && name.endsWith(path.sep + 'index.html'))
@@ -40,7 +67,7 @@ async function checkLocale(context, lang) {
         lang: document.documentElement.lang.split('-')[0],
         heading: document.querySelector(isHome ? '.opening h1' : '.publication h1')?.textContent.trim(),
         body: !!document.querySelector(isHome ? '.opening .welcome' : '.publication .prose'),
-        menu: ['.wide', '.menumob nav', '.foot nav'].map(links),
+        menu: ['.wide', '.menumob nav'].map(links),
         join: document.querySelector('.head > .topjoin')?.getAttribute('href'),
         languages: Object.fromEntries([...document.querySelectorAll('.languages a[hreflang]')]
           .filter(a => a.origin === location.origin)
