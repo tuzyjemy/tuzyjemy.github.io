@@ -1,5 +1,5 @@
 ---
-title: Joint recommendations for a more efficient residence permit process
+title: Joint recommendations for a more efficient system of granting legal residence
 description: Tu Żyjemy contributed alongside the Polish Migration Forum and a broad group of organisations, experts and migrant communities.
 date: 2026-09-21
 instytucje:
