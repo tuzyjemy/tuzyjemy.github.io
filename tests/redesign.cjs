@@ -32,7 +32,6 @@ async function checkLocale(context, lang) {
   for (const url of [home, ...articles]) {
     const isHome = url === home;
     await page.goto(url);
-    const joinLink = isHome ? '#udzial' : join;
     const result = await page.evaluate(async isHome => {
       await document.fonts.ready;
       const links = selector => [...document.querySelectorAll(selector + ' a')].map(a => a.getAttribute('href'));
@@ -53,9 +52,9 @@ async function checkLocale(context, lang) {
     assert.equal(result.width, 320, url);
     assert.equal(result.lang, lang, url);
     assert(result.heading && result.body, url);
-    assert.equal(result.join, joinLink, url);
+    assert.equal(result.join, join, url);
     for (const [i, menu] of result.menu.entries()) {
-      assert.deepEqual(menu, [proposals, archive, courts, guides, about, ...(i ? [joinLink] : [])], url + ' menu ' + i);
+      assert.deepEqual(menu, [proposals, archive, courts, guides, about, ...(i ? [join] : [])], url + ' menu ' + i);
     }
     for (const [locale, [name]] of Object.entries(locales)) {
       const base = locale === 'pl' ? '/' : '/' + locale + '/';
@@ -107,7 +106,8 @@ async function checkLocale(context, lang) {
       await page.goto(home);
       await page.locator('.menumob summary').click();
       await page.locator('.menumob .topjoin').click();
-      assert.equal(await page.locator(':target').getAttribute('id'), 'udzial');
+      await page.waitForURL(join);
+      await page.goto(home);
     }
     for (const width of [390, 768, 1081, 1440, 320]) {
       await page.setViewportSize({ width, height: 844 });
