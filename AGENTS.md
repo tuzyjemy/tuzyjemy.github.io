@@ -223,9 +223,12 @@ in that file). `pr-build.yml` builds pull requests. Custom domain via `static/CN
   five files. When you change a number, grep all languages for the old one.
 - **Don't widen scope silently.** Removing an obsolete call-to-action from a chronicle
   entry is not licence to remove the same link where it's a live call to action.
-- After verifying the requested changes, commit and push them immediately
-  unless the user asks to keep them local. Include only changes for the
-  current task. For website releases, verify the GitHub Pages deployment.
+- After verification, commit only the requested changes and push directly
+  to `main` without opening a pull request. If the user requests a preview
+  or local changes only, wait for their publication instruction. Use the
+  existing repository permissions and a normal fast-forward push. Never
+  force-push or change branch protections for a release. Verify the GitHub
+  Pages deployment and the affected pages on `https://tuzyjemy.pl/`.
 
 ## Layout
 
