@@ -218,6 +218,7 @@ collections:
               - { name: illustration, label: Opis ilustracji, widget: string, i18n: true }
               - { name: status, label: Status inicjatywy, widget: string, i18n: true }
               - { name: petition, label: Tytuł o petycji, widget: string, i18n: true }
+              - { name: petition_alt, label: Opis ilustracji petycji, widget: string, i18n: true }
               - { name: petition_text, label: Petycja, widget: markdown, i18n: true }
               - { name: signatures, label: Odnośnik do zbiórki, widget: string, i18n: true }
               - { name: protest, label: Tytuł o proteście, widget: string, i18n: true }
@@ -226,9 +227,11 @@ collections:
               - { name: protest_text, label: Protest, widget: markdown, i18n: true }
               - { name: report, label: Odnośnik do relacji, widget: string, i18n: true }
               - { name: courts, label: Tytuł o orzeczeniach, widget: string, i18n: true }
+              - { name: courts_alt, label: Opis ilustracji orzeczeń, widget: string, i18n: true }
               - { name: courts_text, label: Orzeczenia, widget: markdown, i18n: true }
               - { name: search, label: Odnośnik do bazy, widget: string, i18n: true }
               - { name: team, label: Tytuł o zespole, widget: string, i18n: true }
+              - { name: team_alt, label: Opis ilustracji zespołu, widget: string, i18n: true }
               - { name: team_text, label: Zespół, widget: markdown, i18n: true }
               - { name: news, label: Tytuł o publikacjach, widget: string, i18n: true }
               - { name: latest, label: Odnośnik do publikacji, widget: string, i18n: true }
