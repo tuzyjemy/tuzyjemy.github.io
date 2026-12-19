@@ -1,8 +1,8 @@
 ---
 title: Take action with us
-description: Tell us about a problem, offer your help or suggest something we could do together. See how to write your first message to Tu Żyjemy.
+description: Tell us about a problem, offer your help or suggest something we could do together.
 date: 2026-08-01
-lastmod: 2026-12-18
+lastmod: 2026-12-19
 layout: join
 redesign_page: join
 join:
@@ -11,11 +11,8 @@ join:
   media: Contact and press
   wait: How long do others wait for a decision?
   choose: How would you like to take part?
-  funds: We don’t raise funds.
-  example: Sample message
-  copy_example: Copy example
+  motivation: We all volunteer at Tu Żyjemy because we believe in what we do. None of us gets paid for this work.
   copy_address: Copy address
-  other: Other ways to reach us
   back: Choose another way to take part
   notice: Please leave documents, case numbers and other people’s personal details out of your first message.
   invitation: Tell us what you would like to change or what we could do together. If you’re working on a news story, you can also call us.
@@ -30,20 +27,17 @@ join:
     hint: What could be better? What already works?
     category: Residents’ experiences
     heading: What’s happening and who does it affect?
-    description: Describe one situation. You don’t need to have a solution. If something works well at your local office, tell us about it. You can also share a link or suggest something we could do together.
-    message: It’s hard to get an appointment at the office in our city. Could we find out together how other cities handle bookings?
+    description: You don’t need to have a solution. You can share what works well at your local office, send a link or suggest something we could do together. [Write to us](#contact) about one situation you’ve experienced.
   volunteers:
     label: I can help
     hint: Translation, graphics, meetings
     category: Volunteering
     heading: Have a free evening?
-    description: Translate an invitation so more people can read it. You could also edit a draft, design a graphic, share our materials or help organise a meeting. Tell us what you can do and when you’re free.
-    message: I can translate a short text from Polish into Ukrainian. I have one free evening this week. Where can I start?
+    description: Translate an invitation so more people can read it. You could also edit a draft, design a graphic, share our materials or help organise a meeting. [Tell us](#contact) what you can do and when you’re free.
   organizations:
     label: We’d like to work together
     hint: Organisations and informal groups
     category: Organisations and groups
     heading: Suggest something we can do together
-    description: You could offer a room for one meeting, share an invitation, review a draft or support a specific action. **Taking part in one event doesn’t mean endorsing every position Tu Żyjemy takes.** Tell us what you’d like to do together.
-    message: We run a neighbourhood group and can offer a room for one meeting. Would that help?
+    description: You could offer a room for one meeting, share an invitation, review a draft or support a specific action. **Taking part in one event doesn’t mean endorsing every position Tu Żyjemy takes.** [Tell us](#contact) what you’d like to do together.
 ---

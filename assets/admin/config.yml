@@ -264,11 +264,8 @@ collections:
               - { name: media, label: "Link do kontaktu", widget: string, i18n: true }
               - { name: wait, label: "Link do statystyk", widget: string, i18n: true }
               - { name: choose, label: "Pytanie o udział", widget: string, i18n: true }
-              - { name: funds, label: "Informacja o zbiórkach", widget: string, i18n: true }
-              - { name: example, label: "Nagłówek przykładu", widget: string, i18n: true }
-              - { name: copy_example, label: "Kopiowanie przykładu", widget: string, i18n: true }
+              - { name: motivation, label: "Dlaczego działamy", widget: text, i18n: true }
               - { name: copy_address, label: "Kopiowanie adresu", widget: string, i18n: true }
-              - { name: other, label: "Pozostałe kontakty", widget: string, i18n: true }
               - { name: back, label: "Powrót do wyboru", widget: string, i18n: true }
               - { name: notice, label: "Ostrzeżenie o danych osobowych", widget: text, i18n: true }
               - { name: invitation, label: "Zaproszenie", widget: text, i18n: true }
@@ -288,7 +285,6 @@ collections:
                   - { name: category, label: "Kategoria", widget: string, i18n: true }
                   - { name: heading, label: "Nagłówek", widget: string, i18n: true }
                   - { name: description, label: "Opis", widget: markdown, i18n: true }
-                  - { name: message, label: "Przykładowa wiadomość", widget: text, i18n: true }
               - name: volunteers
                 label: Wolontariat
                 widget: object
@@ -299,7 +295,6 @@ collections:
                   - { name: category, label: "Kategoria", widget: string, i18n: true }
                   - { name: heading, label: "Nagłówek", widget: string, i18n: true }
                   - { name: description, label: "Opis", widget: markdown, i18n: true }
-                  - { name: message, label: "Przykładowa wiadomość", widget: text, i18n: true }
               - name: organizations
                 label: Organizacje
                 widget: object
@@ -310,7 +305,6 @@ collections:
                   - { name: category, label: "Kategoria", widget: string, i18n: true }
                   - { name: heading, label: "Nagłówek", widget: string, i18n: true }
                   - { name: description, label: "Opis", widget: markdown, i18n: true }
-                  - { name: message, label: "Przykładowa wiadomość", widget: text, i18n: true }
 
   # =========================================================== OPISY SEKCJI
   # Pliki _index.<język>.md — tekst nad listą wpisów. W kolekcjach z wpisami

@@ -1,8 +1,8 @@
 ---
 title: Działaj z nami
-description: Opisz problem, zaproponuj pomoc lub wspólne działanie. Zobacz, jak napisać pierwszą wiadomość do Tu Żyjemy.
+description: Opisz problem, zaproponuj pomoc lub wspólne działanie.
 date: 2026-08-01
-lastmod: 2026-12-18
+lastmod: 2026-12-19
 layout: join
 redesign_page: join
 join:
@@ -11,11 +11,8 @@ join:
   media: Kontakt i media
   wait: Ile inni czekają na decyzję?
   choose: Jak chcesz się włączyć?
-  funds: Nie zbieramy pieniędzy.
-  example: Przykład wiadomości
-  copy_example: Kopiuj przykład
+  motivation: W Tu Żyjemy działamy dla idei. Nikt z nas nie otrzymuje za to wynagrodzenia.
   copy_address: Kopiuj adres
-  other: Inne formy kontaktu
   back: Wybierz inną formę udziału
   notice: W pierwszej wiadomości nie przesyłaj dokumentów, numeru sprawy ani danych osobowych innych osób.
   invitation: Napisz, co warto zmienić lub co możemy zrobić razem. Jeśli przygotowujesz materiał prasowy, możesz też zadzwonić.
@@ -30,20 +27,17 @@ join:
     hint: Co warto zmienić? Co już działa?
     category: Głos mieszkańców
     heading: Co się dzieje i kogo to dotyczy?
-    description: Opisz jedną sytuację. Nie musisz mieć gotowego rozwiązania. Jeśli wiesz, co sprawdziło się w Twoim urzędzie, podziel się tym z nami. Możesz też przesłać link lub zaproponować wspólne działanie.
-    message: W naszym mieście trudno umówić wizytę w urzędzie. Może razem sprawdzimy, jak to działa w innych miastach?
+    description: Nie musisz mieć gotowego rozwiązania. Możesz opowiedzieć, co sprawdziło się w Twoim urzędzie, przesłać link lub zaproponować wspólne działanie. [Napisz do nas](#contact) i opisz jedną sytuację.
   volunteers:
     label: Mogę pomóc
     hint: Tłumaczenia, grafika, spotkania
     category: Wolontariat
     heading: Masz jeden wolny wieczór?
-    description: Przetłumacz zaproszenie, żeby więcej osób mogło je przeczytać. Możesz też poprawić tekst, przygotować grafikę, udostępnić materiał lub pomóc przy spotkaniu. Napisz, co umiesz i kiedy masz czas.
-    message: Mogę przetłumaczyć krótki tekst z polskiego na ukraiński. Mam jeden wolny wieczór w tym tygodniu. Od czego mogę zacząć?
+    description: Przetłumacz zaproszenie, żeby więcej osób mogło je przeczytać. Możesz też poprawić tekst, przygotować grafikę, udostępnić materiał lub pomóc przy spotkaniu. [Napisz nam](#contact), co umiesz i kiedy masz czas.
   organizations:
     label: Chcemy działać razem
     hint: Organizacje i grupy nieformalne
     category: Organizacje i grupy
     heading: Zaproponujcie wspólne działanie
-    description: Możecie udostępnić salę na jedno spotkanie, przekazać zaproszenie, skonsultować materiał lub poprzeć konkretną akcję. **Udział w jednym wydarzeniu nie oznacza poparcia dla wszystkich stanowisk Tu Żyjemy.** Napiszcie, co chcecie zrobić razem z nami.
-    message: Prowadzimy grupę sąsiedzką. Możemy udostępnić salę na jedno spotkanie. Czy przyda się Wam taka pomoc?
+    description: Możecie udostępnić salę na jedno spotkanie, przekazać zaproszenie, skonsultować materiał lub poprzeć konkretną akcję. **Udział w jednym wydarzeniu nie oznacza poparcia dla wszystkich stanowisk Tu Żyjemy.** [Napiszcie nam](#contact), co możemy zrobić razem.
 ---

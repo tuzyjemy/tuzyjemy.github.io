@@ -33,6 +33,11 @@ async function checkLocale(context, lang) {
       ['www.facebook.com', 'www.instagram.com', 'www.threads.com', 't.me', 'x.com'], route);
     if (joining) {
       assert.equal(await page.locator('.resources + #contact:last-child').count(), 1);
+      assert.equal(await page.locator('.picker .answer > p').count(), 3);
+      assert.equal(await page.locator('.picker .example, .picker .copy, .picker a[href^="mailto:"]').count(), 0);
+      assert.equal(await page.locator('.answer p a[href="#contact"]').count(), 3);
+      assert.equal(await page.locator('#contact .addresses + #first-message').count(), 1);
+      assert(await page.locator('#contact .addresses .copy').isVisible());
     } else {
       assert.equal(await page.locator('.foot .contact-link').getAttribute('href'), join + '#contact');
     }

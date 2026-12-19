@@ -33,7 +33,7 @@
   aspect-ratio: 2/1;
   object-fit: contain;
 }
-.shortcuts, .send, .addresses, .ex-head { display: flex; align-items: center; flex-wrap: wrap; gap: 0 26px }
+.shortcuts, .addresses { display: flex; align-items: center; flex-wrap: wrap; gap: 0 26px }
 .shortcuts { align-self: start }
 .join .jump, .join .external {
   font-size: var(--ui);
@@ -53,10 +53,6 @@
   text-transform: uppercase;
 }
 .join .fine, .join .newslink { color: var(--muted); font-size: var(--small); line-height: 1.5 }
-.example { margin-top: 18px; border-left: 3px solid var(--accent); padding-left: 22px }
-.ex-head { gap: 0 18px; justify-content: space-between; margin-bottom: 4px }
-.ex-head .eyebrow { color: var(--muted) }
-.words { font-size: clamp(18px, 1.45vw, 22px); line-height: 1.47; user-select: text }
 .copy {
   background: none;
   border: none;
@@ -72,15 +68,6 @@
 .copy:hover { text-decoration: underline }
 .feedback:empty { display: none }
 .feedback { color: var(--accent); font-size: 15px; flex-basis: 100% }
-.send { margin-top: 14px; gap: 0 24px }
-.send .mail {
-  display: inline-flex;
-  align-items: center;
-  min-height: 44px;
-  font-weight: 650;
-  font-size: 19px;
-}
-.send+.fine { margin-top: 3px }
 .reach-us, .resources {
   display: grid;
   grid-template-columns: 1fr 1.36fr;
@@ -150,15 +137,19 @@
 }
 .picker nav p { margin-top: 17px }
 .answer h2 { margin: 9px 0 12px }
+.answer a { white-space: nowrap; font-weight: 600 }
 .answer+.answer { margin-top: 40px }
 .join:not(.enhanced) #contact { scroll-margin-top: 145px }
 .join:not(.enhanced) #contact-heading { scroll-margin-top: 180px }
-.join .ex-head strong { font-weight: 680 }
 .join .pitch h1 span { max-width: 100% }
 .join .pitch h1 { text-wrap: balance }
 .join .answer:focus-visible h2 { text-decoration: underline 2px var(--accent); text-underline-offset: .2em }
 .enhanced .answer+.answer { margin-top: 0 }
 .again { display: none }
+
+@media (min-width: 761px) {
+  .enhanced .picker > div { align-self: center }
+}
 
 @media (max-width: 1050px) {
   .addresses a:last-child { margin-left: 0 }
@@ -189,12 +180,7 @@
   .again { display: block; margin-top: 8px }
   .again .arrow { transform: rotate(-90deg) }
   .answer h2 { margin: 6px 0 10px }
-  .example { padding-left: 13px; margin-top: 14px }
-  .ex-head { gap: 0 10px }
-  .ex-head .eyebrow { font-size: 11px; letter-spacing: .055em }
   .copy { font-size: 14px; gap: 4px }
-  .send { margin-top: 10px }
-  .send .mail { min-height: 38px }
   .reach-us { gap: 10px }
   .addresses { gap: 0 14px }
   .addresses a, .addresses a:last-child { font-size: 19px }
@@ -216,5 +202,4 @@
   .join .pitch p { margin-top: 13px }
   .picker small { font-size: 14px }
   .picker nav a, .picker nav a:first-child { padding: 10px 0; font-size: 19px }
-  .ex-head { flex-direction: column; align-items: start }
 }

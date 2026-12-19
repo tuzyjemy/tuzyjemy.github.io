@@ -3,8 +3,6 @@
 const join = document.querySelector('.join');
 const choices = Array.from(join.querySelectorAll('#choices a'));
 const answers = choices.map(link => document.getElementById(link.hash.slice(1)));
-const notice = document.getElementById('first-message');
-const send = join.querySelector('.send');
 const addresses = join.querySelector('.addresses');
 
 function selectAnswer(answer) {
@@ -23,16 +21,11 @@ function restoreSection(focus) {
   for (const link of document.querySelectorAll('.languages a[hreflang]')) {
     link.hash = target && join.contains(target) ? target.id : '';
   }
-  // Keep the same advice next to the email address used for this entry point.
-  const contact = target?.id === 'contact' || target?.id === 'contact-heading';
-  const anchor = contact ? addresses : send;
-  if (anchor.nextElementSibling !== notice) anchor.after(notice);
   if (!focus || !target || !join.contains(target)) return;
 
   target.focus({preventScroll: true});
   const rect = target.getBoundingClientRect();
-  const end = answers.includes(target) ? notice.getBoundingClientRect().bottom : rect.bottom;
-  if (!answers.includes(target) || rect.top < 0 || end > innerHeight) {
+  if (!answers.includes(target) || rect.top < 0 || rect.bottom > innerHeight) {
     target.scrollIntoView({block: 'start'});
   }
 }
@@ -51,8 +44,9 @@ join.classList.add('enhanced');
 window.addEventListener('hashchange', () => restoreSection(true));
 if (location.hash) document.fonts.ready.then(() => restoreSection(true));
 
-for (const button of join.querySelectorAll('.copy')) {
-  const source = button.closest('.example, .addresses').querySelector('[data-copy-source]');
+const button = addresses.querySelector('.copy');
+if (button) {
+  const source = addresses.querySelector('[data-copy-source]');
   const feedback = button.nextElementSibling;
   let timeout;
   button.hidden = false;
