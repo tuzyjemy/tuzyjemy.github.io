@@ -6,7 +6,7 @@
   <meta name="robots" content="noindex, follow">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>{{ i18n "missing_title" }} · {{ site.Title }}</title>
-  <link rel="icon" href="{{ "favicon.svg" | relURL }}" type="image/svg+xml">
+  {{ partial "icons.html" . }}
   {{ $shared := resources.Get "css/redesign.css" | resources.ExecuteAsTemplate "css/redesign.css" . }}
   {{ range slice $shared (resources.Get "css/not-found.css") }}
     {{ with . | minify | fingerprint }}

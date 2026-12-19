@@ -223,7 +223,9 @@ in that file). `pr-build.yml` builds pull requests. Custom domain via `static/CN
   five files. When you change a number, grep all languages for the old one.
 - **Don't widen scope silently.** Removing an obsolete call-to-action from a chronicle
   entry is not licence to remove the same link where it's a live call to action.
-- The user handles `git commit` and `git push` themselves unless they ask otherwise.
+- After verifying the requested changes, commit and push them immediately
+  unless the user asks to keep them local. Include only changes for the
+  current task. For website releases, verify the GitHub Pages deployment.
 
 ## Layout
 
