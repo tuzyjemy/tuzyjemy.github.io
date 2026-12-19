@@ -23,7 +23,7 @@ At the time of the meeting, the office was sending around 720 requests a week fo
 
 ## What happens after fingerprints are taken
 
-The Director explained that repeatedly sending documents after fingerprinting, but before receiving a request for documents at the substantive assessment stage, does not move a case forward in the queue. Formal reminders, known as ponaglenia, do not change its position in the office’s internal queue either.
+The Director explained that repeatedly sending documents after fingerprinting, but before receiving a request for documents at the substantive assessment stage, does not move a case forward in the queue. Formal requests to review delays (*ponaglenia*) do not change a case’s position in the office’s internal queue either.
 
 When an applicant receives a wezwanie do uzupełnienia braków merytorycznych, the case is already being assessed on its merits, in a separate queue. Submitting the requested documents does not send it back to the general queue of cases awaiting assessment.
 
@@ -63,7 +63,7 @@ A meeting between office representatives and the contractor upgrading Cudzoziemc
 
 ## CUKR and staff allocation
 
-The Director noted that few people are applying for CUKR and that this procedure is not yet widely used.
+The Director said that few people have applied for a CUKR residence card so far.
 
 At the next meeting, we will propose discussing whether some staff working on CUKR could be assigned to other cases.
 
@@ -97,7 +97,7 @@ As we [reported earlier](/publikacje/spotkanie-28-09-2026-rezultaty/), we have b
 
 At this meeting, we discussed the next step: whether applications prepared through the app with a complete, up-to-date set of documents could proceed straight to assessment on the merits. This could reduce repeated requests for documents and the waiting time during which documents become outdated.
 
-The Director reviewed the proposed process and said she was willing to see a demonstration of the app and assess whether the office could adopt it. She made no commitment to do so.
+The Director reviewed the proposed process and said she was willing to see a demonstration of the app and assess whether the office could adopt this way of processing applications. She made no commitment to do so.
 
 We were also told at the meeting that MSWiA is awaiting the results of our work. We hope this experience will help build effective cooperation between the administration and residents of the Pomeranian Voivodeship.
 

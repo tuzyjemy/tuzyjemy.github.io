@@ -60,9 +60,9 @@ Not everyone has the time and resources to act. But even the smallest steps, tak
 people, matter enormously.
 
 - **Join our Telegram group** — [@tu_zyjemy](https://t.me/tu_zyjemy). That’s where we plan our next steps.
-- **File a reminder (*ponaglenie*)** once the statutory deadline has passed — [template and instructions](/wzory/ponaglenie-bezczynnosc/).
+- **Submit a formal request to review the delay (*ponaglenie*)** once the statutory deadline has passed — [template and instructions](/wzory/ponaglenie-bezczynnosc/).
 - **Check when you can challenge an excessive delay in court** — [sample complaint to the WSA](/wzory/skarga-wsa-przewleklosc/). In our database, [96% of cases examined on the merits](/orzeczenia/) since October 2025 ended in the complainant's favour.
-- **Insist on a certificate on time** — it has its own seven-day deadline: [how to do it](/poradniki/zaswiadczenie-w-sprawie-pobytowej/).
+- **Insist that the office issue your certificate on time** — a separate seven-day deadline applies: [how to do it](/poradniki/zaswiadczenie-w-sprawie-pobytowej/).
 - **Follow our work** and join in.
 
 Another initiative worth supporting:

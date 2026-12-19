@@ -25,8 +25,8 @@ We submitted the petition to the Pomeranian Voivodeship Office on 24 June 2026. 
 The petition proposes changes to how the Department for Foreigners (WSC) works in six areas.
 
 1. **More case officers.** Increase the number of inspectors; report staffing, vacancies and changes since 2020; explain the role of pay, funding requests and measures within the Voivode’s powers.
-2. **Public statistics for each stage.** Show where waiting time accumulates, from registration and biometrics to decisions and correspondence; publish stage durations and cases with no action for over 30, 60 and 90 days. We proposed an automated dashboard or, at minimum, monthly reports.
-3. **Measurable FAMI project outcomes.** Explain which causes of delays the “Wzmocnienie zdolności Wojewody Pomorskiego…” project addresses, how spending relates to them and how reductions in waiting time will be assessed.
+2. **Public statistics for each stage.** Show where waiting time accumulates, from registration and biometrics to decisions and correspondence; publish the time taken at each stage and the number of cases in which no action has been taken for more than 30, 60 and 90 days. We proposed an automated dashboard or, at minimum, monthly reports.
+3. **Measurable FAMI project outcomes.** Explain which causes of delays the “Wzmocnienie zdolności Wojewody Pomorskiego…” project addresses, how spending relates to them and how the project’s impact on waiting times will be measured.
 4. **Earlier biometric appointments.** Consider booking at submission or immediately after registration; explain the reasons if this cannot be introduced.
 5. **Monitoring inactive cases.** Use data on long gaps in activity for internal oversight and corrective action.
 6. **Fewer repeated document requests.** Review practice and prepare guidance on art. 220 KPA so applicants do not resubmit information the authority can obtain itself.
@@ -45,13 +45,13 @@ The office reports that its 2026 requests to increase the payroll budget did not
 
 ### Waiting stages, statistics and biometrics
 
-According to the office, delays arise during both formal checks and substantive examination. It lacks tools to publish the requested statistics automatically; preparing them would require staff time. The letter does not specify a minimum set of data that could be published regularly or a start date.
+According to the office, delays arise during both formal checks and substantive examination. It lacks tools to publish the requested statistics automatically; preparing them would require staff time. The letter does not say what data the office could publish regularly or when it could start.
 
 The office says managers monitor case progress. Earlier biometric appointments would require diverting staff from examining applications, increasing the wait for decisions. The office made no commitment to change the booking process.
 
 ### The FAMI project and data access
 
-The FAMI response mainly lists information services: a helpline, in-person advice and email replies. **It does not measure their effect on processing times.** We still need to discuss how the spending addresses the causes of delays and how to measure the results.
+The FAMI response mainly lists information services: a helpline, in-person advice and email replies. **The letter gives no data on how these measures affect processing times.** We still need to discuss how the spending addresses the causes of delays and how to measure the results.
 
 The office challenges the wording of our art. 220 KPA request. It says its systems do not provide access to registers held by ZUS and the tax office (Urząd Skarbowy) and that it does not request documents to which it has public, direct access. No specific registers are named. We report the office’s position without determining the legality of individual document requests.
 
@@ -71,7 +71,7 @@ After a public signature drive, we submitted **three documents on 24 June 2026**
 
 ## Documents
 
-- [List of petitions from the Pomeranian Voivodeship Office](https://www.gov.pl/web/uw-pomorski/wykaz-petycji) - item WSC-IV.142.1.2026.DK
+- [Pomeranian Voivodeship Office’s register of petitions](https://www.gov.pl/web/uw-pomorski/wykaz-petycji) - item WSC-IV.142.1.2026.DK
 - [Full text of the petition (Google Docs)](https://docs.google.com/document/d/14KQVI8lg0ep01cJMPDG7UaixNoM9KaE5/edit)
 
 *Status as of 27 September 2026. We checked our summaries against the letters. The dates shown are those on the letters and may differ from when we received them. We have not independently verified whether the authorities put the measures they describe into practice.*

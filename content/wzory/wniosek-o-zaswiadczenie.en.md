@@ -27,9 +27,9 @@ Check exclusions, exemptions and the municipality’s account before paying. **P
 
 **Simple confirmation of filing** a submission or other documents in an individual administrative case is exempt ([cz. II ust. 21](https://eli.gov.pl/api/acts/DU/2026/1395/text.pdf), exemption pkt 9). You can ask for a receipt on your copy ([art. 63 § 4 KPA](https://eli.gov.pl/api/acts/DU/2025/1691/text.pdf)). A certificate of current status does not automatically qualify.
 
-**Świadczenie wychowawcze.** If the certificate is necessary to support this child benefit application, it no stamp duty is due ([art. 2 ust. 1 pkt 1 lit. c and pkt 5](https://eli.gov.pl/api/acts/DU/2026/1395/text.pdf)). Enclose the ZUS request if available. Check other ZUS matters separately, for example lit. b for social insurance.
+**Świadczenie wychowawcze.** If the certificate is needed to support your application for this child benefit, no stamp duty is due ([art. 2 ust. 1 pkt 1 lit. c and pkt 5](https://eli.gov.pl/api/acts/DU/2026/1395/text.pdf)). Enclose the ZUS request if available. Check other ZUS matters separately, for example lit. b for social insurance.
 
-If duty is due, pay when filing to the municipality where the issuing authority has its seat ([art. 6 and 12](https://eli.gov.pl/api/acts/DU/2026/1395/text.pdf)). Submit proof or a certified copy for the file within 3 days of the obligation arising ([§ 2 of the regulation in force since 01.10.2026](https://eli.gov.pl/api/acts/DU/2026/1271/text.pdf)).
+If stamp duty is due, pay it when you submit your request. Use the bank account of the municipality where the issuing authority is based ([art. 6 and 12](https://eli.gov.pl/api/acts/DU/2026/1395/text.pdf)). Submit proof or a certified copy for the file within 3 days of the obligation arising ([§ 2 of the regulation in force since 01.10.2026](https://eli.gov.pl/api/acts/DU/2026/1271/text.pdf)).
 
 **Pomerania example.** The [PUW form](https://wsc.gdansk.uw.gov.pl/pl/do-pobrania/inne-wnioski-wydanie-zaswiadczenia) covers pending proceedings. It also asks for nationality and date of birth and lists 17 zł and a local account. Check statutory exclusions. Do not copy these details or the consent to be contacted into another request. Use [PUW contact details](https://www.gov.pl/web/uw-pomorski/dane-kontaktowe) only if it is the correct office.
 

@@ -30,7 +30,7 @@ months or years issues no decision and presents no credible plan for clearing th
 Every case number represents a person. One person cannot travel to a sick child
 or to a parent's funeral, because leaving means risking not being able to return home to
 Poland. Another works, studies, raises children or runs a business, yet for years cannot
-calmly plan a trip, a change of job or the family's future.
+plan a trip, a change of job or their family’s future with any confidence.
 
 Waiting for years can mean:
 
@@ -38,7 +38,7 @@ Waiting for years can mean:
 - a child left in an uncertain position, because their case depends on a parent's unfinished one;
 - being unable to leave Poland and return, despite proceedings that are lawfully under way;
 - difficulty changing jobs or running a business;
-- being unable to perform duties that require travelling abroad — from drivers' international routes, through researchers attending conferences, to staff in other sectors going on assignment — which employers feel too;
+- being unable to travel abroad for work, whether to drive international routes, attend research conferences or go on business trips in other sectors — a problem for employers too;
 - reported blocks on an account, a card or some banking services, or demands for extra verification, once the previous residence document has expired and the new card has not yet been issued;
 - being unable to plan study, travel and family life with any certainty.
 

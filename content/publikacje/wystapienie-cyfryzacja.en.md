@@ -41,7 +41,7 @@ The response bears reference BSZ.WKiN.052.5.2026/HT and the date 20 July 2026. I
 
 ### 3. AI as an assistant to staff
 
-**Our proposal:** assess a tool that prepares a working case summary, identifies missing or inconsistent information and suggests a processing route for staff approval. Decisions remain with people. We also requested an assessment of the tool under the AI Act.
+**Our proposal:** assess a tool that prepares a working case summary, identifies missing or inconsistent information and suggests a processing route for staff approval. Staff would still make the decisions. We also asked how the tool would be classified under the AI Act.
 
 **Response:** UdSC sees potential in AI but emphasises data quality, legal compliance and individual assessment of circumstances. AI must not replace the authority’s substantive assessment. The letter contains neither a decision to run a pilot nor a specific AI Act classification for the proposed tool.
 
@@ -55,7 +55,7 @@ UdSC concludes that it will continue developing MOS and related systems. **No sp
 
 ## What the Ministry of Digital Affairs said
 
-The ministry’s letter is dated 29 June 2026, reference BBKN.WN.055.548.2026. It assigns digitalisation of services for foreigners to MSWiA and UdSC and local application handling to voivodes. It describes its own role as integrating MOS with state electronic identification services for signing documents through login.gov.pl / Profil Zaufany.
+The ministry’s letter is dated 29 June 2026, reference BBKN.WN.055.548.2026. The ministry explains that the Ministry of the Interior and Administration (MSWiA) and UdSC are responsible for digitalising services for foreign nationals, while voivodes process applications in their regions. Its own role is to connect MOS to government electronic identification services so people can sign documents via login.gov.pl / Profil Zaufany.
 
 The ministry describes the process as fully digitalised, referring to submission through MOS. **Our letter also concerned what happens after submission:** transferring data between systems, checks, document analysis and status verification. Referring to electronic submission alone does not answer these questions. The ministry did not provide a detailed position on the four proposals or the requested AI Act assessment, directing us to UdSC for further information.
 

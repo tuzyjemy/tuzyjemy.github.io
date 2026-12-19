@@ -7,7 +7,7 @@ const root = path.resolve(process.argv[2] || 'public');
 const read = (...files) => fs.readFileSync(path.join(root, ...files), 'utf8').replace(/\s+/g, ' ');
 const locales = [
   ['publikacje', 'nasze-postulaty', '30 listopada', '1 grudnia', 'Postulujemy, by urząd'],
-  ['ru/publikatsii', 'ru/nashi-predlozheniya', '30 ноября', '1 декабря', 'Мы предлагаем снова обязать'],
+  ['ru/publikatsii', 'ru/nashi-predlozheniya', '30 ноября', '1 декабря', 'Предлагаем снова обязать'],
   ['uk/publikatsii', 'uk/nashi-propozytsii', '30 листопада', '1 грудня', 'Ми пропонуємо знову зобов’язати'],
   ['be/publikatsyi', 'be/nashy-prapanovy', '30 лістапада', '1 снежня', 'Прапануем зноў абавязаць'],
   ['en/publications', 'en/our-proposals', '30 November', '1 December', 'We propose restoring the requirement'],

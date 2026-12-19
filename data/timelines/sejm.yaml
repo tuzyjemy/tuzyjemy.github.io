@@ -39,7 +39,7 @@ events:
   actor: Tu Żyjemy
   description:
     pl: Złożyliśmy w Sejmie petycję z sześcioma propozycjami zmian.
-    en: We submitted a petition with six proposed changes to the Sejm.
+    en: We proposed six changes in a petition to the Sejm.
     ru: Подали в Сейм петицию с шестью предложениями.
     uk: Подали до Сейму петицію з шістьма пропозиціями змін.
     be: Падалі ў Сейм петыцыю з шасцю прапановамі.
@@ -88,7 +88,7 @@ events:
   description:
     pl: Po rozpatrzeniu petycji komisja postanowiła wystąpić z dezyderatem do MSWiA o ocenę propozycji. Przepisy na tym etapie się nie
       zmieniły.
-    en: The committee decided to ask MSWiA to assess the proposals in a formal request (dezyderat). The law remained unchanged at this stage.
+    en: After considering the petition, the committee decided to send MSWiA a formal request (dezyderat) for an assessment of the proposals. The law remained unchanged at this stage.
     ru: Комиссия решила направить в MSWiA официальный запрос (dezyderat), чтобы министерство оценило наши предложения. На этом этапе закон остался без изменений.
     uk: Розглянувши петицію, комісія вирішила звернутися до MSWiA з проханням оцінити пропозиції (dezyderat). На цьому етапі законодавство не змінилося.
     be: Камісія вырашыла звярнуцца ў MSWiA з запытам аб ацэнцы прапаноў (dezyderat). Само рашэнне не змяніла закон.

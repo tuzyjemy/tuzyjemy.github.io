@@ -30,7 +30,7 @@ In its reply, the office said it would not publish a plan to clear the backlog o
 
 **11 points** from [the protest demands](/publikacje/postulaty-protestu-7-wrzesnia-2026/) — those falling within the competence
 of the Voivode and the office: a plan based on evidence for clearing the backlog,
-the organisation of proceedings, coordination of related family cases, continued work after a complaint to
+the organisation of proceedings, coordination of linked residence applications from members of the same family, continued work after a complaint to
 the WSA, and the timely issuing of certificates and handling of correspondence.
 
 The remaining **4 demands** are not part of this petition — they concern the repeal of

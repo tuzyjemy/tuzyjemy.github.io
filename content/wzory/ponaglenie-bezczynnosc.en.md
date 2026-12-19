@@ -1,5 +1,5 @@
 ---
-title: "Ponaglenie for a temporary residence permit"
+title: "Ponaglenie for delays in processing a temporary residence permit application"
 description: "How to explain why you believe the voivode missed a deadline or took longer than necessary."
 date: 2026-05-12
 lastmod: 2026-12-18
@@ -29,7 +29,7 @@ The Court of Justice of the European Union’s ruling on study permits in case [
 
 ## What to prepare
 
-Address the letter to **Szef Urzędu do Spraw Cudzoziemców** and file it through the voivode handling the case ([art. 22 ust. 2](https://eli.gov.pl/api/acts/DU/2025/1079/text/U/D20251079Lj.pdf), [art. 37 § 3 KPA](https://eli.gov.pl/api/acts/DU/2025/1691/text.pdf)). Gather the application, requests, notices, replies and delivery receipts. If unsure, check [legal aid for foreigners](https://www.gov.pl/web/nieodplatna-pomoc/pomoc-dla-cudzoziemcow).
+Address the letter to the Head of the Office for Foreigners (**Szef Urzędu do Spraw Cudzoziemców**) and file it through the voivode handling the case ([art. 22 ust. 2](https://eli.gov.pl/api/acts/DU/2025/1079/text/U/D20251079Lj.pdf), [art. 37 § 3 KPA](https://eli.gov.pl/api/acts/DU/2025/1691/text.pdf)). Gather the application, requests, notices, replies and delivery receipts. If unsure, check [legal aid for foreigners](https://www.gov.pl/web/nieodplatna-pomoc/pomoc-dla-cudzoziemcow).
 
 ## Letter about a delayed residence case {#letter}
 

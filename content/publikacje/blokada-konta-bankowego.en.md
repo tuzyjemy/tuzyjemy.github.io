@@ -16,7 +16,7 @@ aliases:
 
 ## What happened
 
-MOST reported the case of a Belarusian IT specialist living in Poland. He applied for a residence permit in December 2025. All he had since then was a **stamped paper receipt confirming that the office had received his application**. He was still waiting for a fingerprinting appointment.
+MOST reported the case of a Belarusian IT specialist living in Poland. He applied for a residence permit in December 2025. Since then, his only proof of submission had been a **stamped paper receipt**. He was still waiting for a fingerprinting appointment.
 
 In May 2026 the bank (Pekao S.A.) invoked anti-money-laundering rules and demanded proof
 of lawful residence. It did not accept the stamp as sufficient. On **14 July 2026** it

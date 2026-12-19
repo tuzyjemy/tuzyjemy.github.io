@@ -15,7 +15,7 @@ aliases:
 
 Before submitting the three documents, we invited the public to sign online. We collected signatures until **23 June 2026** and attached them to the documents we sent to the authorities.
 
-## How many people signed? {#how-many-signatures}
+## How many signatures were recorded? {#how-many-signatures}
 
 **3,770 signatures** as of 24 August 2026
 

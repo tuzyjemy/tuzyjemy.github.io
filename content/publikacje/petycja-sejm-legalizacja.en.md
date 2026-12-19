@@ -36,7 +36,7 @@ The committee decided to make a formal request (dezyderat) asking the Minister o
 
 ### Update of 27 September 2026
 
-> The [official petition record](https://www.sejm.gov.pl/sejm10.nsf/agent.xsp?symbol=PETYCJA&NrPetycji=BKSP-153-X-1098%2F26) added **“Przedłużenie terminu” — extension of the deadline** on 24 September. As of 27 September, no new end date is shown. The entry does not report a substantive decision on the demands. We continue to follow the petition’s progress. What happens next depends on the Petitions Committee’s agenda.
+> The [official petition record](https://www.sejm.gov.pl/sejm10.nsf/agent.xsp?symbol=PETYCJA&NrPetycji=BKSP-153-X-1098%2F26) was updated to show **“Przedłużenie terminu” (extension of the deadline)** on 24 September. As of 27 September, no new end date is shown. The entry does not report a substantive decision on the demands. We continue to follow the petition’s progress. What happens next depends on the Petitions Committee’s agenda.
 
 [Our petitions and letters: the overall picture and next steps](/publikacje/odpowiedzi-na-petycje-wrzesien-2026/).
 

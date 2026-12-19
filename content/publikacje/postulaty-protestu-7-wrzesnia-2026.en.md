@@ -84,8 +84,8 @@ The age of an open case should be measured from the date PUW received the applic
 
 For the same period, we call for quarterly figures on:
 
-- the number of staff handling proceedings or preparing draft decisions, and their posts expressed as the equivalent number of full-time posts;
-- all open cases, active open cases, decisions issued and all completed cases **per such full-time post**.
+- both the headcount and the full-time equivalent (FTE) figure for staff handling cases or drafting decisions;
+- all open cases, active open cases, decisions issued and all completed cases **per full-time equivalent (FTE)**.
 
 Active cases exclude proceedings formally suspended by an order and cases where the deadline to remedy formal deficiencies has not yet expired. If shared staffing cannot reliably be allocated between categories, the office should provide an aggregate result and explain its calculation, without staff rankings or personal data. Where historical data is unavailable at the required monthly or quarterly frequency, it should provide the most detailed existing data, explain the gaps and state the month or quarter from which full reporting will begin.
 
@@ -140,9 +140,9 @@ For the [FAMI project supporting services for foreigners in Pomorskie](https://w
 - information on manual operations or duplicate data entry that have been eliminated, and how the effect was checked;
 - measures showing the project's impact on processing times, the backlog and the number of completed cases.
 
-The office should explain how identified constraints in the process justified the choice of activities and how effective those activities proved. We do not question whether individual project expenses are eligible. If the operational impact has not been measured, we want to know why, how progress towards the objective was assessed and **from what date, no later than the end of the project, measurement will begin**.
+The office should explain how identified constraints in the process justified the choice of activities and how effective those activities proved. We do not question whether individual project expenses are eligible. If the operational impact has not been measured, we want to know why, how progress towards the objective was assessed and **when the office will start measuring the impact, with measurements to begin before the project ends**.
 
-### 8. Coordination of related family cases
+### 8. Coordinating residence applications from members of the same family {#8-coordination-of-related-family-cases}
 
 We call for coordination of cases involving parents or guardians and children, spouses, and partners in a stable unmarried relationship, **where the decision in one case affects the possibility of completing another**. Different legal grounds for applying for a permit do not exclude such coordination.
 
@@ -150,7 +150,7 @@ Related cases should be marked in the system and, where possible, assigned to th
 
 Where art. 168 ust. 5 of the [ustawa o cudzoziemcach](https://eli.gov.pl/eli/DU/2025/1079/ogl) applies, the family member's case must be decided **without delay after the main case**. In other related cases, the organisational target is to complete a case with all required documents and no need for further fact-finding **within 30 days of the decision removing the obstacle to deciding it**. This target does not limit the duty to act without delay or to meet binding legal time limits.
 
-Minor children's cases require particular attention. A case ready for a decision must not be delayed solely to complete related cases at the same time.
+Applications involving minors require especially close coordination. A case ready for a decision must not be delayed solely to complete related cases at the same time.
 
 **Each quarter**, the office should publish, without personal data, the number of cases still unresolved **30 days after a decision in another, related case**, where that decision removed the obstacle to deciding them. Minor children's cases should be identified separately within that total.
 
@@ -164,7 +164,7 @@ Before forwarding the files, the office should prepare a **complete working copy
 
 We call for monitoring of **all correspondence for which the law specifies a deadline or handling procedure**, particularly:
 
-- **ponaglenia**: prompt registration and, where they are subject to examination, forwarding to the higher authority with the necessary documents and PUW's position **within 7 days**, under art. 37 § 4 KPA; if PUW considers that a special provision excludes this procedure, it should clearly explain how it has handled the submission and on what legal basis;
+- **formal requests to review delays (*ponaglenia*)**: prompt registration and, where they are subject to examination, forwarding to the higher authority with the necessary documents and PUW's position **within 7 days**, under art. 37 § 4 KPA; if PUW considers that a special provision excludes this procedure, it should clearly explain how it has handled the submission and on what legal basis;
 - **certificates under art. 217 KPA**: issue without undue delay and **no later than 7 days**, or a formal order refusing to issue the certificate or a certificate with the requested content, under art. 219 KPA.
 
 Each quarter, the office should publish the number of submissions forwarded or dealt with on time and late, and the number still awaiting forwarding or handling at the end of the quarter despite expiry of the applicable deadline. The data must not identify the parties. [Legal basis: Kodeks postępowania administracyjnego](https://eli.gov.pl/eli/DU/2025/1691/ogl).
@@ -216,7 +216,7 @@ Related cases of minor children and family members should also qualify for the f
 
 If the government nevertheless retains a list of countries, it should publicly demonstrate the proportionality of such a solution, publish an assessment of its impact on the remaining queues, and provide additional resources. Speeding things up for one group must not mean an even longer wait for everyone else.
 
-### 14. Implementation of the statutory demands from our petition to the Sejm
+### 14. Acting on the legislative proposals in our petition to the Sejm {#14-implementation-of-the-statutory-demands-from-our-petition-to-the-sejm}
 
 We want work to continue on the measures proposed in our petition.
 
@@ -242,7 +242,7 @@ According to [the Pomeranian Voivodeship Office's data for 2025](https://www.gov
 
 In its [reply of 27 July 2026 to parliamentary question no. 18089](https://api.sejm.gov.pl/sejm/term10/interpellations/18089/reply/DWDJHZ/body), MSWiA reported **598 days** as the average duration of temporary residence permit proceedings handled by the Pomeranian Voivode in 2026, as at **6 July 2026**. This figure shows the scale of the problem. Points 1 and 3 explain our targets and how to measure progress.
 
-According to observations by the community project Pobytrack at the end of July 2026, the full journey from submitting an application to collecting the card took **26–28 months** in the Gdańsk cases it observed. These observations concern cases reported to the project. The period covers the entire journey to card collection.
+In the Gdańsk cases reported to the community project Pobytrack, the wait from submitting an application to collecting the residence card was **26–28 months** as of late July 2026.
 
 The problem is nationwide. The official [report of the Sejm investigative committee, paper no. 951](https://www.senat.gov.pl/download/gfx/senat/pl/senatposiedzeniatematy/5909/drukisejmowe/951.pdf) states that in 2023 around 617,300 applications for temporary residence, permanent residence and EU long-term resident status were submitted, while around 411,900 decisions were issued. As at the end of June 2024, around **460,000 cases** were awaiting examination by voivodes. The document states plainly that the number of applications was growing faster than the number of decisions, so that more and more cases were carried over to the following year.
 

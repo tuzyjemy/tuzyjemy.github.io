@@ -28,23 +28,23 @@ The office says it lacks the tools to publish the requested statistics automatic
 
 ## The second petition: specific targets and measurable results
 
-On **7 September**, during the protest, we handed the Deputy Voivode a second petition. It develops the earlier demands: a public backlog reduction plan, measurable targets, deadlines, responsible departments and regular reporting. It also addresses coordination of family cases, continuing work after a complaint to the WSA and timely handling of certificates and correspondence.
+On **7 September**, during the protest, we handed the Deputy Voivode a second petition. It develops the earlier demands: a public backlog reduction plan, measurable targets, deadlines, responsible departments and regular reporting. It also addresses coordination of residence cases involving members of the same family, continuing work after a complaint to the WSA and timely handling of certificates and correspondence.
 
 The response dated 24 September explicitly concerns the June petition. **We still await a response to the September petition’s demands.** [The second petition and its status](/publikacje/petycja-wojewoda-wrzesien-2026/).
 
 **The second petition’s demands will form the basis of the working meeting on 28 September.** We will discuss how to turn them into specific administrative measures. [More about the meeting](/publikacje/spotkanie-28-09-2026-legalizacja-pobytu/).
 
-## Digitalisation: UdSC supports the proposals in principle but gives no timetable {#digitalisation-udsc-supports-the-direction-but-gives-no-specific-next-steps}
+## Digitalisation: UdSC backed the general approach but did not specify what it would do {#digitalisation-udsc-supports-the-direction-but-gives-no-specific-next-steps}
 
 The Office for Foreigners (UdSC) supports better integration of digital services, fewer requests for the same information and automated checks against public registers. It gives no implementation dates and cites legal, financial and organisational constraints.
 
-The Ministry of Digital Affairs assigns responsibility for digitalising services for foreigners to MSWiA and UdSC, describing its own role as integrating MOS with state electronic identification services.
+The Ministry of Digital Affairs says that the Ministry of the Interior and Administration (MSWiA) and UdSC are responsible for digitalising services for foreign nationals. Its own role is to connect MOS to government electronic identification services.
 
-These responses help us address follow-up demands more precisely. UdSC has yet to endorse the full set of proposals. **We will decide on specific next steps on digitalisation shortly and report on them.** [Our proposals and both responses in detail](/publikacje/wystapienie-cyfryzacja/).
+The replies help us decide what to ask each authority to do next. UdSC has yet to endorse the full set of proposals. **We will decide on specific next steps on digitalisation shortly and report on them.** [Our proposals and both responses in detail](/publikacje/wystapienie-cyfryzacja/).
 
 ## The Sejm extends the deadline for considering our petition {#sejm-the-consideration-deadline-has-been-extended}
 
-On **24 September**, the [record for petition BKSP-153-X-1098/26](https://www.sejm.gov.pl/sejm10.nsf/agent.xsp?symbol=PETYCJA&NrPetycji=BKSP-153-X-1098%2F26) added “Przedłużenie terminu”. As of 27 September, no new end date is shown. This is a procedural update. The entry records no decision on our demands. [The Sejm petition’s history](/publikacje/petycja-sejm-legalizacja/).
+On **24 September**, the [record for petition BKSP-153-X-1098/26](https://www.sejm.gov.pl/sejm10.nsf/agent.xsp?symbol=PETYCJA&NrPetycji=BKSP-153-X-1098%2F26) was updated to show “Przedłużenie terminu” (extension of the deadline). As of 27 September, no new end date is shown. This is a procedural update. The entry records no decision on our demands. [The Sejm petition’s history](/publikacje/petycja-sejm-legalizacja/).
 
 ## Continuing work at several levels
 

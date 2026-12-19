@@ -27,7 +27,7 @@ Dozens of people of various nationalities were said to have used the scheme.
 > Pośrednicy powoływali się na wpływy w Pomorskim Urzędzie Wojewódzkim, za które również
 > przyjmowali korzyści majątkowe od obcokrajowców.
 >
-> *(Intermediaries invoked their influence at the Pomeranian Voivodeship Office, for which
+> *(Intermediaries claimed to have influence at the Pomeranian Voivodeship Office, for which
 > they also accepted financial benefits from foreigners.)*
 
 In **June 2025**, nine more people were detained in the same investigation — Ukrainian

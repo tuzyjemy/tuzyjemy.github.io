@@ -1,5 +1,5 @@
 ---
-title: "18 December at the Sejm — how residence permit delays affect married couples"
+title: "18 December at the Sejm — residence issues facing married couples of different nationalities"
 description: "On Friday at 13:00, the Parliamentary Group on Migration Policy will discuss the challenges facing families where one spouse is not a Polish citizen."
 date: 2026-12-14T10:02:00+01:00
 event_date: "2026-12-18"

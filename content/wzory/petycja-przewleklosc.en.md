@@ -15,7 +15,7 @@ tematy:
 
 *Reviewed on 18.12.2026.*
 
-Use this petition to propose a change in the public interest. Choose an authority that can make the change you are asking for. For your own temporary residence case, check the [ponaglenie](/wzory/ponaglenie-bezczynnosc/). A petition does not replace an appeal or pause its deadline.
+Use this petition to propose a change in the public interest. Choose an authority that can make the change you are asking for. For your own temporary residence case, check the [ponaglenie](/wzory/ponaglenie-bezczynnosc/). You still need to file any appeal separately. Filing a petition does not stop the appeal period from running.
 
 [Go to the letter](#letter)
 
@@ -27,7 +27,7 @@ Identify each petitioner. For a group, also name the representative. Supporting 
 
 The authority publishes a scan of the petition and the date you filed it. Publishing the petitioner’s full name or organisation name requires consent. The template does not include that consent. Leave identifying details out of your explanation ([art. 4 and 8 of the Petitions Act](https://eli.gov.pl/api/acts/DU/2018/870/text.html)).
 
-Do not attach a list of supporters simply to show how much support you have. Filing on behalf of a specific third party requires that party’s details and separate consent to filing in their interest. Attach it under [art. 5](https://eli.gov.pl/api/acts/DU/2018/870/text.html). It does not authorise publication.
+Do not attach a list of supporters simply to show how much support you have. If you file a petition in someone else’s interest, you need their details and their separate consent to do so. Attach it under [art. 5](https://eli.gov.pl/api/acts/DU/2018/870/text.html). It does not authorise publication.
 
 ## Petition text {#letter}
 

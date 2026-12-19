@@ -29,7 +29,7 @@ tematy:
 
 ## Что подготовить
 
-Адресат — **Szef Urzędu do Spraw Cudzoziemców**. Подайте письмо через воеводу, который ведёт дело ([art. 22 ust. 2](https://eli.gov.pl/api/acts/DU/2025/1079/text/U/D20251079Lj.pdf), [art. 37 § 3 KPA](https://eli.gov.pl/api/acts/DU/2025/1691/text.pdf)). Подготовьте заявление, требования, уведомления, ответы и подтверждения вручения. При сомнениях обратитесь за [юридической помощью для иностранцев](https://www.gov.pl/web/nieodplatna-pomoc/pomoc-dla-cudzoziemcow).
+Адресуйте письмо руководителю Управления по делам иностранцев (**Szef Urzędu do Spraw Cudzoziemców**). Подайте письмо через воеводу, который ведёт дело ([art. 22 ust. 2](https://eli.gov.pl/api/acts/DU/2025/1079/text/U/D20251079Lj.pdf), [art. 37 § 3 KPA](https://eli.gov.pl/api/acts/DU/2025/1691/text.pdf)). Подготовьте заявление, требования, уведомления, ответы и подтверждения вручения. При сомнениях обратитесь за [юридической помощью для иностранцев](https://www.gov.pl/web/nieodplatna-pomoc/pomoc-dla-cudzoziemcow).
 
 ## Образец обращения (ponaglenie) по делу о пребывании {#letter}
 
@@ -39,7 +39,7 @@ tematy:
 
 Проверьте адрес учреждения в его бюллетене BIP. Подайте подписанное письмо лично и попросите поставить отметку о приёме на копии либо отправьте его заказным письмом с уведомлением о вручении. Для электронной подачи используйте адрес e-Doręczenia или сервис для этой процедуры. С 01.01.2026 для [ePUAP нужно отдельное основание](https://www.gov.pl/web/e-doreczenia/zmiany-w-komunikacji-elektronicznej-od-1-stycznia-2026-roku). Сохраните копию и подтверждения отправки и получения ([art. 63 KPA](https://eli.gov.pl/api/acts/DU/2025/1691/text.pdf)).
 
-В e-Doręczenia подпишите сообщение, если обращение изложено в нём. Если заявление в файле, **подпишите его отдельно**. Кнопка «Podpisz treść i wyślij» не подписывает вложения. Используйте подпись *zaufany*, *osobisty* или *kwalifikowany*. Обычный e-mail по общему правилу оставят без рассмотрения ([инструкция](https://www.gov.pl/web/e-doreczenia/e-doreczenia--jak-poprawnie-podpisywac-zalaczniki), [art. 14 и 63 KPA](https://eli.gov.pl/api/acts/DU/2025/1691/text.pdf)).
+В e-Doręczenia подпишите сообщение, если обращение изложено в нём. Если заявление в файле, **подпишите его отдельно**. Кнопка «Podpisz treść i wyślij» не подписывает вложения. Выберите один из трёх видов подписи — *podpis zaufany*, *podpis osobisty* или *podpis kwalifikowany*. Обычный e-mail по общему правилу оставят без рассмотрения ([инструкция](https://www.gov.pl/web/e-doreczenia/e-doreczenia--jak-poprawnie-podpisywac-zalaczniki), [art. 14 и 63 KPA](https://eli.gov.pl/api/acts/DU/2025/1691/text.pdf)).
 
 ## Что дальше
 

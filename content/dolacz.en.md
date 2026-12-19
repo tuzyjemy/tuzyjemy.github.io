@@ -8,7 +8,7 @@ redesign_page: join
 join:
   accent: with us
   intro: Have you noticed a problem that affects other people too? Do you have an idea for making things better? [Write to us](#contact). A couple of sentences will do.
-  media: Contact and press
+  media: Contact details and media enquiries
   wait: How long do others wait for a decision?
   choose: How would you like to take part?
   motivation: We all volunteer at Tu Żyjemy because we believe in what we do. None of us gets paid for this work.
@@ -20,7 +20,7 @@ join:
   calendar: This independent project shows how long people say they waited for a decision in their voivodeship. The figures are estimates based on participants’ reports. They don’t come from public authorities or Tu Żyjemy.
   regions: See waiting times by voivodeship on Telegram
   individual: Have a question about your own case?
-  guide: To confirm that you submitted an application, read our [guide to certificates](/poradniki/zaswiadczenie-w-sprawie-pobytowej/). Waiting for a decision on a temporary residence permit? [Find out when you can file a ponaglenie.](/wzory/ponaglenie-bezczynnosc/)
+  guide: To confirm that you submitted an application, read our [guide to certificates](/poradniki/zaswiadczenie-w-sprawie-pobytowej/). Waiting for a decision on a temporary residence permit? [Find out when you can submit a formal request to review the delay (ponaglenie).](/wzory/ponaglenie-bezczynnosc/)
   all_guides: All guides and templates
   experience:
     label: I see a problem or have an idea

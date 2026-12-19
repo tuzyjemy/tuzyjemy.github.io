@@ -38,7 +38,7 @@ chapters:
     alt: "Parents and their daughter make biscuits together."
     quick: ["Children", "work"]
   cyfryzacja:
-    title: "Applications and digital records"
+    title: "Applications, documents and digitalisation"
     intro: "We submit a form online. Why does it end up in a paper file?"
     alt: "A case officer looks at the highlighted field on screen and types on the keyboard."
     quick: ["MOS", "fingerprints"]
@@ -53,7 +53,7 @@ items:
     short: "We call for Article 100d to be repealed and effective protection against inaction and excessive delays to be restored."
     life: "We have proof that we applied. Months later we still have no idea when the office will start work on our case."
     body: |-
-      Until 4 March 2027, Article 100d of the Act on Assistance to Ukrainian Citizens stops the clock on the cases it covers before regional governors (voivodes). It also limits the remedies available for inaction and excessive delays. It applies to people of other nationalities too.
+      Until 4 March 2027, Article 100d of the Act on Assistance to Ukrainian Citizens suspends the time limits for the proceedings it covers before regional governors (voivodes). It also limits the remedies available for inaction and excessive delays. It also applies to people who do not hold Ukrainian citizenship.
 
       In these cases, the rules requiring the office to notify the applicant of a missed deadline also do not apply (Article 100d(3)(1)). Law checked on 18 December 2026.
 
@@ -76,7 +76,7 @@ items:
   skarga:
     title: "What happens to my case if I go to court?"
     short: "The office should keep a working copy of the file and continue every step that does not require the original."
-    life: "We complain about inaction and learn that the office is waiting for the regional administrative court to return the file."
+    life: "We file a complaint about the office’s failure to act and learn that the office is waiting for the regional administrative court to return the file."
     body: "The copy should be complete. If a step requires the original, the office should explain why and check whether it can get the necessary copy from the court. We also asked the Pomeranian office to revise its notice on this issue."
   wiza-d:
     title: "A D visa to return to Poland"
@@ -100,7 +100,7 @@ items:
       Law checked on 18 December 2026.
   bank:
     title: "How can we show a bank or public office that we’re in Poland lawfully?"
-    short: "Banks and public offices should accept a passport stamp, a certificate from MOS or an official check of residence status."
+    short: "Banks and public offices should accept a passport stamp, a certificate from MOS or the result of an official check confirming lawful residence."
     life: "We applied on time and are staying lawfully. The bank wants a new card that the office has yet to issue."
     body: |-
       The rule should cover all institutions required by law to check residence status. They should be able to confirm lawful stay without seeing the entire case file.
@@ -135,7 +135,7 @@ items:
 
       #### What does Tu Żyjemy propose?
 
-      For repeat applicants, eligibility should depend on their history of lawful stay, individual circumstances and risk, regardless of nationality or permit category. A graduate moving from study to work could qualify too. We propose additional rules for families of Polish citizens.
+      For repeat applicants, eligibility should depend on their history of lawful stay, individual circumstances and risk, regardless of nationality or permit category. A graduate moving from study to work could qualify too. We propose additional measures for families of Polish citizens.
 
       We would keep both deadlines for the office and all mandatory security checks.
 
@@ -159,7 +159,7 @@ items:
 
       We propose changing this provision. Families would not have to reapply. For family members, including children, the 60 days would start **on the day the new rules took effect**.
 
-      For a child under 13 on the filing date, the bill would waive the request to the security services. Our proposal covers children of all ages.
+      If the child was under 13 when the application was filed, the bill would exempt the voivode from having to request information from the security services. Our proposal covers children of all ages.
 
       Bill status checked on 18 December 2026.
   praca:
@@ -172,7 +172,7 @@ items:
       As of 18 December 2026.
   firma:
     title: "Running a business and getting help to find work"
-    short: "Spouses of Polish citizens should be able to register as sole traders and use local employment office services (PUP)."
+    short: "Spouses of Polish citizens should be able to work as sole traders and get support from local employment offices (PUP)."
     life: "After moving to Poland, one of us wants to open a hair salon. The other is looking for a course to change careers."
     body: |-
       **Self-employment.** We need consistent rules allowing a spouse to register a business and work on their own account.
@@ -207,7 +207,7 @@ items:
   system:
     title: "One case in one system"
     short: "Offices throughout Poland should use one system from application to decision. An expanded MOS could serve this purpose."
-    life: "After applying through the Case Management Module (MOS), we want to know whether our documents have reached the case officer and what’s still missing."
+    life: "After applying through Poland’s online application portal (Moduł Obsługi Spraw, or MOS), we want to know whether our documents have reached the case officer and what’s still missing."
     body: |-
       #### What happens in Pomerania?
 
@@ -226,7 +226,7 @@ items:
       Officers would see the full file, case history and register data in one place. Registers could be updated without retyping information. Applicants could see what has happened, what comes next and which documents to provide.
   formularz:
     title: "Fewer mistakes on the MOS form"
-    short: "As applicants fill in the form, MOS should check the fee and whether their photo meets the technical requirements."
+    short: "When someone submits an application, MOS should check whether the fee has been paid and whether the photo meets the technical requirements."
     life: "The best time to learn a photo has the wrong format is while you can still replace it."
     body: "We also need clearer field descriptions, corrected translations, better organised menus and alternative ways to sign in."
   rejestry:
@@ -251,7 +251,7 @@ items:
     body: |-
       #### How should we measure the wait?
 
-      For us, waiting starts when the application reaches the office. Offices should measure both the full wait and the time that has passed since the statutory time limit began to run. We want to know how long it takes to resolve half the cases and how long people wait in the 10% of cases that take the longest.
+      For us, waiting starts when the application reaches the office. Offices should measure both the full wait and the time that has passed since the statutory time limit began to run. We want to know how long it takes to resolve half the cases and the waiting times for the 10% of applicants who wait the longest.
 
       - **Monthly** — new applications, outcomes, and the number and age of pending cases. Report separately how long each step takes, from registration and requests to applicants through document checks, issuing and delivering decisions and preparing cards for collection.
       - **Quarterly** — progress against targets, staffing and corrective action. For each missed target, give the reason, the department responsible and a new deadline.
@@ -279,12 +279,12 @@ items:
       Offices should avoid holding up a decision just so the whole family receives its decisions on the same day. We want to know how many cases remain open over 30 days after the decision that removed the last obstacle.
   pisma:
     title: "Certificates and letters on time"
-    short: "Offices should track deadlines for issuing certificates and forwarding formal reminders (ponaglenia) and publish quarterly results."
+    short: "Offices should track deadlines for issuing certificates and forwarding formal requests to review delays (ponaglenia) and publish quarterly results."
     life: "The bank’s deadline passes while we wait for a certificate confirming that our case is pending."
     body: |-
       Under Article 219 of the Code of Administrative Procedure (KPA), the office must issue an order if it refuses to provide a certificate. You can appeal against that order (zażalenie).
 
-      We want offices to register reminders and forward them to the competent authority on time when required. If the office decides that a reminder cannot be considered, it should explain what it did with the letter and on what grounds.
+      We want offices to register each ponaglenie and forward it to the relevant authority on time when the law requires it. If an office decides it cannot consider the request, it should explain what it did with the letter and on what grounds.
 
       Law as of 18 December 2026.
   kadry:
@@ -292,7 +292,7 @@ items:
     short: "Offices with the longest waits need more case officers. They should show how extra posts and spending affect waiting times."
     life: "The office sets up a helpline and buys software. Do staff have more time to review applications?"
     body: |-
-      **Staffing.** We asked the Pomeranian Voivode for more officers and a review of whether salaries attract and retain experienced staff. We want to compare posts, vacancies, responsibilities and workloads since 2020.
+      **Staffing.** We asked the Pomeranian Voivode for more officers and a review of whether salaries attract and retain experienced staff. We want to compare posts, vacancies, responsibilities and the number of cases per staff member since 2020.
 
       **Funding.** Compare spending under the Asylum, Migration and Integration Fund (FAMI) with goals and results. How many people were hired? Which tasks no longer have to be done by hand? Do people wait less time for a summons, a decision or a card?
 
@@ -323,7 +323,7 @@ actors:
 events:
   sr: "The Sejm referred petition BKSP-153-X-1098/26 to the Petitions Committee."
   op: "The expert reviewing our petition recommended assessing the impact and consulting the authorities handling these cases."
-  bankS: "In point 6 of our petition to the Sejm we asked institutions to accept a passport stamp, a MOS certificate or an official status check."
+  bankS: "In point 6 of our petition to the Sejm we asked institutions to accept a passport stamp, a MOS certificate or the result of an official residence status check."
   bankD: "We asked the Minister of Digital Affairs and the head of the Office for Foreigners (UdSC) to let authorised institutions check current residence status."
   bankR: "The office said the different grounds for stay and data security requirements needed further analysis. It gave no implementation date."
   visa: "We presented our proposal for a 91-day national D visa at a meeting of the Parliamentary Group on Migration Policy."
@@ -333,7 +333,7 @@ events:
   ks: "In an individual petition to MSWiA, the author proposed a special process for overdue temporary residence cases and two-year permits."
   ksmeet: "We met MP Franciszek Sterczewski and civil society organisations to discuss our proposal for two-year permits for people who applied before MOS launched."
   ksreply: "In its reply to the individual petition the ministry left open the possibility of considering the idea in future. It announced no plans to introduce it."
-  ksnew: "We drafted an expanded version. The voivode could grant three years where the purpose of stay justified it."
+  ksnew: "We drafted an expanded version. The voivode could grant a three-year permit if the purpose of the stay justified it."
   court: "The department director said staff used to keep copies of files but the office stopped because of the workload."
   courtR: "In point 9 of its reply, the office stood by its notice about resuming work after files return from court."
   repeat: "In Gdańsk we repeated our call for simpler rules where circumstances are unchanged, including for sole traders."
@@ -362,7 +362,7 @@ events:
   first: "Our first petition to the Pomeranian Voivode requested figures by stage, an assessment of staff shortages and the results of FAMI spending."
   figures: "The office identified formal checks and substantive review as sources of delays. It did not say how long they took."
   plan: "We called on the Pomeranian Voivode to publish a plan with quarterly targets and monthly reports on results. We also asked for a timetable and a meeting within 30 days of the reply."
-  refusal: "The office refused to publish a plan for clearing the backlog or publish the requested figures. It provided no schedule and planned no separate meeting on the reply."
+  refusal: "The office refused to publish a plan for clearing the backlog or the figures we requested. It gave no timetable and did not schedule a separate meeting to discuss its reply."
   queue: "We discussed the order of review. Staff explained how the shared queue works."
   order: "We learned what happens after applicants supply missing documents and when a case joins the queue for substantive review."
   child: "Point 5 of our petition to the Sejm proposed linking children’s cases with those of parents or guardians."
@@ -372,7 +372,7 @@ events:
   staff: "The reply reported 124.5 full-time equivalent posts filled across the department, with no vacancies. Too few posts were identified as the main cause of delays."
   fund: "At the meeting, the office said the additional posts funded by FAMI were primarily for processing CUKR card applications."
   fundR: "The office referred us to its September reply and said we could request details of the FAMI project under the rules on access to public information."
-  pf: "The foundation published joint recommendations on residence permits. We helped prepare them with civic organisations and experts."
+  pf: "The foundation published joint recommendations on the system for granting legal residence. We helped prepare them with civic organisations and experts."
   exchange: "We met MP Franciszek Sterczewski and civil society organisations to discuss what other regions could learn from Lesser Poland and Lower Silesia."
 scope:
   skarga: "Point 9 of the September petition to the Pomeranian Voivode."
@@ -380,7 +380,7 @@ scope:
   kolejny-wniosek: "Points 3 and 4 of the Sejm petition · BKSP-153-X-1098/26"
   rodziny: "One timeline for the six proposals grouped under four headings in this chapter."
   jawne-dane: "Two petitions to the Pomeranian Voivode. The September reply concerns the first and the November reply the second."
-  sprawy-rodzinne: "Children’s cases in the Sejm petition and family coordination in point 8 of the petition to the voivode."
+  sprawy-rodzinne: "Children’s cases in the Sejm petition and coordination of family members’ residence cases in point 8 of the petition to the voivode."
   grupa: "Our work with other organisations so far. The nationwide group remains a proposal."
 sources:
   sejm: "Petition to the Sejm"
@@ -390,7 +390,7 @@ sources:
   protest: "Protest report"
   nov: "What the reply says"
   sep: "Three replies explained"
-  comm: "Committee report"
+  comm: "Report on the committee meeting"
   meet: "Meeting report"
   oct: "Report and workflow diagrams"
   nov4: "Meeting report"
@@ -411,7 +411,7 @@ sources:
   denied: "The office’s reply"
   beos: "Legal opinion, p. 7"
   pfm: "Joint recommendations"
-  project: "Government overview"
+  project: "Overview of the government bill"
   status: "Progress in the Sejm"
   minute: "Meeting transcript"
   print: "Sejm paper 3485"
@@ -426,7 +426,7 @@ sources:
   sys: "One case in one system"
   v: "A D visa to return to Poland"
   b: "Proving lawful stay to a bank"
-  pil: "Earlier appointments"
+  pil: "Booking an appointment earlier"
   upo: "MOS certificate and receipt"
   proof: "Article 108 of the Act on Foreigners"
   flow: "See how documents move through the office"

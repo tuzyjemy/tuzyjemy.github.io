@@ -1,6 +1,6 @@
 ---
 title: "Complaint to the WSA about delays in a temporary residence case"
-description: "Use this outline if you have filed a ponaglenie and are still waiting for the voivode’s decision."
+description: "Use this template if you have filed a ponaglenie, are still waiting for the voivode’s decision and want to challenge how the case has been handled."
 date: 2026-05-28
 lastmod: 2026-12-18
 instytucje: ["Wojewódzki Sąd Administracyjny"]
@@ -54,4 +54,4 @@ If you cannot afford the costs, apply to the WSA for *prawo pomocy* before or du
 
 If the court dismisses the complaint on the merits (**oddalenie skargi**), request written reasons from the WSA within **7 days** of the court announcing the judgment. Where the court serves a copy of the operative part (*odpis sentencji*), for example after a closed session, count from service. Check the court’s instructions ([art. 140, art. 141 § 2 PPSA](https://eli.gov.pl/api/acts/DU/2026/143/text.pdf)).
 
-If you request a copy of the judgment with reasons, a separate fee of **100 zł** applies. Check whether you qualify for an exemption. There is no fee if the court sends the copy on its own initiative ([art. 234 PPSA](https://eli.gov.pl/api/acts/DU/2026/143/text.pdf), [§ 2 of the regulation](https://eli.gov.pl/api/acts/DU/2019/1090/text.html)). If successful, check what the court ordered and when the deadline starts. *Odrzucenie* is procedural rejection. Follow the instructions in the order.
+If you request a copy of the judgment with reasons, a separate fee of **100 zł** applies. Check whether you qualify for an exemption. There is no fee if the court sends the copy on its own initiative ([art. 234 PPSA](https://eli.gov.pl/api/acts/DU/2026/143/text.pdf), [§ 2 of the regulation](https://eli.gov.pl/api/acts/DU/2019/1090/text.html)). If the court upholds your complaint, check what it ordered and when the time limit starts to run. *Odrzucenie* is procedural rejection. Follow the instructions in the order.

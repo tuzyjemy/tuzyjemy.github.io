@@ -5,7 +5,7 @@ description: "We collect administrative court rulings on residence applications 
 
 Each row represents one ruling by a regional administrative court (WSA). A case number may appear on several dates. The dataset covers selected residence cases and is not a complete list of rulings. The share of favourable outcomes does not predict the chances of success in an individual case.
 
-Tu Żyjemy assesses outcomes from the complainant’s perspective. We classify a ruling as procedural if it has at least one confirmed procedural reason, even when other reasons apply. In this group, “Outcome not assessed” means we do not assess the outcome on the merits for statistical purposes. Pending cases are marked separately. We exclude, among other things, cases awaiting verification and rulings we could not classify.
+Tu Żyjemy assesses outcomes from the complainant’s perspective. We classify a ruling as procedural if it has at least one confirmed procedural reason, even when other reasons apply. The label “No decision on the merits” means that, in our statistics, we do not assess the outcome of the case on its merits. Pending cases are marked separately. We exclude, among other things, cases awaiting verification and rulings we could not classify.
 
 We count favourable outcomes as rulings on the merits. We also include unfavourable outcomes if there is a substantive reason and no procedural reason. This statistical grouping includes some orders on individual motions. The analysis date shows when we last analysed any WSA ruling in the dataset. Coverage periods can vary by court.
 

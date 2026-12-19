@@ -14,7 +14,7 @@ aliases:
 - /news/wspolne-rekomendacje-legalizacja-pobytu/
 ---
 
-Tu Żyjemy contributed to recommendations for improving residence permit procedures, published by the Polish Migration Forum Foundation on 21 September 2026. They were developed jointly by civil society organisations, migrant initiatives, experts, academics, municipal institutions, and employer and trade union representatives.
+Tu Żyjemy helped develop recommendations on how to improve the system for granting legal residence. The Polish Migration Forum Foundation published them on 21 September 2026. They were developed jointly by civil society organisations, migrant initiatives, experts, academics, municipal institutions, and employer and trade union representatives.
 
 The recommendations address timely case processing, stronger staffing at public offices, simpler procedures and protection of the rights of people awaiting residence decisions.
 

@@ -17,7 +17,7 @@ On 24 August, around 300 people protested outside the Masovian Voivodeship Offic
 Warsaw, despite the rain. The **Głos Migranta** initiative organised the protest independently of us. It addressed exactly the same problem we are working on.
 
 Participants demanded the **repeal of art. 100d** and more staff in the departments
-handling foreigners' cases. The banners named individual cases: *"726 days waiting"*,
+handling foreigners' cases. Protesters’ banners showed how long they had been waiting: *"726 days waiting"*,
 *"500 days without a decision"*, *"476 days waiting"*.
 
 ## Why art. 100d specifically

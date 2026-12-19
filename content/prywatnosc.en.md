@@ -1,7 +1,7 @@
 ---
 title: "Privacy"
 url: "/en/privacy/"
-description: "We do not keep our own database of website users. You can read Tu Żyjemy without an account or ads. We count views on selected pages. The site works even if you block analytics."
+description: "We do not keep our own database of website users. You don’t need an account to use Tu Żyjemy, and the site is ad-free. We count views on selected pages. The site works even if you block analytics."
 date: 2026-11-01
 lastmod: 2026-12-18
 type: privacy

@@ -80,7 +80,7 @@ aliases:
 сотрудников, но и реорганизация, учёт дел, надзор и внешний контроль.
 
 Источники: [NIK — «Государство не готово к приёму иностранцев»](https://www.nik.gov.pl/najnowsze-informacje-o-wynikach-kontroli/panstwo-niegotowe-na-cudzoziemcow.html) ·
-[NIK — обслуживание иностранцев во Вроцлаве](https://www.nik.gov.pl/aktualnosci/spojnosc-i-infrastruktura/obsluga-paszportowa-cudzoziemcow-wroclaw.html) ·
+[NIK — паспортное обслуживание иностранцев во Вроцлаве](https://www.nik.gov.pl/aktualnosci/spojnosc-i-infrastruktura/obsluga-paszportowa-cudzoziemcow-wroclaw.html) ·
 [Нижнесилезское воеводское управление — итоги 2025 года](https://www.gov.pl/web/dolnoslaski-uw/wydzial-spraw-obywatelskich-i-cudzoziemcow-w-2025-roku)
 
 ## 3. Нагрузка на сотрудников: только сопоставимые официальные данные

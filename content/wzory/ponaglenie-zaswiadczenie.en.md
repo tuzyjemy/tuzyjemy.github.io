@@ -36,7 +36,7 @@ Generally, address the zażalenie to the higher authority and file it through th
 
 Address the **ponaglenie about the certificate** to the higher authority. File it through the voivode handling the request ([art. 37 § 3 KPA](https://eli.gov.pl/api/acts/DU/2025/1691/text.pdf), [II SAB/Wr 1056/25](https://orzeczenia.nsa.gov.pl/doc/0909A565AF)). Ask the office which authority handles this particular certificate. If there is no reply, check [legal aid for foreigners](https://www.gov.pl/web/nieodplatna-pomoc/pomoc-dla-cudzoziemcow).
 
-The competent minister is generally the higher authority ([art. 17 point 2 KPA](https://eli.gov.pl/api/acts/DU/2025/1691/text.pdf)). In matters covered by [art. 22(2) of the Foreigners Act](https://eli.gov.pl/api/acts/DU/2025/1079/text/U/D20251079Lj.pdf) it is **Szef Urzędu do Spraw Cudzoziemców**. In [II SAB/Po 198/25](https://orzeczenia.nsa.gov.pl/doc/04521291FD) that office received *challenges to refusals (zażalenia)*. This does not establish who handles a ponaglenie for a separate art. 217 KPA request.
+The competent minister is generally the higher authority ([art. 17 point 2 KPA](https://eli.gov.pl/api/acts/DU/2025/1691/text.pdf)). In matters covered by [art. 22(2) of the Foreigners Act](https://eli.gov.pl/api/acts/DU/2025/1079/text/U/D20251079Lj.pdf) it is **Szef Urzędu do Spraw Cudzoziemców**. In [II SAB/Po 198/25](https://orzeczenia.nsa.gov.pl/doc/04521291FD) *appeals against refusals (zażalenia)* were forwarded to the Head of the Office. This does not establish who handles a ponaglenie for a separate art. 217 KPA request.
 
 ## Letter about a delayed certificate {#letter}
 
