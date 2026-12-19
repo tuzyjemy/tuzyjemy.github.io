@@ -1,5 +1,5 @@
 ---
-title: Speech on digitization and system integration
+title: Our letter on digitalisation and system integration
 description: "Responses received from the Ministry of Digital Affairs and UdSC: their positions on data exchange and further digitalisation."
 date: 2026-06-24
 instytucje:
@@ -17,8 +17,7 @@ aliases:
 lastmod: 2026-09-28
 ---
 
-Speech **on digitization and integration of systems**, addressed to the Minister
-Digitization and the Head of the Office for Foreigners.
+We wrote to the Minister of Digital Affairs and the Head of the Office for Foreigners (UdSC) about **digitalisation and system integration**.
 
 ## What we proposed
 
@@ -32,7 +31,7 @@ The response bears reference BSZ.WKiN.052.5.2026/HT and the date 20 July 2026. I
 
 **Our proposal:** information from electronic applications should flow into subsequent processing without manual re-entry, and MOS development should support a coherent case-handling process.
 
-**Response:** UdSC considers this direction justified and supports reducing repeated submission of the same data. It points to the need for legal grounds, cooperation between institutions, sustained funding and staffing. Data exchange must ensure accuracy, security and oversight.
+**Response:** UdSC supports this approach and agrees that people should have to submit the same data less often. It points to the need for legal grounds, cooperation between institutions, sustained funding and staffing. Data exchange must ensure accuracy, security and oversight.
 
 ### 2. Automated register checks
 
@@ -50,7 +49,7 @@ The response bears reference BSZ.WKiN.052.5.2026/HT and the date 20 July 2026. I
 
 **Our proposal:** allow authorised recipients to verify current status using existing data. Checking the authenticity of a previously issued certificate and checking current status are different tasks.
 
-**Response:** UdSC allows for further analysis, but notes that a person’s situation cannot always be reduced to an unambiguous automated result. Legal, organisational and technical assessments and data safeguards would be needed. The letter makes no commitment to introduce the mechanism.
+**Response:** UdSC is open to further analysis but cautions that an automated check cannot always give a clear answer about a person’s status. Legal, organisational and technical assessments and data safeguards would be needed. The letter makes no commitment to introduce the mechanism.
 
 UdSC concludes that it will continue developing MOS and related systems. **No specific timetable for our proposals is given:** scope and pace depend on legal grounds, funding, priorities and staffing.
 
@@ -62,24 +61,24 @@ The ministry describes the process as fully digitalised, referring to submission
 
 ## What this means for our next steps
 
-We have UdSC’s written support for the direction of data exchange and automated checks, and its position on the limitations of AI and digital status verification. This is a useful basis for discussing specific solutions, responsibilities and timelines. Support for a direction is distinct from a commitment to implement the entire package.
+UdSC has confirmed in writing that it supports greater data sharing and automated checks against registers. It also explained the limits of AI and digital status checks. This is a useful basis for discussing specific solutions, responsibilities and timelines. UdSC has yet to commit to implementing the full set of proposals.
 
 **We will decide on specific next steps on digitalisation shortly and report on them.** They will build on the responses and the issues that still lack a concrete resolution.
 
 We are publishing both responses alongside our [overall update on the initiative](/publikacje/odpowiedzi-na-petycje-wrzesien-2026/).
 
-*The letters contain inconsistent dates: UdSC dates its response 20 July but receipt of the request 24 July; the ministry gives the year of receipt as 2025 instead of 2026. The published copies retain the original dates.*
+*The dates in the letters are inconsistent. UdSC’s reply is dated 20 July, yet it says our request arrived on 24 July. The ministry gives the year of receipt as 2025 instead of 2026. The published copies retain the original dates.*
 
 {{< plik url="/pliki/odpowiedz-udsc-2026-07-20-publiczna.pdf" tytul="UdSC response bearing the date 20 July 2026 (PDF)" styl="obrys" >}}
 
 {{< plik url="/pliki/odpowiedz-mc-2026-06-29-publiczna.pdf" tytul="Ministry of Digital Affairs response dated 29 June 2026 (PDF)" styl="obrys" >}}
 
 {{< notatka typ="info" >}}
-This is one of **three documents submitted on June 24, 2026.** as a common package of actions to improve the legalization of stay. The initiative was preceded by a public collection of signatures. The other two documents: [the petition to the Pomeranian Voivode](/publikacje/petycja-wojewoda-pomorski/) and [the petition to the Sejm](/publikacje/petycja-sejm-legalizacja/).
+After a public signature drive, we submitted **three documents on 24 June 2026** to improve residence permit procedures. The other two were [the petition to the Pomeranian Voivode](/publikacje/petycja-wojewoda-pomorski/) and [the petition to the Sejm](/publikacje/petycja-sejm-legalizacja/).
 {{< /notatka >}}
 
 ## Documents
 
 - [Full text of the letter (Google Docs)](https://docs.google.com/document/d/1MsmlZ93r7A5SQvh8wMK-K6Pq8ZlbqUbo/edit)
 
-*Status as of 27 September 2026. Summaries checked against the letters; letter dates are not receipt dates. Implementation of the measures described by the authorities has not been independently verified.*
+*Status as of 27 September 2026. We checked our summaries against the letters. The dates shown are those on the letters and may differ from when we received them. We have not independently verified whether the authorities put the measures they describe into practice.*

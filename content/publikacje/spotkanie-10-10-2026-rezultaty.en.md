@@ -1,5 +1,5 @@
 ---
-title: 'Meeting with the management of the Pomeranian Voivodeship Office’s Department for Foreigners — outcomes of 10 October'
+title: 'What we learned at our 10 October meeting with the head of the Department for Foreigners in Pomerania'
 description: 'Queues, digitalisation and court proceedings: what we discussed with the Director on 10 October and what we are bringing to the meeting in early November.'
 hide_link_translations: true
 date: 2026-10-11
@@ -13,7 +13,7 @@ lata:
 autor: Tu Żyjemy
 ---
 
-On 10 October 2026, representatives of Tu Żyjemy met with the Director of the Department for Foreigners at the Pomeranian Voivodeship Office. The discussion lasted around an hour and a half. We talked about how applications are processed, IT systems, court proceedings and further joint work to improve the residence legalisation process.
+On 10 October 2026, representatives of Tu Żyjemy met with the Director of the Department for Foreigners at the Pomeranian Voivodeship Office. The discussion lasted around an hour and a half. We talked about how applications are processed, IT systems, court proceedings and further joint work to improve the residence permit process.
 
 ## The office’s workload
 
@@ -27,7 +27,7 @@ The Director explained that repeatedly sending documents after fingerprinting, b
 
 When an applicant receives a wezwanie do uzupełnienia braków merytorycznych, the case is already being assessed on its merits, in a separate queue. Submitting the requested documents does not send it back to the general queue of cases awaiting assessment.
 
-At this stage, applicants need to provide a complete, up-to-date set of documents from the list they receive. According to the Director, once all the requested documents have been submitted, a decision should follow relatively quickly — approximately within a month. This was an estimate given at the meeting, not a guaranteed deadline for every case.
+At this stage, applicants need to provide a complete, up-to-date set of documents from the list they receive. According to the Director, once all the requested documents have been submitted, a decision should follow relatively quickly, in about a month. This was an estimate given at the meeting, not a guaranteed deadline for every case.
 
 A separate question concerns significant changes in circumstances, such as the grounds for residence. At the meeting in early November, we will clarify what to do in these situations: when to report changes and how to submit the documents.
 
@@ -47,7 +47,7 @@ For applications submitted before MOS was introduced, most case materials are ke
 
 Storing documents is only part of the work. Case officers also need to see the stage an application has reached and check information about the foreign national. Other systems are used for this, and we discussed them at the meeting too.
 
-Cudzoziemcy is one of the Pomeranian Voivodeship Office’s main systems. Staff use it to work on cases and view their status; its development is organised by the Pomeranian Voivodeship Office. It is linked to EZD and POBYT through the case number. The extent of integration and the degree to which data exchange is automated still need to be clarified.
+Cudzoziemcy is one of the Pomeranian Voivodeship Office’s main systems. Staff use it to handle cases and check their progress. The Pomeranian Voivodeship Office oversees its development. It is linked to EZD and POBYT through the case number. The extent of integration and the degree to which data exchange is automated still need to be clarified.
 
 POBYT is a national system that brings together information about foreign nationals, including visas, current grounds for residence, checks carried out by the Border Guard (Straż Graniczna) and other general information. It is accessible to authorised staff of the relevant authorities, including staff at the voivodeship office.
 
@@ -75,7 +75,7 @@ We discussed how sending a case file to court affects further work on the case.
 
 The Director explained that original case materials are sent to the court. As older files are predominantly on paper, only some documents remain in the electronic systems.
 
-Previously, copies, including scans, were made before files were sent, but this practice was later discontinued. The Director attributed this to the time required for copying and scanning amid a growing workload: according to her account, around a year and a half ago there were only a fifth as many court proceedings concerning delays.
+Previously, copies, including scans, were made before files were sent, but this practice was later discontinued. The Director said that copying and scanning took up too much time as the workload grew. She said the number of court cases about delays was about five times what it had been a year and a half earlier.
 
 As a result, case officers often do not have a complete electronic copy of a paper file sent to court. This was how the Director explained the organisational side of the problem.
 
@@ -97,7 +97,7 @@ As we [reported earlier](/publikacje/spotkanie-28-09-2026-rezultaty/), we have b
 
 At this meeting, we discussed the next step: whether applications prepared through the app with a complete, up-to-date set of documents could proceed straight to assessment on the merits. This could reduce repeated requests for documents and the waiting time during which documents become outdated.
 
-The Director reviewed the proposed process and expressed a willingness to see a presentation of the app and assess whether this way of working could be introduced — without making any commitment to introduce it at this stage.
+The Director reviewed the proposed process and said she was willing to see a demonstration of the app and assess whether the office could adopt it. She made no commitment to do so.
 
 We were also told at the meeting that MSWiA is awaiting the results of our work. We hope this experience will help build effective cooperation between the administration and residents of the Pomeranian Voivodeship.
 

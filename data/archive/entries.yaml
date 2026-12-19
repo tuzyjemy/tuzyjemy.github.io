@@ -35,7 +35,7 @@ odpowiedz-wojewoda-pomorski-30-11-2026:
     en: Four people reading a letter together
     ru: Четыре человека вместе читают письмо
     uk: Четверо людей разом читають лист
-    be: Чацвёра людзей разам чытаюць ліст
+    be: Чацвёра чалавек разам чытаюць ліст
 wyrok-tsue-c-254-25:
   kind: analysis
   own: false
@@ -57,7 +57,7 @@ solidarnosc-z-krakowem:
     en: A branch with five leaves
     ru: Ветка с пятью листьями
     uk: Гілка з п’ятьма листочками
-    be: Галінка з пяццю лістамі
+    be: Галінка з пяццю лісткамі
 spotkanie-sterczewski-4-11-2026:
   kind: account
   own: true
@@ -85,9 +85,9 @@ spotkanie-10-10-2026-rezultaty:
   event_date: '2026-10-10'
   teaser:
     pl: Z dyrektor wydziału rozmawialiśmy o kolejkach, cyfryzacji, przekazywaniu akt do sądu i dalszych pracach nad aplikacją.
-    en: We discussed queues, digitalisation, sending files to court and further work on the app with the department director.
+    en: We met the department director to discuss queues, digitalisation, how files reach the court and further work on the app.
     ru: С директором отдела обсудили очереди, цифровизацию, передачу дел в суд и дальнейшую работу над приложением.
-    uk: З директоркою відділу обговорили черги, цифровізацію, передачу справ до суду й подальшу роботу над застосунком.
+    uk: Із директоркою відділу обговорили черги, цифровізацію, передачу матеріалів справ до суду й подальшу роботу над застосунком.
     be: З дырэктаркай аддзела абмеркавалі чэргі, лічбавізацыю, перадачу спраў у суд і далейшую працу над праграмай.
   alt:
     en: Two stacks of files and a blue bookmark
@@ -136,9 +136,9 @@ spotkanie-28-09-2026-legalizacja-pobytu:
     be: 28 верасня мы сустрэліся з віцэ-ваяводам і дырэктаркай аддзела. Абмеркавалі працу ўстановы і тэрміны разгляду спраў.
   alt:
     en: Three people approaching the regional office
-    ru: Трое людей у входа в воеводское управление
+    ru: Трое у входа в воеводское управление
     uk: Троє людей біля входу до воєводського управління
-    be: Трое людзей ля ўвахода ў ваяводскую ўправу
+    be: Тры чалавекі ля ўвахода ў ваяводскае ўпраўленне
 wspolne-rekomendacje-legalizacja-pobytu:
   kind: recommendations
   own: true
@@ -149,7 +149,7 @@ wspolne-rekomendacje-legalizacja-pobytu:
     en: Two people editing a document
     ru: Два человека правят документ
     uk: Двоє людей редагують документ
-    be: Двое людзей рэдагуюць дакумент
+    be: Два чалавекі рэдагуюць дакумент
 protest-7-09-2026-rezultaty:
   kind: account
   own: true
@@ -170,7 +170,7 @@ protest-7-09-2026-rezultaty:
     en: Protesters with banners outside the office in Gdańsk
     ru: Участники протеста с плакатами у управления в Гданьске
     uk: Учасники протесту з плакатами біля управління в Гданську
-    be: Удзельнікі пратэсту з плакатамі каля ўправы ў Гданьску
+    be: Удзельнікі пратэсту з плакатамі каля ўпраўлення ў Гданьску
 petycja-wojewoda-wrzesien-2026:
   kind: petition
   own: true
@@ -237,12 +237,12 @@ protest-7-wrzesnia:
   source: protest
   teaser:
     pl: 7 września 2026 r. w Gdańsku odbył się protest w sprawie legalizacji pobytu. Przekazaliśmy wicewojewodzie petycję z 11 postulatami.
-    en: On 7 September 2026 a protest about residence procedures took place in Gdańsk. We handed the Deputy Voivode a petition with
+    en: On 7 September 2026 people gathered in Gdańsk to protest about residence permit procedures. We handed the Deputy Voivode a petition with
       11 demands.
-    ru: 7 сентября 2026 года в Гданьске состоялся протест по вопросам легализации пребывания. Мы передали вице-воеводе петицию с 11
+    ru: 7 сентября 2026 года в Гданьске прошла акция протеста из-за задержек с легализацией пребывания. Мы передали вице-воеводе петицию с 11
       требованиями.
     uk: 7 вересня 2026 року в Гданську відбувся протест щодо легалізації перебування. Ми передали віцевоєводі петицію з 11 вимогами.
-    be: 7 верасня 2026 года ў Гданьску адбыўся пратэст наконт легалізацыі знаходжання. Мы перадалі віцэ-ваяводу петыцыю з 11 патрабаваннямі.
+    be: 7 верасня 2026 года ў Гданьску адбыўся пратэст у справе легалізацыі знаходжання. Мы перадалі віцэ-ваяводу петыцыю з 11 патрабаваннямі.
   alt:
     en: Megaphone on two leaflets
     ru: Мегафон на двух листовках
@@ -280,15 +280,15 @@ petycja-sejm-legalizacja:
   source: sejm
   teaser:
     pl: 24 czerwca złożyliśmy w Sejmie petycję z sześcioma propozycjami zmian. 1 grudnia rozpatrzyła ją Komisja do Spraw Petycji.
-    en: On 24 June we submitted six proposals to the Sejm in a petition. The Petitions Committee considered it on 1 December.
+    en: On 24 June we submitted a petition with six proposals to the Sejm. The Petitions Committee considered it on 1 December.
     ru: 24 июня мы подали в Сейм петицию с шестью предложениями. 1 декабря её рассмотрела комиссия по петициям.
-    uk: 24 червня ми подали до Сейму петицію з шістьма пропозиціями. 1 грудня її розглянула комісія з питань петицій.
+    uk: 24 червня ми подали до Сейму петицію із шістьма пропозиціями змін. 1 грудня її розглянула Комісія з питань петицій.
     be: 24 чэрвеня мы падалі ў Сейм петыцыю з шасцю прапановамі. 1 снежня яе разгледзела камісія па петыцыях.
   alt:
     en: Red ribbon in an open binder
     ru: Красная лента в раскрытой папке
     uk: Червона стрічка в розгорнутій теці
-    be: Чырвоная стужка ў раскрытай тэчцы
+    be: Чырвоная стужка ў разгорнутай тэчцы
 petycja-wojewoda-pomorski:
   kind: petition
   own: true

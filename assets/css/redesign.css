@@ -248,11 +248,14 @@ h1 span::after, .joincopy em::after {
 /* Balance longer translated headlines against the width of the drawing. */
 @media (min-width: 701px) {
   .intro:lang(en) h1 { font-size: min(4.94vw, 70px) }
-  .intro:is(:lang(ru), :lang(be)) h1 { font-size: min(5.04vw, 72px) }
 }
 @media (max-width: 369px) {
   .intro:lang(en) h1 { font-size: 11vw }
 }
+
+.opening .intro:is(:lang(ru), :lang(uk), :lang(be)) { container-type: inline-size }
+.opening .intro:is(:lang(ru), :lang(uk), :lang(be)) h1 { font-size: clamp(24px, 8.25cqi, 55px); text-wrap: balance }
+.opening .intro:is(:lang(ru), :lang(uk), :lang(be)) h1 em { font-size: 1.15em }
 
 /* Current initiative */
 .issue { background: var(--sky); padding: 48px 0 42px }

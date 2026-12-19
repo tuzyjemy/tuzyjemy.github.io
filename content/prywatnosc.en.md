@@ -34,7 +34,7 @@ We do not count clicks or downloads. We do not send search terms, the page title
 
 We skip catalogues, the court decisions database, contact pages, this page and simplified versions for translation. We also skip addresses with query parameters or a fragment after “#”.
 
-The counter works without cookies. If your browser still has an opt-out from the previous counter, we honour it.
+The counter works without cookies. If you previously opted out of analytics and your browser has saved that setting, we still honour it.
 
 GoatCounter says it keeps the site name, IP address and browser information in memory for up to 8 hours to recognise repeat visits. It does not save the IP address in its analytics database.
 

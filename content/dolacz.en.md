@@ -7,11 +7,11 @@ layout: join
 redesign_page: join
 join:
   accent: with us
-  intro: Have you noticed a problem that affects other people too? Have an idea for change? [Write to us](#contact). Two sentences are enough.
+  intro: Have you noticed a problem that affects other people too? Do you have an idea for making things better? [Write to us](#contact). A couple of sentences will do.
   media: Contact and press
   wait: How long do others wait for a decision?
   choose: How would you like to take part?
-  funds: We don’t collect money.
+  funds: We don’t raise funds.
   example: Sample message
   copy_example: Copy example
   copy_address: Copy address
@@ -27,7 +27,7 @@ join:
   all_guides: All guides and templates
   experience:
     label: I see a problem or have an idea
-    hint: What works? What could improve?
+    hint: What could be better? What already works?
     category: Residents’ experiences
     heading: What’s happening and who does it affect?
     description: Describe one situation. You don’t need to have a solution. If something works well at your local office, tell us about it. You can also share a link or suggest something we could do together.
@@ -37,7 +37,7 @@ join:
     hint: Translation, graphics, meetings
     category: Volunteering
     heading: Have a free evening?
-    description: Translate an invitation so more people can read it. You could also edit a text, create an illustration, share a guide or help organise a meeting. Tell us what you can do and when you’re free.
+    description: Translate an invitation so more people can read it. You could also edit a draft, design a graphic, share our materials or help organise a meeting. Tell us what you can do and when you’re free.
     message: I can translate a short text from Polish into Ukrainian. I have one free evening this week. Where can I start?
   organizations:
     label: We’d like to work together

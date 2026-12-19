@@ -72,7 +72,7 @@ wiele osób, mają ogromne znaczenie.
 
 - **Dołącz do naszej grupy na Telegramie** — [@tu_zyjemy](https://t.me/tu_zyjemy), tam umawiamy kolejne działania.
 - **Pisz ponaglenia**, gdy minął ustawowy termin — [wzór i instrukcja](/wzory/ponaglenie-bezczynnosc/).
-- **Skarż bezczynność do sądu** — [wzór skargi do WSA](/wzory/skarga-wsa-przewleklosc/). To działa: w naszej bazie [96% spraw rozpoznanych merytorycznie](/orzeczenia/) od października 2025 r. zakończyło się po stronie skarżących.
+- **Sprawdź, kiedy możesz złożyć skargę na przewlekłość** — [wzór skargi do WSA](/wzory/skarga-wsa-przewleklosc/). W naszej bazie [96% spraw rozpoznanych merytorycznie](/orzeczenia/) od października 2025 r. zakończyło się korzystnie dla skarżących.
 - **Domagaj się zaświadczenia w terminie** — ma osobny, siedmiodniowy termin: [jak to zrobić](/poradniki/zaswiadczenie-w-sprawie-pobytowej/).
 - **Śledź nasze działania** i dołączaj do nich.
 

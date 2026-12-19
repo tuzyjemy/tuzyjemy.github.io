@@ -1,6 +1,6 @@
 ---
-title: Database and analysis of judgments WSA and NSA
-description: Public database of judgments on inactivity and delay in residence matters - over 4,000 analyzed judgments WSA and NSA.
+title: Database and analysis of WSA and NSA rulings
+description: We analysed over 4,000 WSA and NSA rulings for our public database on inaction and excessive delays in residence permit cases.
 date: 2026-08-25
 tematy:
 - Analizy
@@ -12,12 +12,8 @@ aliases:
 - /actions/baza-orzeczen/
 ---
 
-We created a public database of judgments concerning inactivity and excessive delays in residence
-proceedings. We analyzed more than 4,000 WSA and NSA judgments.
+We built a public database of rulings on inaction and undue delay in residence permit cases. We analysed more than 4,000 rulings by regional administrative courts (WSA) and the Supreme Administrative Court (NSA).
 
-The analysis showed a clear change in practice: from October 2025, the prevailing line became
-consistent with NSA case law, according to which art. 100d does not automatically prevent a finding
-of inactivity or excessive delay. In our database, **96% of cases examined on the merits from that
-point onward** ended favorably for the applicants.
+We found a clear shift in how courts decided these cases. From October 2025 onwards, most rulings followed the NSA’s approach. Under this interpretation, Article 100d does not automatically prevent a court from finding inaction or undue delay. In our database, **96% of cases decided on the merits from that point onwards** ended in the complainant’s favour.
 
-[See database and analysis of judgments →](/orzeczenia/)
+[Explore the rulings and our analysis →](/orzeczenia/)

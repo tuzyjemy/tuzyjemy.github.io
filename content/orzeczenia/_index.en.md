@@ -3,12 +3,12 @@ title: "Court rulings"
 description: "We collect administrative court rulings on residence applications in Poland. Find a case and see what the court decided."
 ---
 
-Each row represents one WSA ruling. A case number may appear on several dates. The dataset covers a selection of residence cases. The share of favourable outcomes does not predict the chances of success in an individual case.
+Each row represents one ruling by a regional administrative court (WSA). A case number may appear on several dates. The dataset covers selected residence cases and is not a complete list of rulings. The share of favourable outcomes does not predict the chances of success in an individual case.
 
-Tu Żyjemy assesses outcomes from the complainant’s perspective. We classify a ruling as procedural if it has at least one confirmed procedural reason, even when other reasons apply. “No merits ruling” means we do not score that outcome on the merits in our statistics. Pending cases are marked separately. We exclude entries awaiting verification and rulings whose nature we could not establish.
+Tu Żyjemy assesses outcomes from the complainant’s perspective. We classify a ruling as procedural if it has at least one confirmed procedural reason, even when other reasons apply. In this group, “Outcome not assessed” means we do not assess the outcome on the merits for statistical purposes. Pending cases are marked separately. We exclude, among other things, cases awaiting verification and rulings we could not classify.
 
-The merits group includes favourable outcomes and adverse outcomes with a substantive reason and no procedural reason. This statistical grouping includes some orders on individual motions. The analysis date is the most recent analysis of any WSA ruling in the dataset. Coverage periods can vary by court.
+We count favourable outcomes as rulings on the merits. We also include unfavourable outcomes if there is a substantive reason and no procedural reason. This statistical grouping includes some orders on individual motions. The analysis date shows when we last analysed any WSA ruling in the dataset. Coverage periods can vary by court.
 
-The row shows the WSA outcome. The details separately show the outcome after the last confirmed NSA review of this specific ruling. Other links to NSA and the filing of a cassation appeal alone do not change the recorded outcome.
+The row shows the WSA outcome. If we can confirm that the Supreme Administrative Court (NSA) reviewed this particular ruling, the details also show the outcome after the most recent such review. Other connections to the NSA or the mere filing of a cassation appeal do not change the recorded outcome.
 
-We group case types by the wording of their subjects. The full subject and any Tu Żyjemy summary are in Polish. Categories can overlap. Their order does not indicate the weight the court gave each reason. Check the original before citing a ruling.
+We group cases by the terms used in their descriptions. The details show the full subject and any summary in Polish. Tu Żyjemy prepared the summaries and categories. Categories of reasons can overlap. Their order does not indicate the weight the court gave each reason. Check the original before citing a ruling.

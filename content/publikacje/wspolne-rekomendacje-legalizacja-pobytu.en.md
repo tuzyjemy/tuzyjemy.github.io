@@ -1,5 +1,5 @@
 ---
-title: Joint recommendations for efficient residence legalisation
+title: Joint recommendations for a more efficient residence permit process
 description: Tu Żyjemy contributed alongside the Polish Migration Forum and a broad group of organisations, experts and migrant communities.
 date: 2026-09-21
 instytucje:
@@ -14,7 +14,7 @@ aliases:
 - /news/wspolne-rekomendacje-legalizacja-pobytu/
 ---
 
-Tu Żyjemy contributed to recommendations for improving residence legalisation, published by the Polish Migration Forum Foundation on 21 September 2026. They were developed jointly by civil society organisations, migrant initiatives, experts, academics, municipal institutions, and employer and trade union representatives.
+Tu Żyjemy contributed to recommendations for improving residence permit procedures, published by the Polish Migration Forum Foundation on 21 September 2026. They were developed jointly by civil society organisations, migrant initiatives, experts, academics, municipal institutions, and employer and trade union representatives.
 
 The recommendations address timely case processing, stronger staffing at public offices, simpler procedures and protection of the rights of people awaiting residence decisions.
 

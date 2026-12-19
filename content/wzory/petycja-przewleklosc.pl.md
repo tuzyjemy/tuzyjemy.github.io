@@ -15,7 +15,7 @@ tematy:
 
 *Sprawdzono 18.12.2026.*
 
-Petycja służy zmianie w interesie publicznym. Wybierz organ, który może spełnić żądanie. W swojej sprawie o pobyt czasowy sprawdź [ponaglenie](/wzory/ponaglenie-bezczynnosc/). Petycja nie zastępuje odwołania ani nie zatrzymuje jego terminu.
+Petycja służy zmianie w interesie publicznym. Wybierz organ, który może spełnić żądanie. W swojej sprawie o pobyt czasowy sprawdź [ponaglenie](/wzory/ponaglenie-bezczynnosc/). Petycja nie zastępuje odwołania ani nie wstrzymuje biegu terminu do jego wniesienia.
 
 [Przejdź do treści pisma](#letter)
 

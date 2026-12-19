@@ -29,9 +29,9 @@ events:
   description:
     pl: Opublikowaliśmy postulaty protestu. Cztery z piętnastu dotyczyły spraw ogólnopolskich.
     en: We published 15 protest demands. Four concerned national matters.
-    ru: Мы опубликовали 15 требований протеста. Четыре касались общегосударственных вопросов.
+    ru: Мы опубликовали 15 требований участников протеста. Четыре из них касались всей Польши.
     uk: Ми опублікували 15 вимог протесту. Чотири стосувалися загальнодержавних питань.
-    be: Мы апублікавалі 15 патрабаванняў пратэсту. Чатыры датычылі агульнадзяржаўных пытанняў.
+    be: Мы апублікавалі 15 патрабаванняў пратэсту. Чатыры з іх датычыліся ўсёй Польшчы.
   sources:
   - demands
   current:
@@ -44,7 +44,7 @@ events:
   description:
     pl: Podczas protestu w Gdańsku przekazaliśmy wicewojewodzie Emilowi Rojkowi petycję z 11 żądaniami.
     en: During the Gdańsk protest we handed Deputy Voivode Emil Rojek a petition with 11 demands.
-    ru: На протесте в Гданьске мы передали вице-воеводе Эмилю Роеку петицию с 11 требованиями.
+    ru: Во время акции в Гданьске мы передали вице-воеводе Эмилю Роеку петицию с 11 требованиями.
     uk: На протесті в Гданську ми передали віцевоєводі Емілю Роєку петицію з 11 вимогами.
     be: На пратэсце ў Гданьску мы перадалі віцэ-ваяводу Эмілю Роеку петыцыю з 11 патрабаваннямі.
   sources:
@@ -63,10 +63,10 @@ events:
     en: Tu Żyjemy and the office
     ru: Tu Żyjemy и управление
     uk: Tu Żyjemy та управління
-    be: Tu Żyjemy і ўправа
+    be: Tu Żyjemy і ўпраўленне
   description:
     pl: Na spotkaniu uzgodnionym podczas protestu rozmawialiśmy o kolejności rozpatrywania spraw i przygotowaniu dokumentów.
-    en: At the meeting agreed during the protest we discussed processing order and preparing documents.
+    en: At the meeting we arranged during the protest, we discussed the order in which the office handles cases and how to prepare documents.
     ru: На встрече, о которой договорились во время протеста, обсудили очерёдность рассмотрения дел и подготовку документов.
     uk: На зустрічі, про яку домовилися під час протесту, обговорили черговість розгляду справ і підготовку документів.
     be: На сустрэчы, пра якую дамовіліся падчас пратэсту, абмеркавалі чарговасць разгляду спраў і падрыхтоўку дакументаў.
@@ -88,9 +88,9 @@ events:
   description:
     pl: W odpowiedzi na petycję poinformował, że urząd odmówił m.in. publikacji planu likwidacji zaległości i comiesięcznych statystyk.
     en: The reply stated that the office would not publish a backlog reduction plan or monthly statistics.
-    ru: В ответе указано, что управление не опубликует план ликвидации очереди и ежемесячную статистику.
-    uk: У відповіді зазначено, що управління не опублікує план скорочення черги та щомісячну статистику.
-    be: У адказе пазначана, што ўправа не апублікуе план скарачэння чаргі і штомесячную статыстыку.
+    ru: Вице-воевода сообщил, что управление отказалось публиковать план работы с накопившимися делами и ежемесячную статистику.
+    uk: У відповіді на петицію віцевоєвода повідомив, що управління відмовилося, зокрема, оприлюднювати план розгляду накопичених справ і щомісячну статистику.
+    be: У адказе пазначана, што ўпраўленне не апублікуе план скарачэння чаргі і штомесячную статыстыку.
   sources:
   - letterDoc
   - review

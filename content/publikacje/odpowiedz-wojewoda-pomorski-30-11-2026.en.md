@@ -14,14 +14,14 @@ lata: ['2026']
 autor: Tu Żyjemy
 ---
 
-On 30 November, the Pomeranian Voivodeship Office responded to our 11-point petition. We handed it to Emil Rojek, First Vice-Voivode of Pomerania, during the protest in Gdańsk on 7 September.
+On 30 November, the Pomeranian Voivodeship Office responded to our 11-point petition. We handed it to Emil Rojek, First Deputy Voivode of Pomerania, during the protest in Gdańsk on 7 September.
 
 The office’s response covered several points.
 
 - The office will not publish a plan to clear the backlog of residence permit applications.
 - It will not publish the monthly statistics we requested.
 - It will not release data on delays in processing linked applications from members of the same family.
-- Its existing notice on how it handles cases once the Voivodeship Administrative Court returns the case files will remain in place.
+- Its existing notice on how it handles cases once the regional administrative court returns the case files will remain in place.
 
 The office also said that some of our questions should be submitted as requests for access to public information.
 

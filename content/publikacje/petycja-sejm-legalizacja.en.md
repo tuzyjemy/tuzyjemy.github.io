@@ -1,5 +1,5 @@
 ---
-title: Petition to the Sejm to change the regulations on the legalization of stay
+title: Petition to the Sejm to change the rules on residence permits
 description: "On 1 December 2026, the Sejm’s Petitions Committee considered our petition on residence permit procedures."
 date: 2026-06-24
 lastmod: 2026-12-19
@@ -31,12 +31,12 @@ The committee decided to make a formal request (dezyderat) asking the Minister o
 | --- | --- |
 | 24.06.2026 | Petition submitted to the Sejm |
 | 15.07.2026 | Referral to the Petitions Committee |
-| 24.09.2026 | Extension of the consideration deadline (Przedłużenie terminu) |
+| 24.09.2026 | Deadline for considering the petition extended (Przedłużenie terminu) |
 | 01.12.2026 | [The committee considered the petition](/publikacje/petycja-sejm-komisja-1-12-2026/) |
 
 ### Update of 27 September 2026
 
-> The [official petition record](https://www.sejm.gov.pl/sejm10.nsf/agent.xsp?symbol=PETYCJA&NrPetycji=BKSP-153-X-1098%2F26) added **“Przedłużenie terminu” — extension of the deadline** on 24 September. As of 27 September, no new end date is shown. The entry does not report a substantive decision on the demands. We continue to follow the petition’s progress. The further course of the matter depends on the agenda of the Commission.
+> The [official petition record](https://www.sejm.gov.pl/sejm10.nsf/agent.xsp?symbol=PETYCJA&NrPetycji=BKSP-153-X-1098%2F26) added **“Przedłużenie terminu” — extension of the deadline** on 24 September. As of 27 September, no new end date is shown. The entry does not report a substantive decision on the demands. We continue to follow the petition’s progress. What happens next depends on the Petitions Committee’s agenda.
 
 [Our petitions and letters: the overall picture and next steps](/publikacje/odpowiedzi-na-petycje-wrzesien-2026/).
 
@@ -48,5 +48,5 @@ Read our [guide to Article 100d](/poradniki/art-100d-zawieszenie-terminow/).
 
 ## Documents
 
-- [Petition card in the Sejm Information System](https://www.sejm.gov.pl/sejm10.nsf/agent.xsp?symbol=PETYCJA&NrPetycji=BKSP-153-X-1098%2F26) - there is also the full text in PDF
+- [Petition record in the Sejm Information System](https://www.sejm.gov.pl/sejm10.nsf/agent.xsp?symbol=PETYCJA&NrPetycji=BKSP-153-X-1098%2F26) — includes the full text as a PDF
 - [Full text of the petition (Google Docs)](https://docs.google.com/document/d/1O8zeiE06pPdtiWbEQZr7_zSW-xCb2Eto/edit)

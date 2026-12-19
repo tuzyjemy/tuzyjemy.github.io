@@ -9,9 +9,9 @@ official_wait:
   first_header: "Voivodeship"
 
 document_stock:
-  title: "Scale: valid documents held by foreigners"
+  title: "Valid documents held by foreign nationals"
   subtitle: "number of valid documents, 2026"
-  source: "Source: [migracje.gov.pl](https://migracje.gov.pl/statystyki/zakres/polska/). The indicator shows the stock of valid documents, not the number of new applications."
+  source: "Source: [migracje.gov.pl](https://migracje.gov.pl/statystyki/zakres/polska/). The figures count documents that were valid at the time of measurement. They do not measure new applications."
   labels:
     dolnoslaskie: "Lower Silesia"
     malopolskie: "Lesser Poland"
@@ -19,7 +19,7 @@ document_stock:
 
 observed_wait:
   title: "Observed waiting time from application to card collection"
-  subtitle: "months; Pobytrack project observations, end of July 2026"
+  subtitle: "months, based on Pobytrack observations at the end of July 2026"
   source: "Source: [Pobytrack](https://t.me/pobytrack). These are cases observed by the project, not a representative sample. The period also includes production and issuance of the card."
   labels:
     krakow_malopolskie: "Kraków / Lesser Poland"
@@ -36,7 +36,7 @@ wroclaw_wait:
   change_suffix: " in one year"
 
 workload:
-  headers: ["Voivodeship", "Cases per employee", "Period", "How to use"]
+  headers: ["Voivodeship", "Cases per employee", "Period", "How to interpret the figures"]
   no_data: "no data"
   periods:
     "2022": "2022"
@@ -45,5 +45,5 @@ workload:
     h1_2024: "first half of 2024"
   usage:
     official: "official MSWiA indicator"
-    historical: "historical workload before reorganization"
-    no_response: "the office did not respond to a public-information request"
+    historical: "workload before the reorganisation"
+    no_response: "the office did not respond to a request for public information"
