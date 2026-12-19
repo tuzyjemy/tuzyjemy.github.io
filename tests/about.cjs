@@ -34,6 +34,12 @@ async function check(browser) {
     assert.deepEqual(await page.locator('.languages a').evaluateAll(as => as.map(a => a.pathname)), routes);
     assert.equal(await page.locator('main h1').count(), 1);
     assert.equal(await page.locator('#historia strong').count(), 1);
+    for (const id of ['historia', 'protest', 'orzeczenia', 'zespol']) {
+      const image = page.locator('#' + id + ' img');
+      assert.equal(await image.count(), 1);
+      assert((await image.getAttribute('alt')).trim());
+      assert.equal(await image.getAttribute('loading'), 'lazy');
+    }
     assert.equal(await page.locator('.mast a[href$="#contact"]').getAttribute('href'), prefix + 'dolacz/#contact');
     const links = await page.locator('main a').evaluateAll(as => as.map(a => a.href));
     for (const link of links) {
@@ -54,7 +60,7 @@ async function check(browser) {
     await page.keyboard.press('Enter');
     await page.waitForURL(route + '#historia');
     assert.equal(await page.evaluate(() => document.activeElement.id), 'historia');
-    await page.locator('#protest img').scrollIntoViewIfNeeded();
+    await page.locator('#zespol img').scrollIntoViewIfNeeded();
     await page.evaluate(() => Promise.all([...document.images].map(img => img.decode())));
     const text = await page.locator('main p, main h2').allTextContents();
     await page.goto(route + 'plain.html');

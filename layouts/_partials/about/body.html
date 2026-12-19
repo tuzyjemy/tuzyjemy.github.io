@@ -4,6 +4,7 @@
 {{- $right := "" -}}
 {{- if not $plain }}{{ $right = partial "redesign/arrow.html" "right" }}{{ end -}}
 {{- $block := dict "display" "block" -}}
+{{- $drawing := dict "widths" (slice 320 480 640 900) "quality" 90 "sizes" "(max-width: 700px) min(89vw, 425px), min(30vw, 302px)" -}}
 <div class="about-page">
   <div class="wrap">
     <div class="mast">
@@ -30,6 +31,9 @@
     </div>
     <section class="letter" id="historia" tabindex="-1">
       <h2>{{ $copy.petition }}</h2>
+      {{ if not $plain }}
+        {{ partial "redesign/image.html" (merge $drawing (dict "source" "images/shared-draft.webp" "alt" $copy.petition_alt)) }}
+      {{ end }}
       <div class="column">
         {{ $page.RenderString $block $copy.petition_text }}
         <a class="link" href="{{ partial "href.html" "/publikacje/zbiorka-podpisow/" }}"><span>{{ $copy.signatures }}</span>{{ $right }}</a>
@@ -50,6 +54,9 @@
     </section>
     <section class="letter" id="orzeczenia">
       <h2>{{ $copy.courts }}</h2>
+      {{ if not $plain }}
+        {{ partial "redesign/image.html" (merge $drawing (dict "source" "images/comparing-rulings.webp" "alt" $copy.courts_alt)) }}
+      {{ end }}
       <div class="column">
         {{ $page.RenderString $block $copy.courts_text }}
         <a class="link" href="{{ partial "href.html" "/orzeczenia/" }}"><span>{{ $copy.search }}</span>{{ $right }}</a>
@@ -57,6 +64,9 @@
     </section>
     <section class="letter" id="zespol">
       <h2>{{ $copy.team }}</h2>
+      {{ if not $plain }}
+        {{ partial "redesign/image.html" (merge $drawing (dict "source" "images/about/team.webp" "alt" $copy.team_alt)) }}
+      {{ end }}
       <div class="column">{{ $page.RenderString $block $copy.team_text }}</div>
     </section>
     <section class="letter" id="co-dalej">

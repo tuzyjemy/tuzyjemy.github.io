@@ -13,6 +13,7 @@ about:
   illustration: "Five people discuss a document on the table in front of them. A blue line marks the page."
   status: "We work independently as an informal group."
   petition: "Petition"
+  petition_alt: "One person points to a line in a document as another makes a correction in blue."
   petition_text: |-
     We collected **nearly 4,000 signatures** in support of our proposals.
 
@@ -27,6 +28,7 @@ about:
     In the weeks that followed, we met with representatives of the office to discuss possible solutions.
   report: "What happened at the protest"
   courts: "Court rulings"
+  courts_alt: "Two texts appear side by side on a laptop screen. A passage in one is highlighted in yellow."
   courts_text: |-
     We wanted to understand when courts find that a residence permit application has taken too long to process. We also wondered whether their approach to similar cases changes over time.
 
@@ -35,6 +37,7 @@ about:
     More people joined us after we published our findings.
   search: "Search court rulings"
   team: "Who’s behind Tu Żyjemy?"
+  team_alt: "Three people of different ages are talking. One holds a blue folder with papers inside."
   team_text: |-
     We do very different things day to day, but our experiences have brought us together.
 

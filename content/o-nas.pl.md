@@ -13,6 +13,7 @@ about:
   illustration: "Pięć osób omawia leżący przed nimi dokument z niebieską kreską."
   status: "Działamy niezależnie jako grupa nieformalna."
   petition: "Petycja"
+  petition_alt: "Jedna osoba wskazuje wiersz w dokumencie, druga nanosi poprawkę na niebiesko."
   petition_text: |-
     Pod naszymi propozycjami zmian zebraliśmy **blisko 4 tys. podpisów**.
 
@@ -27,6 +28,7 @@ about:
     W kolejnych tygodniach spotykaliśmy się z przedstawicielami urzędu, aby wspólnie omówić możliwe rozwiązania.
   report: "Relacja z protestu"
   courts: "Orzeczenia sądów"
+  courts_alt: "Na ekranie laptopa widać dwa teksty obok siebie. W jednym z nich fragment zaznaczono na żółto."
   courts_text: |-
     Chcieliśmy zrozumieć, kiedy sądy uznają postępowanie w sprawie pobytu za przewlekłe. Ciekawiło nas też, czy z czasem zmienia się ich podejście do podobnych spraw.
 
@@ -35,6 +37,7 @@ about:
     Po publikacji wyników dołączyły do nas kolejne osoby.
   search: "Przeszukaj bazę orzeczeń"
   team: "Kto tworzy Tu Żyjemy?"
+  team_alt: "Rozmawiają trzy osoby w różnym wieku. Jedna z nich trzyma niebieską teczkę z dokumentami."
   team_text: |-
     Łączą nas wspólne doświadczenia, choć na co dzień zajmujemy się różnymi rzeczami.
 

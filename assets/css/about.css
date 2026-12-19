@@ -35,9 +35,9 @@
 .about-page .letter h2 { font-size: clamp(28px, 2.5vw, 36px) }
 .about-page .column { max-width: 66ch; font-size: clamp(17px, 1.33vw, 19px); line-height: 1.57 }
 .about-page strong { font-weight: 650 }
-#protest { grid-template-rows: auto 1fr }
-#protest .column { grid-area: 1 / 2 / 3 / 3 }
-#protest figure { margin: 18px 0 0; width: min(100%, 302px) }
+.about-page .letter:has(img) { grid-template-rows: auto 1fr }
+.about-page .letter:has(img) .column { grid-area: 1 / 2 / 3 / 3 }
+.about-page .letter > :is(img, figure) { margin: 18px 0 0; width: min(100%, 302px) }
 #protest img { aspect-ratio: 2.1; object-fit: cover; object-position: center bottom }
 #protest figcaption { font-size: 14px; color: var(--muted); margin-top: 5px }
 #protest figcaption a { text-decoration: underline; text-underline-offset: 3px }
@@ -74,7 +74,7 @@
   .about-page .letter { padding: 24px 0 }
   .about-page .letter h2 { margin-bottom: 13px }
   .about-page .column { font-size: var(--body) }
-  #protest figure { width: min(100%, 425px); margin: 1px 0 14px }
+  .about-page .letter > :is(img, figure) { width: min(100%, 425px); margin: 1px 0 14px }
   #co-dalej { align-items: flex-start }
   #co-dalej h2 { margin-bottom: 4px }
   .about-invite .wrap { padding-block: 29px }
