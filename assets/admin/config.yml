@@ -231,7 +231,6 @@ collections:
               - { name: courts_text, label: Orzeczenia, widget: markdown, i18n: true }
               - { name: search, label: Odnośnik do bazy, widget: string, i18n: true }
               - { name: team, label: Tytuł o zespole, widget: string, i18n: true }
-              - { name: team_alt, label: Opis ilustracji zespołu, widget: string, i18n: true }
               - { name: team_text, label: Zespół, widget: markdown, i18n: true }
               - { name: news, label: Tytuł o publikacjach, widget: string, i18n: true }
               - { name: latest, label: Odnośnik do publikacji, widget: string, i18n: true }
@@ -264,10 +263,8 @@ collections:
             fields:
               - { name: accent, label: "Wyróżniona końcówka tytułu", widget: string, i18n: true }
               - { name: intro, label: "Wstęp", widget: markdown, i18n: true }
-              - { name: media, label: "Link do kontaktu", widget: string, i18n: true }
-              - { name: wait, label: "Link do statystyk", widget: string, i18n: true }
               - { name: choose, label: "Pytanie o udział", widget: string, i18n: true }
-              - { name: motivation, label: "Dlaczego działamy", widget: text, i18n: true }
+              - { name: motivation, label: "Praca społeczna (także na stronie O nas)", widget: text, i18n: true }
               - { name: copy_address, label: "Kopiowanie adresu", widget: string, i18n: true }
               - { name: back, label: "Powrót do wyboru", widget: string, i18n: true }
               - { name: notice, label: "Ostrzeżenie o danych osobowych", widget: text, i18n: true }

@@ -34,8 +34,11 @@ async function checkLocale(context, lang) {
     if (joining) {
       assert.equal(await page.locator('.resources + #contact:last-child').count(), 1);
       assert.equal(await page.locator('.picker .answer > p').count(), 3);
-      assert.equal(await page.locator('.picker .example, .picker .copy, .picker a[href^="mailto:"]').count(), 0);
-      assert.equal(await page.locator('.answer p a[href="#contact"]').count(), 3);
+      assert.equal(await page.locator('.picker .example, .picker .copy, .opening-join .shortcuts').count(), 0);
+      const email = await page.locator('#contact .mail').getAttribute('href');
+      assert.match(email, /^mailto:.+@.+$/);
+      assert.deepEqual(await page.locator('.pitch a, .answer p a').evaluateAll(as => as.map(a => a.href)), Array(4).fill(email));
+      assert((await page.locator('#choices p strong').innerText()).trim());
       assert.equal(await page.locator('#contact .addresses + #first-message').count(), 1);
       assert(await page.locator('#contact .addresses .copy').isVisible());
     } else {

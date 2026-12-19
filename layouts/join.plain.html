@@ -1,6 +1,6 @@
 {{ define "main" }}
   <h1>{{ .Title }}</h1>
-  <p class="lead">{{ .RenderString .Params.join.intro }}</p>
+  <p class="lead">{{ .RenderString (replace .Params.join.intro "{email}" site.Params.email) }}</p>
   {{ partial "join/body.html" (dict "page" . "plain" true) }}
   <hr>
   <p class="back"><a href="{{ (.OutputFormats.Get "html").Permalink }}">{{ .Title }}</a> — {{ .Site.Title }}</p>

@@ -2,7 +2,7 @@
 title: "O nas"
 url: "/o-nas/"
 description: "Tu Żyjemy to oddolna inicjatywa obywatelska mieszkańców Polski. Chcemy, by każdy wiedział, na jakim etapie jest jego sprawa i kiedy może spodziewać się decyzji."
-lastmod: 2026-12-18
+lastmod: 2026-12-19
 layout: about
 redesign_page: about
 about:
@@ -37,7 +37,6 @@ about:
     Po publikacji wyników dołączyły do nas kolejne osoby.
   search: "Przeszukaj bazę orzeczeń"
   team: "Kto tworzy Tu Żyjemy?"
-  team_alt: "Rozmawiają trzy osoby w różnym wieku. Jedna z nich trzyma niebieską teczkę z dokumentami."
   team_text: |-
     Łączą nas wspólne doświadczenia, choć na co dzień zajmujemy się różnymi rzeczami.
 

@@ -12,10 +12,10 @@
           {{ partial "redesign/arrow.html" "right" }}
         </a>
       {{ end }}
-      <p class="fine">{{ $copy.motivation }}</p>
+      <p><strong>{{ $copy.motivation }}</strong></p>
     </nav>
   {{ else }}
-    <p>{{ $copy.motivation }}</p>
+    <p><strong>{{ $copy.motivation }}</strong></p>
   {{ end }}
   <div>
     {{ range $paths }}
@@ -23,7 +23,7 @@
       <section class="answer" tabindex="-1" id="{{ . }}">
         <div class="eyebrow">{{ $item.category }}</div>
         <h2>{{ $item.heading }}</h2>
-        <p>{{ $page.RenderString $item.description }}</p>
+        <p>{{ $page.RenderString (replace $item.description "{email}" $params.email) }}</p>
       </section>
     {{ end }}
     {{ if not .plain }}

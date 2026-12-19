@@ -22,7 +22,8 @@
 .storyhead .first { font: 500 clamp(29px, 2.52vw, 37px)/1.21 Lora, serif; letter-spacing: -.034em; text-wrap: balance }
 .storyhead img { grid-area: 1 / 2 / 3 / 3; min-width: 0 }
 .storyhead .lead { max-width: 62ch }
-.storyhead .status { font-size: clamp(15px, 1.14vw, 16px); color: var(--muted) }
+.storyhead .status { font-size: clamp(16px, 1.2vw, 18px) }
+.storyhead .status strong { display: block; text-wrap: balance }
 
 .about-page .letter {
   display: grid;

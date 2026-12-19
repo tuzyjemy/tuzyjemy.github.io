@@ -2,7 +2,7 @@
 title: "About us"
 url: "/en/about/"
 description: "Tu Żyjemy is a grassroots initiative run by people who live in Poland. We want everyone to know where their case stands and when to expect a decision."
-lastmod: 2026-12-18
+lastmod: 2026-12-19
 layout: about
 redesign_page: about
 about:
@@ -37,7 +37,6 @@ about:
     More people joined us after we published our findings.
   search: "Search court rulings"
   team: "Who’s behind Tu Żyjemy?"
-  team_alt: "Three people of different ages are talking. One holds a blue folder with papers inside."
   team_text: |-
     We do very different things day to day, but our experiences have brought us together.
 

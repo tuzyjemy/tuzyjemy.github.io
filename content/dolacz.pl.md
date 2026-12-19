@@ -7,11 +7,9 @@ layout: join
 redesign_page: join
 join:
   accent: z nami
-  intro: Widzisz problem, który dotyczy też innych? Masz pomysł na zmianę? [Napisz do nas](#contact). Wystarczą dwa zdania.
-  media: Kontakt i media
-  wait: Ile inni czekają na decyzję?
+  intro: Widzisz problem, który dotyczy też innych? Masz pomysł na zmianę? [Napisz do nas](mailto:{email}). Wystarczą dwa zdania.
   choose: Jak chcesz się włączyć?
-  motivation: W Tu Żyjemy działamy dla idei. Nikt z nas nie otrzymuje za to wynagrodzenia.
+  motivation: W Tu Żyjemy wszyscy pracujemy bez wynagrodzenia. Nikt z nas nie zarabia na tej inicjatywie.
   copy_address: Kopiuj adres
   back: Wybierz inną formę udziału
   notice: W pierwszej wiadomości nie przesyłaj dokumentów, numeru sprawy ani danych osobowych innych osób.
@@ -27,17 +25,17 @@ join:
     hint: Co warto zmienić? Co już działa?
     category: Głos mieszkańców
     heading: Co się dzieje i kogo to dotyczy?
-    description: Nie musisz mieć gotowego rozwiązania. Możesz opowiedzieć, co sprawdziło się w Twoim urzędzie, przesłać link lub zaproponować wspólne działanie. [Napisz do nas](#contact) i opisz sytuację.
+    description: Nie musisz mieć gotowego rozwiązania. Możesz opowiedzieć, co sprawdziło się w Twoim urzędzie, przesłać link lub zaproponować wspólne działanie. [Napisz do nas](mailto:{email}) i opisz sytuację.
   volunteers:
     label: Mogę pomóc
     hint: Tłumaczenia, grafika, spotkania
     category: Wolontariat
     heading: Masz jeden wolny wieczór?
-    description: Przetłumacz zaproszenie, żeby więcej osób mogło je przeczytać. Możesz też poprawić tekst, przygotować grafikę, udostępnić materiał lub pomóc przy spotkaniu. [Napisz nam](#contact), co umiesz i kiedy masz czas.
+    description: Przetłumacz zaproszenie, żeby więcej osób mogło je przeczytać. Możesz też poprawić tekst, przygotować grafikę, udostępnić materiał lub pomóc przy spotkaniu. [Napisz nam](mailto:{email}), co umiesz i kiedy masz czas.
   organizations:
     label: Chcemy działać razem
     hint: Organizacje i grupy nieformalne
     category: Organizacje i grupy
     heading: Zaproponujcie wspólne działanie
-    description: Możecie udostępnić salę na jedno spotkanie, przekazać zaproszenie, skonsultować materiał lub poprzeć konkretną akcję. **Udział w jednym wydarzeniu nie oznacza poparcia dla wszystkich stanowisk Tu Żyjemy.** [Napiszcie nam](#contact), co możemy zrobić razem.
+    description: Możecie udostępnić salę na jedno spotkanie, przekazać zaproszenie, skonsultować materiał lub poprzeć konkretną akcję. **Udział w jednym wydarzeniu nie oznacza poparcia dla wszystkich stanowisk Tu Żyjemy.** [Napiszcie nam](mailto:{email}), co możemy zrobić razem.
 ---

@@ -17,24 +17,15 @@
 .opening-join {
   display: grid;
   grid-template-columns: 1.35fr 1fr;
-  grid-template-rows: auto auto;
-  align-content: center;
   align-items: center;
-  gap: 12px 5%;
+  column-gap: 5%;
   padding: 38px 0 42px;
 }
-.pitch { align-self: end }
 .pitch p { margin-top: 24px; font-size: clamp(18px, 1.45vw, 22px); max-width: 54ch }
 .art {
-  grid-row: 1/3;
-  grid-column: 2;
-  align-self: center;
-  justify-self: end;
   aspect-ratio: 2/1;
   object-fit: contain;
 }
-.shortcuts, .addresses { display: flex; align-items: center; flex-wrap: wrap; gap: 0 26px }
-.shortcuts { align-self: start }
 .join .jump, .join .external {
   font-size: var(--ui);
   font-weight: 600;
@@ -76,7 +67,7 @@
   border-top: 1px solid var(--line);
 }
 .reach-us h2+p, .resources p { margin-top: 13px }
-.addresses { gap: 0 18px; margin-bottom: 8px }
+.addresses { display: flex; align-items: center; flex-wrap: wrap; gap: 0 18px; margin-bottom: 8px }
 .addresses a {
   display: inline-flex;
   align-items: center;
@@ -135,7 +126,7 @@
   font: 450 var(--small)/1.4 Onest, sans-serif;
   letter-spacing: 0;
 }
-.picker nav p { margin-top: 17px }
+.picker nav p { margin-top: 17px; font-size: var(--small); text-wrap: balance }
 .answer h2 { margin: 9px 0 12px }
 .answer a { white-space: nowrap; font-weight: 600 }
 .answer+.answer { margin-top: 40px }
@@ -155,20 +146,16 @@
   .addresses a:last-child { margin-left: 0 }
   .opening-join { grid-template-columns: 1.55fr 1fr; gap: 8px 3%; padding: 24px 0 }
   .picker, .reach-us { grid-template-columns: 1fr 1.48fr; gap: 4% }
-  .shortcuts { column-gap: 18px }
 }
 
 @media (max-width: 760px) {
   .join h1 { font-size: clamp(36px, 10.7vw, 52px) }
   .join h2 { font-size: 27px }
   .opening-join { display: flex; flex-direction: column; align-items: stretch; gap: 12px; padding: 17px 0 18px }
-  .pitch, .shortcuts { align-self: auto }
   .pitch p { font-size: var(--body); margin-top: 17px }
   .art { width: min(77%, 325px); align-self: center }
-  .join .shortcuts { column-gap: 18px }
   .join:not(.enhanced) #contact { scroll-margin-top: 210px }
   .join:not(.enhanced) #contact-heading { scroll-margin-top: 240px }
-  .shortcuts .jump { min-height: 40px }
   .join .jump { font-size: 15px; gap: 4px }
   .join .arrow { width: 18px; height: 18px }
   .picker, .resources, .reach-us { grid-template-columns: 1fr; gap: 22px; padding: 24px 0 }
@@ -192,11 +179,9 @@
 @media (max-width: 369px) {
   .join:not(:lang(pl)) h1 { font-size: clamp(28px, 9vw, 33px) }
   .join .pitch p { line-height: 1.4 }
-  .join .shortcuts .jump { min-height: 36px }
   .join .jump { font-size: 14px }
   .join .art { width: 58% }
   .join .opening-join { gap: 6px; padding: 12px 0 }
-  .join .shortcuts { justify-content: start; column-gap: 12px }
   .join .jump { gap: 2px }
   .join .jump .arrow { width: 15px }
   .join .pitch p { margin-top: 13px }

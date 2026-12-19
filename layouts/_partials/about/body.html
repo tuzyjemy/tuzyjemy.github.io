@@ -4,6 +4,7 @@
 {{- $right := "" -}}
 {{- if not $plain }}{{ $right = partial "redesign/arrow.html" "right" }}{{ end -}}
 {{- $block := dict "display" "block" -}}
+{{- $table := dict "source" "images/about/at-the-table.png" "alt" $copy.illustration -}}
 {{- $drawing := dict "widths" (slice 320 480 640 900) "quality" 90 "sizes" "(max-width: 700px) min(89vw, 425px), min(30vw, 302px)" -}}
 <div class="about-page">
   <div class="wrap">
@@ -22,11 +23,11 @@
     <div class="storyhead" id="poczatek">
       <p class="first">{{ $copy.opening }}</p>
       {{ if not $plain }}
-        {{ partial "redesign/image.html" (dict "source" "images/about/at-the-table.png" "widths" (slice 480 800 1200) "sizes" "(max-width: 700px) min(89vw, 425px), min(42vw, 565px)" "alt" $copy.illustration "priority" true) }}
+        {{ partial "redesign/image.html" (merge $table (dict "widths" (slice 480 800 1200) "sizes" "(max-width: 700px) min(89vw, 425px), min(42vw, 565px)" "priority" true)) }}
       {{ end }}
       <div class="lead">
         {{ $page.Content }}
-        <p class="status">{{ $copy.status }}</p>
+        <p class="status">{{ $copy.status }} {{ with $page.Site.GetPage "/dolacz" }}<strong>{{ .Params.join.motivation }}</strong>{{ end }}</p>
       </div>
     </div>
     <section class="letter" id="historia" tabindex="-1">
@@ -65,7 +66,7 @@
     <section class="letter" id="zespol">
       <h2>{{ $copy.team }}</h2>
       {{ if not $plain }}
-        {{ partial "redesign/image.html" (merge $drawing (dict "source" "images/about/team.webp" "alt" $copy.team_alt)) }}
+        {{ partial "redesign/image.html" (merge $drawing $table) }}
       {{ end }}
       <div class="column">{{ $page.RenderString $block $copy.team_text }}</div>
     </section>

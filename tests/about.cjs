@@ -34,6 +34,9 @@ async function check(browser) {
     assert.deepEqual(await page.locator('.languages a').evaluateAll(as => as.map(a => a.pathname)), routes);
     assert.equal(await page.locator('main h1').count(), 1);
     assert.equal(await page.locator('#historia strong').count(), 1);
+    const motivation = await page.locator('.status strong').textContent();
+    assert(motivation.trim());
+    assert(fs.readFileSync(file(prefix + 'dolacz/'), 'utf8').includes(motivation));
     for (const id of ['historia', 'protest', 'orzeczenia', 'zespol']) {
       const image = page.locator('#' + id + ' img');
       assert.equal(await image.count(), 1);
