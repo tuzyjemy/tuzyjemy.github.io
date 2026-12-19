@@ -92,12 +92,6 @@
     hide();
     syncLanguages();
     target.focus({preventScroll: true});
-    target.scrollIntoView({block: 'nearest'});
-  }
-
-  function reveal() {
-    body.focus({preventScroll: true});
-    panel.scrollIntoView({block: 'start', behavior: 'instant'});
   }
 
   if (panel) {
@@ -107,7 +101,7 @@
     reopen.addEventListener('click', () => {
       show(null, selected);
       saveCase();
-      reveal();
+      body.focus({preventScroll: true});
     });
     switches.addEventListener('click', event => {
       const button = event.target.closest('[data-select]');
@@ -219,9 +213,12 @@
     button.hidden = false;
     button.addEventListener('click', () => {
       if (button === trigger) return close();
+      const top = button.getBoundingClientRect().top;
       show(button);
       saveCase();
-      reveal();
+      // Keep the clicked row in place if the previous panel was above it.
+      const shift = button.getBoundingClientRect().top - top;
+      if (shift) window.scrollBy({top: shift, behavior: 'instant'});
     });
   }
   query.form.hidden = catalogue.querySelector('.toolbar').hidden = false;

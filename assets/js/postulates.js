@@ -13,7 +13,6 @@
   const trail = $('.trail'),
     toc = $('.toc');
   let owner = '',
-    origin = null,
     rev = 0;
   const current = () => {
     try {
@@ -38,8 +37,7 @@
   const state = () => ({
     open: articles.filter(open).map((a) => a.id),
     extras: extras.filter((d) => d.open).map((d) => d.id),
-    owner,
-    origin
+    owner
   });
   const snapshot = () =>
     history.replaceState({ ...state(), y: scrollY, focus: document.activeElement?.id || '' }, '');
@@ -47,7 +45,7 @@
     history[replace || current() === key ? 'replaceState' : 'pushState'](state(), '', '#' + key);
     languageLinks();
   };
-  function relocate(id, where = null) {
+  function relocate(id) {
     if (owner) {
       const old = caller(owner);
       old.hidden = false;
@@ -65,7 +63,6 @@
       }
     }
     owner = id;
-    origin = where;
     if (id) {
       const link = caller(id);
       link.before(shared);
@@ -113,26 +110,18 @@
     if (pad()) window.scrollTo(0, Math.round(top - pad() - offset));
     update();
   }
-  function position(n, prior) {
-    update();
-    if (prior != null) window.scrollBy(0, Math.round(n.getBoundingClientRect().top - prior));
-    const rect = n.getBoundingClientRect();
-    if (rect.top < pad() + 3 || rect.bottom > innerHeight - 5) align(n);
-    focus(n);
-    update();
-  }
   // History traversal restores the previous reading position. A deep link targets the exact disclosure or event.
-  function apply(key, { restore = null, where = null, keyboard = true } = {}) {
+  function apply(key, { restore = null, keyboard = true } = {}) {
     ++rev;
     languageLinks();
     const [id, suffix] = key.split('--');
     if (restore?.open) {
-      relocate(restore.owner || '', restore.origin);
+      relocate(restore.owner || '');
       articles.forEach((a) => expand(a, restore.open.includes(a.id)));
       extras.forEach((d) => (d.open = restore.extras.includes(d.id)));
     } else if (family.includes(id) && suffix && by(key)) {
       expand(by(id), true);
-      if (owner !== id) relocate(id, where);
+      if (owner !== id) relocate(id);
     }
     const node = by(key) || by('start'),
       a = node.closest('article'),
@@ -196,23 +185,33 @@
       update();
     });
   }
-  function toggle(d) {
-    const a = d.closest('article'),
+  function toggle(d, link = null) {
+    const a = (link || d).closest('article'),
       s = d.querySelector('summary');
     snapshot();
-    if (!d.open) {
-      apply(d.id);
+    ++rev;
+    if (link || !d.open) {
+      if (link) {
+        // Moving an already open timeline from above can displace the clicked row.
+        const top = link.getBoundingClientRect().top;
+        relocate(a.id);
+        const shift = s.getBoundingClientRect().top - top;
+        if (shift) window.scrollBy({ top: shift, behavior: 'instant' });
+      } else {
+        d.open = true;
+        if (!d.classList.contains('case-history')) align(d);
+      }
       save(d.id);
+      focus(s);
     } else {
-      ++rev;
-      const link = d === shared ? caller(owner) : s,
-        where = d === shared ? origin : null;
+      const trigger = d === shared ? caller(owner) : s;
       if (d === shared) relocate('');
       else d.open = false;
       const other = a.querySelector('details[open]');
       save(other?.id || a.id, true);
-      position(link, where);
+      focus(trigger);
     }
+    update();
   }
   extras.forEach((d) => {
     const s = d.querySelector('summary');
@@ -237,10 +236,10 @@
     const l = e.target.closest('a[href^="#"]');
     if (!l || e.ctrlKey || e.metaKey || e.shiftKey || e.altKey || !by(l.hash.slice(1))) return;
     e.preventDefault();
+    if (l.matches('.family-link')) return toggle(shared, l);
     snapshot();
-    const key = l.hash.slice(1),
-      where = l.matches('.family-link') ? l.getBoundingClientRect().top : null;
-    apply(key, { where });
+    const key = l.hash.slice(1);
+    apply(key);
     save(key);
     if (l.matches('.perma') && navigator.clipboard?.writeText) {
       navigator.clipboard

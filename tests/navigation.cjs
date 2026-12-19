@@ -49,6 +49,52 @@ async function changeLanguage(page, lang) {
   await page.waitForLoadState();
 }
 
+async function checkInlineHistory(page) {
+  const top = locator => locator.evaluate(el => el.getBoundingClientRect().top);
+  async function toggle(button, anchor, result = anchor) {
+    await button.evaluate(el => el.scrollIntoView({ block: 'center', behavior: 'instant' }));
+    const before = await top(anchor);
+    await button.click();
+    const after = await top(result);
+    assert(Math.abs(before - after) <= 1, `${button} moved from ${before} to ${after}`);
+  }
+
+  await page.goto('/nasze-postulaty/');
+  await page.evaluate(() => document.fonts.ready);
+  for (const id of ['ud408', 'rodziny', 'praca']) {
+    const proposal = page.locator('#' + id);
+    await proposal.locator('.toggle').click();
+    const button = proposal.locator('.family-link, .case-history:not([data-family]) summary');
+    const summary = proposal.locator('.case-history summary');
+    await toggle(button, button, summary);
+    assert(await proposal.locator('.case-body').isVisible());
+    assert.equal(new URL(page.url()).hash, '#' + id + '--historia');
+    if (id !== 'rodziny') {
+      await toggle(proposal.locator('.case-close'), summary, button);
+      assert(await button.isVisible());
+    }
+  }
+  await page.goto('/nasze-postulaty/#firma--historia');
+  await page.waitForSelector('#firma .case-history[open] summary');
+  const y = await top(page.locator('#firma .case-history summary'));
+  assert(y >= 0 && y < 120, 'A direct link should still scroll to the requested history');
+
+  await page.goto('/publikacje/');
+  await page.evaluate(() => document.fonts.ready);
+  const rows = page.locator('[data-cases]');
+  for (const row of [rows.first(), rows.nth(1)]) {
+    await toggle(row, row);
+    assert.equal(await row.getAttribute('aria-expanded'), 'true');
+  }
+  await toggle(rows.nth(1), rows.nth(1));
+  await page.goto('/publikacje/petycja-sejm-legalizacja/');
+  await page.evaluate(() => document.fonts.ready);
+  const panel = page.locator('[data-history]');
+  await toggle(panel.locator('.case-close'), panel);
+  await toggle(panel.locator('.case-reopen'), panel);
+  assert(await panel.locator('.case-body').isVisible());
+}
+
 async function checkArchive(page) {
   const topic = 'Odpowiedzi instytucji';
   const query = 'WSC-IV.142.3.2026.DK';
@@ -156,6 +202,7 @@ chromium.launch(process.env.CHROME_BIN ? { executablePath: process.env.CHROME_BI
   .then(async browser => {
     try {
       const page = await openPage(browser, true);
+      await checkInlineHistory(page);
       await checkArchive(page);
       await checkFragments(page, true);
       await checkFragments(await openPage(browser, false), false);
