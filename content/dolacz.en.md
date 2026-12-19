@@ -27,7 +27,7 @@ join:
     hint: What could be better? What already works?
     category: Residents’ experiences
     heading: What’s happening and who does it affect?
-    description: You don’t need to have a solution. You can share what works well at your local office, send a link or suggest something we could do together. [Write to us](#contact) about one situation you’ve experienced.
+    description: You don’t need to have a solution. You can share what works well at your local office, send a link or suggest something we could do together. [Write to us](#contact) and describe the situation.
   volunteers:
     label: I can help
     hint: Translation, graphics, meetings

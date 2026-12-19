@@ -27,7 +27,7 @@ join:
     hint: Co warto zmienić? Co już działa?
     category: Głos mieszkańców
     heading: Co się dzieje i kogo to dotyczy?
-    description: Nie musisz mieć gotowego rozwiązania. Możesz opowiedzieć, co sprawdziło się w Twoim urzędzie, przesłać link lub zaproponować wspólne działanie. [Napisz do nas](#contact) i opisz jedną sytuację.
+    description: Nie musisz mieć gotowego rozwiązania. Możesz opowiedzieć, co sprawdziło się w Twoim urzędzie, przesłać link lub zaproponować wspólne działanie. [Napisz do nas](#contact) i opisz sytuację.
   volunteers:
     label: Mogę pomóc
     hint: Tłumaczenia, grafika, spotkania
