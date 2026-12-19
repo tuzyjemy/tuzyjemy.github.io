@@ -1,5 +1,5 @@
 ---
-title: "Ponaglenie ў справе аб дазволе на часовае знаходжанне"
+title: "Ponaglenie пры затрымцы разгляду заявы на дазвол на часовае знаходжанне"
 description: "Як абгрунтаваць, што ваявода бяздзейнічае ці зацягвае разгляд справы."
 date: 2026-05-12
 lastmod: 2026-12-18
@@ -29,7 +29,7 @@ tematy:
 
 ## Што падрыхтаваць
 
-Адрасат — **Szef Urzędu do Spraw Cudzoziemców**. Падайце ліст праз ваяводу, які вядзе справу ([art. 22 ust. 2](https://eli.gov.pl/api/acts/DU/2025/1079/text/U/D20251079Lj.pdf), [art. 37 § 3 KPA](https://eli.gov.pl/api/acts/DU/2025/1691/text.pdf)). Падрыхтуйце заяву, патрабаванні, паведамленні, адказы і пацвярджэнні ўручэння. Калі сумняваецеся, звярніцеся па [прававую дапамогу для замежнікаў](https://www.gov.pl/web/nieodplatna-pomoc/pomoc-dla-cudzoziemcow).
+Адрасуйце ліст кіраўніку Упраўлення па справах іншаземцаў (**Szef Urzędu do Spraw Cudzoziemców**). Падайце ліст праз ваяводу, які вядзе справу ([art. 22 ust. 2](https://eli.gov.pl/api/acts/DU/2025/1079/text/U/D20251079Lj.pdf), [art. 37 § 3 KPA](https://eli.gov.pl/api/acts/DU/2025/1691/text.pdf)). Падрыхтуйце заяву, патрабаванні, паведамленні, адказы і пацвярджэнні ўручэння. Калі сумняваецеся, звярніцеся па [прававую дапамогу для замежнікаў](https://www.gov.pl/web/nieodplatna-pomoc/pomoc-dla-cudzoziemcow).
 
 ## Тэкст ponaglenia ў справе аб знаходжанні {#letter}
 
@@ -39,7 +39,7 @@ tematy:
 
 Праверце адрас установы ў яе бюлетэні BIP. Падайце падпісаны зварот асабіста і папрасіце паставіць адзнаку на копіі ці дашліце яго заказным лістом з паведамленнем пра ўручэнне. Анлайн скарыстайцеся адрасам e-Doręczenia або сэрвісам для гэтай працэдуры. З 01.01.2026 для [ePUAP патрэбная асобная прававая падстава](https://www.gov.pl/web/e-doreczenia/zmiany-w-komunikacji-elektronicznej-od-1-stycznia-2026-roku). Захавайце копію і пацвярджэнні адпраўкі і атрымання ([art. 63 KPA](https://eli.gov.pl/api/acts/DU/2025/1691/text.pdf)).
 
-Калі ў e-Doręczenia вы змясцілі тэкст звароту ў само паведамленне, падпішыце паведамленне. Калі зварот у файле, **падпішыце файл асобна**. Кнопка «Podpisz treść i wyślij» не падпісвае ўкладанняў. Скарыстайцеся подпісам *zaufany*, *osobisty* ці *kwalifikowany*. Зварот, дасланы звычайнай электроннай поштай, як правіла, пакінуць без разгляду ([інструкцыя](https://www.gov.pl/web/e-doreczenia/e-doreczenia--jak-poprawnie-podpisywac-zalaczniki), [art. 14 і 63 KPA](https://eli.gov.pl/api/acts/DU/2025/1691/text.pdf)).
+Калі ў e-Doręczenia вы змясцілі тэкст звароту ў само паведамленне, падпішыце паведамленне. Калі зварот у файле, **падпішыце файл асобна**. Кнопка «Podpisz treść i wyślij» не падпісвае ўкладанняў. Выберыце адзін з трох відаў подпісу — *podpis zaufany*, *podpis osobisty* ці *podpis kwalifikowany*. Зварот, дасланы звычайнай электроннай поштай, як правіла, пакінуць без разгляду ([інструкцыя](https://www.gov.pl/web/e-doreczenia/e-doreczenia--jak-poprawnie-podpisywac-zalaczniki), [art. 14 і 63 KPA](https://eli.gov.pl/api/acts/DU/2025/1691/text.pdf)).
 
 ## Што далей
 

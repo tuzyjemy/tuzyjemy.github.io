@@ -20,7 +20,7 @@ wniosek-o-zaswiadczenie:
     ru: "**A** — для оформления пособия на ребёнка (świadczenie wychowawcze) в ZUS. **B** — для банка или других целей. Уточните, что должна подтвердить справка."
     en: "**A** — ZUS child benefit (świadczenie wychowawcze). **B** — a bank or another purpose. Check what the certificate should confirm."
     uk: "**A** — для оформлення допомоги на виховання дитини (świadczenie wychowawcze) у ZUS. **B** — для банку чи іншої мети. Уточніть, що має підтвердити довідка."
-    be: "**A** — для дапамогі świadczenie wychowawcze ў ZUS. **B** — для банка ці іншай мэты. Удакладніце, што мае пацвердзіць даведка."
+    be: "**A** — для афармлення дапамогі на выхаванне дзіцяці (świadczenie wychowawcze) у ZUS. **B** — для банка ці іншай мэты. Удакладніце, што мае пацвердзіць даведка."
 
 ponaglenie-zaswiadczenie:
   related: /poradniki/zaswiadczenie-w-sprawie-pobytowej

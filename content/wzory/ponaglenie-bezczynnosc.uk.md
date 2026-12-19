@@ -1,5 +1,5 @@
 ---
-title: "Ponaglenie у справі про тимчасове перебування"
+title: "Ponaglenie у разі затримки розгляду заяви на дозвіл на тимчасове перебування"
 description: "Як обґрунтувати скаргу на бездіяльність воєводи або затягування розгляду."
 date: 2026-05-12
 lastmod: 2026-12-18
@@ -29,7 +29,7 @@ tematy:
 
 ## Що підготувати
 
-Адресат — **Szef Urzędu do Spraw Cudzoziemców**. Подайте лист через воєводу, який веде справу ([art. 22 ust. 2](https://eli.gov.pl/api/acts/DU/2025/1079/text/U/D20251079Lj.pdf), [art. 37 § 3 KPA](https://eli.gov.pl/api/acts/DU/2025/1691/text.pdf)). Підготуйте заяву, вимоги, повідомлення, відповіді й підтвердження вручення. Якщо сумніваєтесь, зверніться по [правову допомогу для іноземців](https://www.gov.pl/web/nieodplatna-pomoc/pomoc-dla-cudzoziemcow).
+Адресуйте лист керівникові Управління у справах іноземців (**Szef Urzędu do Spraw Cudzoziemców**). Подайте лист через воєводу, який веде справу ([art. 22 ust. 2](https://eli.gov.pl/api/acts/DU/2025/1079/text/U/D20251079Lj.pdf), [art. 37 § 3 KPA](https://eli.gov.pl/api/acts/DU/2025/1691/text.pdf)). Підготуйте заяву, вимоги, повідомлення, відповіді й підтвердження вручення. Якщо сумніваєтесь, зверніться по [правову допомогу для іноземців](https://www.gov.pl/web/nieodplatna-pomoc/pomoc-dla-cudzoziemcow).
 
 ## Текст ponaglenia у справі про перебування {#letter}
 
@@ -39,7 +39,7 @@ tematy:
 
 Перевірте адресу установи в її бюлетені BIP. Подайте підписане звернення особисто й попросіть поставити відмітку на копії або надішліть його рекомендованим листом із повідомленням про вручення. Онлайн скористайтеся адресою e-Doręczenia або сервісом для цієї процедури. З 01.01.2026 для [ePUAP потрібна окрема правова підстава](https://www.gov.pl/web/e-doreczenia/zmiany-w-komunikacji-elektronicznej-od-1-stycznia-2026-roku). Збережіть копію та підтвердження відправлення й отримання ([art. 63 KPA](https://eli.gov.pl/api/acts/DU/2025/1691/text.pdf)).
 
-Якщо ви вписали звернення в текст повідомлення в e-Doręczenia, підпишіть саме повідомлення. Якщо долучили заяву як файл, **підпишіть його окремо**. Кнопка «Podpisz treść i wyślij» не підписує вкладень. Використайте підпис *zaufany*, *osobisty* або *kwalifikowany*. Звернення, надіслане звичайною електронною поштою, за загальним правилом залишать без розгляду ([інструкція](https://www.gov.pl/web/e-doreczenia/e-doreczenia--jak-poprawnie-podpisywac-zalaczniki), [art. 14 і 63 KPA](https://eli.gov.pl/api/acts/DU/2025/1691/text.pdf)).
+Якщо ви вписали звернення в текст повідомлення в e-Doręczenia, підпишіть саме повідомлення. Якщо долучили заяву як файл, **підпишіть його окремо**. Кнопка «Podpisz treść i wyślij» не підписує вкладень. Виберіть один із трьох видів підпису — *podpis zaufany*, *podpis osobisty* або *podpis kwalifikowany*. Звернення, надіслане звичайною електронною поштою, за загальним правилом залишать без розгляду ([інструкція](https://www.gov.pl/web/e-doreczenia/e-doreczenia--jak-poprawnie-podpisywac-zalaczniki), [art. 14 і 63 KPA](https://eli.gov.pl/api/acts/DU/2025/1691/text.pdf)).
 
 ## Що далі
 

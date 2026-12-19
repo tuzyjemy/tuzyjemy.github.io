@@ -27,7 +27,7 @@ knowledge:
       image: book
       path: /poradniki/
     - title: Зразки звернень
-      text: Знайдіть зразок листа до установи або суду.
+      text: Виберіть зразок звернення до установи чи суду.
       image: envelope
       path: /wzory/
     - title: Рішення судів
@@ -35,7 +35,7 @@ knowledge:
       image: court
       path: /orzeczenia/
     - title: Статистика й аналітика
-      text: Порівняйте дані про час очікування та роботу різних установ.
+      text: Порівняйте, як працюють установи й скільки доводиться чекати на рішення в різних воєводствах.
       image: analysis
       topic: Analizy
 news: Що в нас нового?
