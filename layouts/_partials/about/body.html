@@ -6,7 +6,13 @@
 {{- $block := dict "display" "block" -}}
 {{- $table := dict "source" "images/about/at-the-table.png" "alt" $copy.illustration -}}
 {{- $drawing := dict "widths" (slice 320 480 640 900) "quality" 90 "sizes" "(max-width: 700px) min(89vw, 425px), min(30vw, 302px)" -}}
-<div class="about-page">
+{{- $teamFirst := eq $page.Language.Lang "pl" -}}
+{{- $teamImage := $table -}}
+{{- if $teamFirst -}}
+  {{- $teamImage = dict "source" "images/about/team.webp" "alt" "Trzy osoby rozmawiają ze sobą." -}}
+{{- end -}}
+{{- $teamHTML := partial "about/team.html" (dict "page" $page "plain" $plain "image" (merge $drawing $teamImage)) -}}
+<div class="about-page{{ if $teamFirst }} reordered{{ end }}">
   <div class="wrap">
     <div class="mast">
       <h1>{{ $page.Title }}</h1>
@@ -30,6 +36,7 @@
         <p class="status">{{ $copy.status }} {{ with $page.Site.GetPage "/dolacz" }}<strong>{{ .Params.join.motivation }}</strong>{{ end }}</p>
       </div>
     </div>
+    {{ if $teamFirst }}{{ $teamHTML }}{{ end }}
     <section class="letter" id="historia" tabindex="-1">
       <h2>{{ $copy.petition }}</h2>
       {{ if not $plain }}
@@ -63,13 +70,7 @@
         <a class="link" href="{{ partial "href.html" "/orzeczenia/" }}"><span>{{ $copy.search }}</span>{{ $right }}</a>
       </div>
     </section>
-    <section class="letter" id="zespol">
-      <h2>{{ $copy.team }}</h2>
-      {{ if not $plain }}
-        {{ partial "redesign/image.html" (merge $drawing $table) }}
-      {{ end }}
-      <div class="column">{{ $page.RenderString $block $copy.team_text }}</div>
-    </section>
+    {{ if not $teamFirst }}{{ $teamHTML }}{{ end }}
     <section class="letter" id="co-dalej">
       <h2>{{ $copy.news }}</h2>
       <div class="column">

@@ -9,7 +9,7 @@ join:
   accent: z nami
   intro: Widzisz problem, który dotyczy też innych? Masz pomysł na zmianę? [Napisz do nas](mailto:{email}). Wystarczą dwa zdania.
   choose: Jak chcesz się włączyć?
-  motivation: W Tu Żyjemy wszyscy pracujemy bez wynagrodzenia. Nikt z nas nie zarabia na tej inicjatywie.
+  motivation: Każde z nas poświęca swój czas, bo wierzy, że razem możemy coś zmienić. Nikt z nas nie otrzymuje za tę pracę wynagrodzenia.
   copy_address: Kopiuj adres
   back: Wybierz inną formę udziału
   notice: W pierwszej wiadomości nie przesyłaj dokumentów, numeru sprawy ani danych osobowych innych osób.

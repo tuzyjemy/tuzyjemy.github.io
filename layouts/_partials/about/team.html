@@ -1,0 +1,7 @@
+<section class="letter" id="zespol">
+  <h2>{{ .page.Params.about.team }}</h2>
+  {{ if not .plain }}
+    {{ partial "redesign/image.html" .image }}
+  {{ end }}
+  <div class="column">{{ .page.RenderString (dict "display" "block") .page.Params.about.team_text }}</div>
+</section>

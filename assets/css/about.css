@@ -93,3 +93,6 @@
   .about-page .mast nav { column-gap: 12px }
   .about-page .mast .link { font-size: 14px }
 }
+
+.reordered #zespol { border-top: 2px solid var(--ink) }
+.reordered #historia { border-top: 1px solid var(--line) }
