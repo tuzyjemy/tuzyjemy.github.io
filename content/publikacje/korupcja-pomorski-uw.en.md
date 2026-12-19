@@ -1,6 +1,6 @@
 ---
 title: Bribes to speed up residence cases at the Pomeranian Voivodeship Office
-description: Detentions in November 2024 and June 2025. The investigation concerns benefits accepted in exchange for faster decisions.
+description: Investigators made arrests in November 2024 and June 2025 over alleged payments for faster residence permit decisions.
 date: 2025-06-11
 instytucje:
 - Pomorski Urząd Wojewódzki
@@ -18,12 +18,10 @@ aliases:
 ## What happened
 
 In **November 2024**, five people were detained, including an official of the Pomeranian
-Voivodeship Office. According to investigators, the scheme involved speeding up residence
-legalisation cases in exchange for financial benefits. The arrests were made in Gdańsk,
+Voivodeship Office. According to investigators, the scheme involved fast-tracking residence permit applications in exchange for financial benefits. The arrests were made in Gdańsk,
 Gdynia and Bydgoszcz.
 
-The figures cited by investigators: from several hundred to several thousand złoty per
-foreigner, with the official's annual income from this estimated at **at least 30,000 zł**.
+Investigators said each foreign national paid between several hundred and several thousand złoty. They estimated that the official received **at least 30,000 zł** a year from the scheme.
 Dozens of people of various nationalities were said to have used the scheme.
 
 > Pośrednicy powoływali się na wpływy w Pomorskim Urzędzie Wojewódzkim, za które również
@@ -33,25 +31,20 @@ Dozens of people of various nationalities were said to have used the scheme.
 > they also accepted financial benefits from foreigners.)*
 
 In **June 2025**, nine more people were detained in the same investigation — Ukrainian
-citizens. They were charged under art. 230a § 1 of the Criminal Code: giving a financial
-benefit in exchange for intermediation in settling a matter at a public office. According
+citizens. They were charged under art. 230a § 1 of the Criminal Code with paying intermediaries to arrange for a public office to handle their cases. According
 to investigators, the official had been accepting benefits since 2022.
 
-## The connection to delay
+## How delays contribute to the problem {#the-connection-to-delay}
 
 This is precisely the mechanism described in our [petition to the Pomeranian
 Voivode](/publikacje/petycja-wojewoda-pomorski/). When the ordinary route takes a year or
 more, intermediaries appear promising a shortcut — and a market forms in which people pay
 for something that ought to work on its own.
 
-It is worth noting who was charged here: alongside the official and the intermediaries,
-the foreigners who paid. Delay does not only extend the waiting — it puts people in a
-position where breaking the law starts to look like the only way out.
+Those charged included the foreign nationals who allegedly paid, as well as the official and the intermediaries. Long delays can leave people feeling that breaking the law is the only way out.
 
 {{< notatka >}}
-We describe detentions and charges, not convictions. Everyone named in this case is
-covered by the **presumption of innocence** until a final conviction. We publish no
-personal data — the sources contain none either.
+We are reporting on arrests and charges. The **presumption of innocence** applies to everyone involved unless and until a conviction becomes final. Neither we nor our sources publish personal details.
 {{< /notatka >}}
 
 ## Sources

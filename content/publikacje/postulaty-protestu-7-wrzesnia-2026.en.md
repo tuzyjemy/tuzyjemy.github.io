@@ -1,5 +1,5 @@
 ---
-title: We do not want to wait for years. The aim and demands of the residence-legalisation protest
+title: We don’t want to wait for years. Why we’re protesting over residence permits and what we want to change
 description: The aim and 15 demands of the 7 September protest in Gdańsk — addressed to the Pomeranian Voivode and to the government.
 date: 2026-08-25
 lastmod: 2026-09-07
@@ -14,10 +14,7 @@ aliases:
 ---
 
 {{< notatka typ="info" >}}
-The petition prepared on the basis of these demands was **handed to the first
-vice-voivode on 7 September 2026** during the protest. It contained 11 points — those
-falling within the competence of the Pomeranian Voivodeship Office; the remaining 4
-concern nationwide matters and are addressed to the government and the Sejm.
+We **handed the petition to the First Deputy Voivode on 7 September 2026** during the protest. It covered the 11 demands the Pomeranian Voivodeship Office has the power to address. The remaining 4 concern national issues and are addressed to the government and the Sejm.
 
 [How the protest went and what comes next](/publikacje/protest-7-09-2026-rezultaty/)
 
@@ -25,16 +22,16 @@ concern nationwide matters and are addressed to the government and the Sejm.
 {{< /notatka >}}
 
 {{< notatka typ="info" >}}
-Below we summarise **11 demands from the petition to the Voivode prepared for 7 September 2026**, followed by a separate section of nationwide demands. The new petition clarifies the requests on statistics, staffing and FAMI in the petition submitted on 24 June 2026. It also contains distinct demands concerning a plan to clear the backlog, related family cases, continued proceedings after a complaint to WSA, and the handling of certificates and correspondence.
+Below we summarise **11 demands from the petition to the Voivode prepared for 7 September 2026**, followed by a separate section of nationwide demands. The new petition clarifies the requests on statistics, staffing and FAMI in the petition submitted on 24 June 2026. It also contains distinct demands concerning a plan to clear the backlog, related family cases, continued proceedings after a complaint to the WSA, and the handling of certificates and correspondence.
 
 [Delays in residence proceedings: the problem, its impact and the changes needed](/publikacje/przewleklosc-postepowan-pobytowych/)
 {{< /notatka >}}
 
 The protest concerns the system and institutional accountability, not the assessment of individual office staff. The state accepts an application, collects the fee, and then leaves a person without a decision for two or three years.
 
-We do not call for changes to the rules for granting Polish citizenship or automatically positive decisions.
+We’re not asking for changes to the rules for granting Polish citizenship or for applications to be approved automatically.
 
-Behind every case there is a person, not a file that can be put on a shelf. People cannot put their lives on hold for two or three years: they have to work, raise children, get medical treatment, run businesses, travel and plan for the future. That is why we want residence-legalisation cases in the Pomeranian Voivodeship and across Poland to be handled within a reasonable and predictable time. But the slogan "work faster" is not enough. We expect concrete measures, deadlines and data.
+Behind every case there is a person, not a file that can be put on a shelf. People cannot put their lives on hold for two or three years: they have to work, raise children, get medical treatment, run businesses, travel and plan for the future. That is why we want residence permit applications in the Pomeranian Voivodeship and across Poland to be handled within a reasonable and predictable time. But the slogan "work faster" is not enough. We expect concrete measures, deadlines and data.
 
 Our aim is:
 
@@ -48,13 +45,13 @@ Our aim is:
 We expect:
 
 1. **a public plan to clear the backlog and comparable data** — with quarterly targets, specific deadlines, monthly statistics, regular assessment of results and corrective action;
-2. **effective organisation and a response to every demand** — assessment of staffing, actual case handling, MOS and FAMI results; coordination of related family cases, continued work after a complaint to WSA, timely handling of certificates and correspondence, an implementation schedule and a working meeting;
+2. **effective organisation and a response to every demand** — assessment of staffing, actual case handling, MOS and FAMI results; coordination of related family cases, continued work after a complaint to the WSA, timely handling of certificates and correspondence, an implementation schedule and a working meeting;
 3. **accountability of the administration and equal rules** — repeal of art. 100d and fast procedures based on objective features of the case rather than nationality;
 4. **one coherent digital process** — integration of MOS 2 with ST POBYT, EZD, voivodeship systems and state registers, without re-keying the same data by hand.
 
-Below: **11 demands to the Voivode and PUW, and 4 nationwide demands**.
+We have **11 demands for the Voivode and the Pomeranian Voivodeship Office (PUW), and 4 nationwide demands**.
 
-## Our demands to the Pomeranian Voivode and Pomorski Urząd Wojewódzki
+## Our demands for the Pomeranian Voivode and the Pomeranian Voivodeship Office {#our-demands-to-the-pomeranian-voivode-and-pomorski-urząd-wojewódzki}
 
 The following **11 points summarise the petition prepared for 7 September 2026**. They concern temporary residence permits, permanent residence permits and EU long-term resident permits. We want to know how many cases remain unresolved, what the office intends to achieve and by when, what it has achieved, and what it will change if it misses a target.
 
@@ -66,13 +63,13 @@ The requested data should show whether the backlog and waiting times are actuall
 
 We call for a plan specifying the starting position, **deadlines for quarterly targets**, responsible units and corrective action if targets are missed. While the backlog is being reduced, the number of cases completed over three-month periods should exceed the number of new applications. Once the backlog has been cleared, new applications should be handled on time.
 
-The plan should set separate deadlines for substantially reducing and then clearing backlogs of cases older than **three, two and one year**, and a date for achieving these organisational standards:
+The plan should set separate deadlines for substantially reducing and then clearing backlogs of cases pending for **over three years, over two years and over one year**, and a date for achieving these organisational standards:
 
 - **60 days** for temporary residence;
 - **6 months** for permanent residence and EU long-term resident permits;
 - **30 days** where the law provides for a shorter period, particularly cases under art. 137d and art. 166b of the [ustawa o cudzoziemcach](https://eli.gov.pl/eli/DU/2025/1079/ogl).
 
-The **full period from receipt of an application to issuing and serving the decision** must be measured and reduced, irrespective of when the statutory time limit starts. Organisational standards do not replace binding legal deadlines. For the Niebieska Karta UE, the maximum **90 days from a complete application to a decision and written notification** under [art. 11 ust. 1 of Directive (EU) 2021/1883](https://eur-lex.europa.eu/eli/dir/2021/1883/oj/pol) should be monitored separately. National and EU measures require separate calculations, applying the relevant rules on when time limits start and are suspended.
+The **full period from receipt of an application to issuing and serving the decision** must be measured and reduced, irrespective of when the statutory time limit starts. Organisational standards do not replace binding legal deadlines. For the EU Blue Card (Niebieska Karta UE), the maximum **90 days from a complete application to a decision and written notification** under [art. 11 ust. 1 of Directive (EU) 2021/1883](https://eur-lex.europa.eu/eli/dir/2021/1883/oj/pol) should be monitored separately. National and EU measures require separate calculations, applying the relevant rules on when time limits start and are suspended.
 
 The starting point for measuring these organisational standards is defined below in section “3. Actual waiting times and stages of the backlog”. The full time from receipt of the application is measured separately.
 
@@ -83,7 +80,7 @@ We call for data for every month **from January 2020 to August 2026**, separatel
 - new applications and completed cases, distinguishing positive decisions, refusals, discontinuance, applications left unexamined and other outcomes;
 - cases still open at the end of the month, including those older than one, two and three years.
 
-The age of an open case should be measured from the date PUW received the application to the date of the reported case snapshot.
+The age of an open case should be measured from the date PUW received the application to the reporting date.
 
 For the same period, we call for quarterly figures on:
 
@@ -94,11 +91,11 @@ Active cases exclude proceedings formally suspended by an order and cases where 
 
 ### 3. Actual waiting times and stages of the backlog
 
-Each month, for cases concluded by a decision, the office should publish the **median full time from receipt of the application to the decision, and the time within which 90% of those cases were concluded**. Applications left unexamined because formal deficiencies were not remedied should be excluded from this calculation.
+Each month, for cases concluded by a decision, the office should publish the **median time from receipt of the application to the decision, and the time it took to decide 90% of those cases**. Applications left unexamined because formal deficiencies were not remedied should be excluded from this calculation.
 
 Statistics should distinguish permit proceedings from service of decisions and issue of cards. We call for figures showing:
 
-- all open cases, separately identifying formally suspended cases, those awaiting correction of deficiencies within an unexpired deadline, and the remainder;
+- all open cases, separately identifying formally suspended cases, those where applicants still have time to correct defects, and the remainder;
 - decisions issued but not yet served, distinguishing positive decisions from others;
 - final positive decisions where the office is still awaiting payment or action by the applicant;
 - final positive decisions where the conditions for issuing a card have been met but production has not been ordered;
@@ -157,11 +154,11 @@ Minor children's cases require particular attention. A case ready for a decision
 
 **Each quarter**, the office should publish, without personal data, the number of cases still unresolved **30 days after a decision in another, related case**, where that decision removed the obstacle to deciding them. Minor children's cases should be identified separately within that total.
 
-### 9. Continuing proceedings after a complaint to WSA
+### 9. Continuing proceedings after a complaint to the WSA {#9-continuing-proceedings-after-a-complaint-to-wsa}
 
-We call for a change to [PUW's published guidance and practice](https://wsc.gdansk.uw.gov.pl/pl/komunikaty/informacja-ws-skarg-do-wsa-informacion-sobre-las-reclamaciones-ante-el-tribunal) of waiting for the files to return with a final court judgment. [Art. 54 § 2–3 p.p.s.a.](https://eli.gov.pl/eli/DU/2026/143/ogl) provides for forwarding the documentation to the court and for the authority to uphold the complaint itself through autokontrola, but does not impose a general prohibition on continuing the proceedings.
+We call for a change to [PUW's published guidance and practice](https://wsc.gdansk.uw.gov.pl/pl/komunikaty/informacja-ws-skarg-do-wsa-informacion-sobre-las-reclamaciones-ante-el-tribunal) of waiting for the files to return with a final court judgment. [Art. 54 § 2–3 p.p.s.a.](https://eli.gov.pl/eli/DU/2026/143/ogl) provides for forwarding the documentation to the court and for the authority to uphold the complaint itself through internal review (autokontrola), but does not impose a general prohibition on continuing the proceedings.
 
-Before forwarding the files, the office should prepare a **complete working copy and continue the steps it can carry out**. Where a step requires an original, it should identify the legal basis and the possibility of obtaining the necessary copy from the court. In [III SAB/Gd 51/26](https://orzeczenia.nsa.gov.pl/doc/1D7C714112), the Voivode issued a positive decision after the complaint had been lodged and before WSA's judgment. PUW's guidance should explain how work can continue instead of announcing an automatic wait.
+Before forwarding the files, the office should prepare a **complete working copy and continue the steps it can carry out**. Where a step requires an original, it should identify the legal basis and the possibility of obtaining the necessary copy from the court. In [III SAB/Gd 51/26](https://orzeczenia.nsa.gov.pl/doc/1D7C714112), the Voivode issued a positive decision after the complaint had been lodged and before the WSA’s judgment. PUW's guidance should explain how work can continue instead of announcing an automatic wait.
 
 ### 10. Timely handling of certificates and correspondence
 
@@ -190,15 +187,15 @@ The Voivode cannot change legislation alone. The demands below are therefore not
 
 ### 12. Repeal of art. 100d and restoration of the administration's responsibility for issuing decisions on time
 
-Art. 100d of the Ukraine assistance act suspends the running of time limits in cases conducted by voivodes concerning temporary residence, permanent residence and EU long-term resident status, excludes the application of the provisions on inactivity, and limits effective legal remedies against delay. In 2026 its operation was [extended to 4 March 2027](https://eli.gov.pl/eli/DU/2026/203).
+Article 100d of the Act on Assistance to Ukrainian Citizens suspends the running of time limits in cases conducted by voivodes concerning temporary residence, permanent residence and EU long-term resident status, excludes the application of the provisions on inaction, and limits effective legal remedies against delay. In 2026 the suspension was [extended to 4 March 2027](https://eli.gov.pl/eli/DU/2026/203).
 
 We do not claim that art. 100d formally "does not work". It works exactly as it was written: it stops time limits and shields the authority from the consequences of delay. It has not, however, solved the problem of the queue, nor has it speeded up proceedings. Some 460,000 cases awaiting examination in mid-2024 show that suspending time limits is no substitute for efficient administration. The provision shifts the burden of the state's inefficiency from the office onto the person who has no decision and limited means of defence.
 
-[Our own statistics on WSA and NSA rulings](https://docs.google.com/spreadsheets/d/1oDs32tjch63iM2KZxf9EKlc_57-Ywh3m/) already show a clear trend: the problem has not been solved but partly moved from the administration to the courts. When the office issues no decision, people file complaints about inactivity or undue delay, courts spend time and resources on hundreds of similar proceedings, and once the file has been sent to the court the office — according to its own statement — suspends further work until it is returned. As a result, overloading one part of the system creates a further burden in the judicial part, without bringing the individual any closer to a residence decision.
+[Our own statistics on WSA and NSA rulings](https://docs.google.com/spreadsheets/d/1oDs32tjch63iM2KZxf9EKlc_57-Ywh3m/) already show a clear trend: the problem has not been solved but partly moved from the administration to the courts. When the office issues no decision, people file complaints about inaction or undue delay, courts spend time and resources on hundreds of similar proceedings, and once the file has been sent to the court the office — according to its own statement — suspends further work until it is returned. The backlog at the office puts more pressure on the courts without bringing the applicant any closer to a decision.
 
 The [Commissioner for Human Rights](https://bip.brpo.gov.pl/sites/default/files/2025-07/Do_MSWiA_cudzoziemcy_legalizacja_pobytu_przewleklosc_10_07_2025.pdf) has likewise pointed out that depriving foreigners of legal tools entrenches the absence of accountability for failing to act on time, and that the problem should be solved by comprehensively improving the administration and increasing its resources.
 
-We demand that the government and the Sejm repeal art. 100d and restore real time limits, the duty to inform a party of delay, and effective protection against inactivity and undue delay. If the state needs a transitional period, it should be accompanied by a public backlog-reduction plan with quarterly targets, not by another automatic extension of the exception.
+We demand that the government and the Sejm repeal art. 100d and restore real time limits, the duty to inform a party of delay, and effective protection against inaction and undue delay. If the state needs a transitional period, it should be accompanied by a public backlog-reduction plan with quarterly targets, not by another automatic extension of the exception.
 
 ### 13. UD408: a fast residence procedure based on risk and case completeness
 
@@ -211,7 +208,7 @@ The government bill [UD408](https://www.gov.pl/web/premier/projekt-ustawy-o-zmia
 
 We support fast, simplified and secure procedures. We object, however, to the creation of a separate sixty-day queue available primarily on the basis of nationality, while a person with the same risk profile, complete documentation and a positive residence history may wait two or three years merely because they hold a different passport.
 
-Such a mechanism creates a risk of unequal treatment by public authority on grounds of nationality. [Art. 32 of the Constitution](https://eli.gov.pl/eli/DU/1997/483/ogl) guarantees everyone the right to equal treatment by public authorities. Not every differentiation between foreigners on grounds of nationality is automatically unlawful, but it must have an objective, rational and proportionate justification. In our view, an investment interest connected with the country of origin should not by itself determine who receives a decision in 60 days and who remains in a queue lasting years.
+This creates a risk that public authorities will treat people differently because of their nationality. [Art. 32 of the Constitution](https://eli.gov.pl/eli/DU/1997/483/ogl) guarantees everyone the right to equal treatment by public authorities. Not every differentiation between foreigners on grounds of nationality is automatically unlawful, but it must have an objective, rational and proportionate justification. In our view, an investment interest connected with the country of origin should not by itself determine who receives a decision in 60 days and who remains in a queue lasting years.
 
 We demand that the accelerated mechanism be available regardless of nationality, on the basis of objective features of the case. It should cover at least subsequent applications for temporary residence.
 
@@ -221,9 +218,9 @@ If the government nevertheless retains a list of countries, it should publicly d
 
 ### 14. Implementation of the statutory demands from our petition to the Sejm
 
-We expect further work on the solutions described in the petition submitted:
+We want work to continue on the measures proposed in our petition.
 
-- a simplified procedure for subsequent temporary residence permits in cases with recurring facts;
+- a simpler procedure for repeat applications for temporary residence where the circumstances remain the same;
 - limiting requests for documents that the authority can verify itself in ZUS, the National Revenue Administration, CEIDG, the National Court Register or other public registers;
 - simplifications for people continuing genuine, stable and verifiable sole-trader activity;
 - a statutory link between the cases of minor children and those of their parents or guardians;
@@ -233,9 +230,9 @@ We expect further work on the solutions described in the petition submitted:
 
 MOS 2 should not be merely a new interface layer or an electronic folder for documents. Its purpose is to ensure the automatic exchange of data between ST POBYT, EZD, voivodeship systems and the necessary public registers, in particular ZUS, the National Revenue Administration, CEIDG and the National Court Register.
 
-This is not about restricting the methods of submitting an application provided for by law. Whichever permitted method is used, the information should enter a common digital process and be used at every subsequent stage. Data should not be transferred manually between systems, and documents already available to the state should not be demanded from the applicant again.
+We want to keep all the ways of applying that the law allows. Whichever permitted method is used, the information should enter a common digital process and be used at every subsequent stage. Data should not be transferred manually between systems, and documents already available to the state should not be demanded from the applicant again.
 
-A caseworker should see in a single working environment the application, the documents, the data from registers, the history of steps taken and the tasks in the case. Authorised institutions should be able to check that the digital confirmation of the applicant's lawful residence is current.
+Case officers should be able to see the application, supporting documents, register data, case history and outstanding tasks in one place. Authorised institutions should be able to check that the digital confirmation of the applicant's lawful residence is current.
 
 We have already proposed automatic data exchange, the once-only principle, checking of public registers and digital confirmation of status in our letter to the Ministry of Digital Affairs and the Head of the Office for Foreigners. The result of every IT project should be measured by how far it reduces manual work and repeated requests for documents, speeds up registration and shortens the wait for a decision.
 
@@ -243,19 +240,19 @@ We have already proposed automatic data exchange, the once-only principle, check
 
 According to [the Pomeranian Voivodeship Office's data for 2025](https://www.gov.pl/web/uw-pomorski/wydzial-spraw-cudzoziemcow---stan-spraw-w-2025-roku), in the category of temporary residence permits, including temporary residence and work, 41,206 applications were received and 31,121 cases were completed. The difference is 10,085. That difference alone does not yet allow the whole queue to be calculated, because some of the completed cases may have come from earlier years. It does show, however, why we need full data on the number of pending cases and their age, not just two aggregate figures.
 
-In its [reply of 27 July 2026 to parliamentary question no. 18089](https://api.sejm.gov.pl/sejm/term10/interpellations/18089/reply/DWDJHZ/body), MSWiA reported **598 days** as the average duration of temporary residence permit proceedings handled by the Pomeranian Voivode in 2026, as at **6 July 2026**. This is a problematic current figure; points 1 and 3 set out the targets and how the effectiveness of action should be assessed.
+In its [reply of 27 July 2026 to parliamentary question no. 18089](https://api.sejm.gov.pl/sejm/term10/interpellations/18089/reply/DWDJHZ/body), MSWiA reported **598 days** as the average duration of temporary residence permit proceedings handled by the Pomeranian Voivode in 2026, as at **6 July 2026**. This figure shows the scale of the problem. Points 1 and 3 explain our targets and how to measure progress.
 
 According to observations by the community project Pobytrack at the end of July 2026, the full journey from submitting an application to collecting the card took **26–28 months** in the Gdańsk cases it observed. These observations concern cases reported to the project. The period covers the entire journey to card collection.
 
 The problem is nationwide. The official [report of the Sejm investigative committee, paper no. 951](https://www.senat.gov.pl/download/gfx/senat/pl/senatposiedzeniatematy/5909/drukisejmowe/951.pdf) states that in 2023 around 617,300 applications for temporary residence, permanent residence and EU long-term resident status were submitted, while around 411,900 decisions were issued. As at the end of June 2024, around **460,000 cases** were awaiting examination by voivodes. The document states plainly that the number of applications was growing faster than the number of decisions, so that more and more cases were carried over to the following year.
 
-[Our own analysis of rulings of the WSA in Gdańsk](https://docs.google.com/spreadsheets/d/1oDs32tjch63iM2KZxf9EKlc_57-Ywh3m/) concerning inactivity and undue delay in residence cases covers, as the database stood on 24 August 2026, 388 classified rulings from 2025–2026. In 263 cases the final classified outcome was favourable to the complainant; in at least 61 source descriptions the court found a *gross violation of the law*, and in at least 24 cases it awarded the complainant a sum of money. Our search for rulings is not yet complete, so these figures are a lower bound, not full statistics for all cases. We do not use them to judge individual members of staff. They show the recurring nature of an organisational problem and its real consequences.
+[Our own analysis of rulings of the WSA in Gdańsk](https://docs.google.com/spreadsheets/d/1oDs32tjch63iM2KZxf9EKlc_57-Ywh3m/) concerning inaction and undue delay in residence cases covers, as the database stood on 24 August 2026, 388 classified rulings from 2025–2026. In 263 cases the final classified outcome was favourable to the complainant; in at least 61 source descriptions the court found a *gross violation of the law*, and in at least 24 cases it awarded the complainant a sum of money. Our search for rulings is not yet complete, so these figures are a lower bound, not full statistics for all cases. We do not use them to judge individual members of staff. They show the recurring nature of an organisational problem and its real consequences.
 
 We also know that improvement is possible. The [Lower Silesian Voivodeship Office](https://www.gov.pl/web/dolnoslaski-uw/wydzial-spraw-obywatelskich-i-cudzoziemcow-w-2025-roku) reported that after reorganisation in 2025 the cost of judgments and compensation fell by 84.7%, the number of complaints to the WSA by 16.1%, and the backlog from 2022 and earlier was reduced to 507 cases. We do not claim that the solutions used in Wrocław can be copied mechanically in Gdańsk. We do expect the Pomeranian Voivode to explain what solutions have been applied in other offices, which of them have been analysed in Pomerania, and why no public plan with comparably measurable targets has yet been presented.
 
-We set out a detailed comparison of official processing times, application numbers and the results of organisational change in our analysis ["Pomorskie compared with Małopolska and Lower Silesia: shorter times and the effects of reorganisation"](/publikacje/pomorskie-malopolska-dolny-slask/).
+We set out a detailed comparison of official processing times, application numbers and the results of organisational change in our analysis ["Pomerania, Lesser Poland and Lower Silesia compared: shorter waits and the effects of reorganisation"](/publikacje/pomorskie-malopolska-dolny-slask/).
 
-The Commissioner for Human Rights also drew attention to the enormous differences in staff workload between voivodeships. At the Lesser Poland Voivodeship Office in Kraków there were 73 cases per decision-issuing member of staff in 2023 and 85 in the first half of 2024. These figures do not yet prove that a single number explains all the differences in waiting times. They do show that the resources, organisation and results of Kraków, Wrocław and Gdańsk can and should be compared, instead of treating a wait of several years as inevitable.
+The Commissioner for Human Rights also drew attention to the enormous differences in staff workload between voivodeships. At the Lesser Poland Voivodeship Office in Kraków there were 73 cases per staff member responsible for issuing decisions in 2023 and 85 in the first half of 2024. These figures alone do not show that one factor explains all the differences in waiting times. They do show that the resources, organisation and results of Kraków, Wrocław and Gdańsk can and should be compared, instead of treating a wait of several years as inevitable.
 
 Our demand is simple: **the state has the right to examine applications thoroughly, but it has no right to leave people without a decision for years and to conceal the inefficiency of the system by suspending time limits.**
 

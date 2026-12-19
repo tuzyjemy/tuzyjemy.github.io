@@ -14,8 +14,7 @@ aliases:
 ---
 
 On 24 August, around 300 people protested outside the Masovian Voivodeship Office in
-Warsaw, despite the rain. The protest was organised by the **Głos Migranta** initiative —
-it is not our action, but it concerns exactly the same problem.
+Warsaw, despite the rain. The **Głos Migranta** initiative organised the protest independently of us. It addressed exactly the same problem we are working on.
 
 Participants demanded the **repeal of art. 100d** and more staff in the departments
 handling foreigners' cases. The banners named individual cases: *"726 days waiting"*,
@@ -23,20 +22,13 @@ handling foreigners' cases. The banners named individual cases: *"726 days waiti
 
 ## Why art. 100d specifically
 
-To avoid a misunderstanding: **this is not a protest against help for Ukrainian citizens.**
-Art. 100d happens to sit in the Act on assistance to Ukrainian citizens, but it has nothing
-to do with protection or benefits for refugees — it governs the deadlines voivodeship
-offices work to, and it covers **all foreigners, regardless of citizenship**.
+**The protest was not directed against assistance for Ukrainian citizens.** Article 100d is part of the Act on Assistance to Ukrainian Citizens. It governs the time limits for voivodeship offices and applies to **all foreign nationals, regardless of citizenship**. It does not concern protection or benefits for refugees.
 
-It is the provision that, until **4 March 2027**, suspends the running of deadlines in
-residence-permit cases conducted by a voivode — and states outright that an authority's
-delay *"nie może być podstawą wywodzenia środków prawnych dotyczących bezczynności,
+Until **4 March 2027**, this provision suspends time limits in residence permit cases handled by a voivode. It states that a delay by the authority cannot serve as grounds for legal remedies concerning inaction, unduly lengthy proceedings or a breach of the right to have a case heard without undue delay. The original wording is *"nie może być podstawą wywodzenia środków prawnych dotyczących bezczynności,
 przewlekłości lub naruszenia prawa strony do rozpoznania sprawy bez zbędnej zwłoki"*
 ([art. 100d](https://lexlege.pl/ukraina/art-100d/)).
 
-In practice this means reminders and complaints about excessive delay are largely
-ineffective before the offices themselves — although the administrative courts take a
-different view. This is what [our petition to the Sejm](/publikacje/petycja-sejm-legalizacja/)
+In practice, formal requests to review delays (ponaglenia) and complaints about unduly lengthy proceedings are currently of little use in these cases. This is what [our petition to the Sejm](/publikacje/petycja-sejm-legalizacja/)
 is about.
 
 How the provision works in practice — [guide to art. 100d](/poradniki/art-100d-zawieszenie-terminow/).

@@ -15,7 +15,7 @@ aliases:
 lastmod: 2026-12-19
 ---
 
-We handed the petition to the first vice-voivode, Emil Rojek, on 7 September 2026, during
+We handed the petition to the First Deputy Voivode, Emil Rojek, on 7 September 2026, during
 the [protest outside the Pomeranian Voivodeship Office](/publikacje/protest-7-09-2026-rezultaty/).
 
 {{< notatka typ="info" >}}
@@ -29,8 +29,8 @@ In its reply, the office said it would not publish a plan to clear the backlog o
 ## What it contains
 
 **11 points** from [the protest demands](/publikacje/postulaty-protestu-7-wrzesnia-2026/) — those falling within the competence
-of the Voivode and the office: a backlog-reduction plan together with the underlying data,
-the organisation of proceedings, related family cases, continued work after a complaint to
+of the Voivode and the office: a plan based on evidence for clearing the backlog,
+the organisation of proceedings, coordination of related family cases, continued work after a complaint to
 the WSA, and the timely issuing of certificates and handling of correspondence.
 
 The remaining **4 demands** are not part of this petition — they concern the repeal of
@@ -43,15 +43,14 @@ the Sejm rather than the Voivode.
 >
 > [Our petitions and letters: the overall picture and next steps](/publikacje/odpowiedzi-na-petycje-wrzesien-2026/).
 >
-> The petition is awaiting consideration. Under the petitions act a reply should be given
+> The petition is awaiting consideration. Under the Petitions Act a reply should be given
 > without undue delay and no later than **three months from filing** — that is, by
 > **7 December 2026**. The office has not yet given a case number.
 >
-> During the protest the vice-voivode announced 24 new posts in the department for foreigners
-> and a working meeting was agreed. Those are spoken announcements, not a reply to the
-> petition — we will follow them up separately.
+> During the protest the Deputy Voivode announced 24 new posts in the Department for Foreigners.
+> We also agreed to hold a working meeting. These were verbal commitments. We will follow them up separately from the formal reply to the petition.
 >
-> Once a reply arrives we will publish it under [institutional responses](/publikacje/) and
+> Once a reply arrives we will publish it under [official replies](/publikacje/) and
 > update this entry.
 
 ## Related

@@ -59,18 +59,18 @@ events:
     en: Office for Foreigners
     ru: Управление по делам иностранцев
     uk: Управління у справах іноземців
-    be: Управа па справах іншаземцаў
+    be: Упраўленне па справах іншаземцаў
   description:
     pl: UdSC poparł kierunek wymiany danych i automatyzacji. Nie podał harmonogramu wdrożenia.
     en: UdSC supported data exchange and automation in principle without setting an implementation schedule.
-    ru: UdSC поддержало направление обмена данными и автоматизации, не указав сроков внедрения.
-    uk: UdSC підтримало обмін даними й автоматизацію, не вказавши строків впровадження.
+    ru: Управление поддержало идею обмена данными и автоматизации, но не назвало сроков внедрения.
+    uk: UdSC підтримало ідею обміну даними й автоматизації. Графіка впровадження не надало.
     be: UdSC падтрымала абмен данымі і аўтаматызацыю, не пазначыўшы тэрмінаў укаранення.
   sources:
   - udsc
 note:
   pl: Podajemy daty pism. MC wskazało wpływ w 2025 r., a UdSC podał 24.07.2026, datę późniejszą od daty własnego pisma.
-  en: Dates are those on the letters. MC lists receipt in 2025, and UdSC lists 24 July 2026, after its own letter date.
-  ru: Приведены даты писем. MC указало поступление в 2025 году, UdSC — 24.07.2026, позже даты своего письма.
-  uk: Наведено дати листів. MC вказало надходження у 2025 році, UdSC — 24.07.2026, пізніше дати свого листа.
-  be: Пададзены даты лістоў. MC пазначыла паступленне ў 2025 годзе, UdSC — 24.07.2026, пазней за дату свайго ліста.
+  en: We use the dates on the letters. MC gives 2025 as the year of receipt. UdSC gives 24 July 2026, a date later than the date on its own letter.
+  ru: В хронологии указаны даты писем. По данным министерства, обращение поступило в 2025 году. UdSC указало 24.07.2026 — дату позже собственного ответа.
+  uk: Наводимо дати листів. За даними MC, звернення надійшло у 2025 році. UdSC вказало 24.07.2026 — дату, пізнішу за дату власного листа.
+  be: Тут прыведзены даты лістоў. У лісце MC пазначана, што зварот паступіў у 2025 годзе, а ў лісце UdSC — 24.07.2026, пазней за дату самога ліста.

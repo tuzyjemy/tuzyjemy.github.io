@@ -1,5 +1,5 @@
 ---
-title: 'The protest took place: over 200 participants, petition handed to the vice-voivode'
+title: 'Over 200 people joined the protest and we handed our petition to the Deputy Voivode'
 description: Thank you to everyone who came. What has already been achieved, what comes next and what you can do right now.
 date: 2026-09-08
 tematy:
@@ -18,13 +18,9 @@ instytucje:
 zrodlo: https://bip.gdansk.pl/urzad-miejski/zgromadzenia-publiczne/Data-07-09-2026r-Czas-trwania-16-30-18-00,a,317325
 ---
 
-Our heartfelt thanks to everyone who came to stand up for their rights. Without you none
-of this would have happened. **Between 200 and 300 people** gathered outside the Pomeranian
-Voivodeship Office — and we are glad that so many people are ready to act in practice,
-not just in words.
+Thank you to everyone who came to stand up for their rights. Without you, none of this would have happened. **Between 200 and 300 people** gathered outside the Pomeranian Voivodeship Office. It was good to see so many people turn their words into action.
 
-More people came than had confirmed their attendance. Reports from the scene give the same
-figure — over 200 people; [we have collected the coverage at the end](#media-on-the-protest).
+More people came than had confirmed their attendance. The media reported that over 200 people attended. [Read the coverage below](#media-on-the-protest).
 
 {{< notatka typ="info" >}}
 [Why did we protest? Read about the problem, its impact and the changes needed.](/publikacje/przewleklosc-postepowan-pobytowych/)
@@ -34,8 +30,7 @@ The protest was supported by Transport i Logistyka Polska and Pomorskie Stowarzy
 
 ## The petition was handed over
 
-The petition prepared for the protest was signed by a large number of people and handed to
-the first vice-voivode [Emil Rojek](https://www.gov.pl/web/uw-pomorski/emil-rojek2).
+Many people signed the petition we prepared for the protest. We handed it to First Deputy Voivode [Emil Rojek](https://www.gov.pl/web/uw-pomorski/emil-rojek2).
 
 It contained **11 points** from [the protest demands](/publikacje/postulaty-protestu-7-wrzesnia-2026/) — those that fall within
 the competence of the Pomeranian Voivodeship Office. The remaining **4 points** concern
@@ -44,40 +39,35 @@ are addressed to the government and the Sejm, not to the Voivode.
 
 ## First results
 
-- The vice-voivode promised **24 new posts** in the department for foreigners, to speed up the handling of cases.
-- **[A working meeting with the office is scheduled for 28 September 2026.](/publikacje/spotkanie-28-09-2026-legalizacja-pobytu/)** We will meet the deputy voivode and the director of the Department for Foreigners to discuss improvements to the office’s work and timely processing of residence cases. Our petition’s demands will form the basis of the discussion.
+- The Deputy Voivode promised **24 new posts** in the Department for Foreigners to speed up case processing.
+- **[A working meeting with the office is scheduled for 28 September 2026.](/publikacje/spotkanie-28-09-2026-legalizacja-pobytu/)** We will meet the Deputy Voivode and the director of the Department for Foreigners to discuss improvements to the office’s work and timely processing of residence cases. Our petition’s demands will form the basis of the discussion.
 
-A promise of staffing changes nothing by itself. What matters is what kind of posts these
-will be — people who conduct cases and issue decisions, or front-desk service — when they
-start work, and how that shows up in the waiting times. We will ask these questions at the
-working meeting and report what we hear.
+A promise of extra staff leaves important questions open. Will the new staff handle cases and issue decisions or work at the front desk? When will they start? What difference will that make to waiting times? We will ask at the meeting and report back.
 
 ## What comes next
 
-We know that one assembly will not solve this problem. But it is clear that things have
-moved: the office used to simply ignore us, and now it is making contact and declaring
-a willingness to talk.
+One protest cannot solve this problem, but something has changed. The office used to ignore us. Now it is reaching out and says it is willing to talk.
 
 The problem built up over years and one decision will not change it. It is also nationwide
 — 4 of our demands did not even make it into the petition to the Voivode, because they fall
-outside his competence.
+outside the Voivode’s powers.
 
-We will report on how things develop and launch further actions.
+We will keep you updated and organise further action.
 
 ## What you can do right now
 
 Not everyone has the time and resources to act. But even the smallest steps, taken by many
 people, matter enormously.
 
-- **Join our Telegram group** — [@tu_zyjemy](https://t.me/tu_zyjemy), that is where we plan the next steps.
+- **Join our Telegram group** — [@tu_zyjemy](https://t.me/tu_zyjemy). That’s where we plan our next steps.
 - **File a reminder (*ponaglenie*)** once the statutory deadline has passed — [template and instructions](/wzory/ponaglenie-bezczynnosc/).
-- **Take inactivity to court** — [template complaint to the WSA](/wzory/skarga-wsa-przewleklosc/). It works: in our database, [96% of cases examined on the merits](/orzeczenia/) since October 2025 ended in the complainant's favour.
+- **Check when you can challenge an excessive delay in court** — [sample complaint to the WSA](/wzory/skarga-wsa-przewleklosc/). In our database, [96% of cases examined on the merits](/orzeczenia/) since October 2025 ended in the complainant's favour.
 - **Insist on a certificate on time** — it has its own seven-day deadline: [how to do it](/poradniki/zaswiadczenie-w-sprawie-pobytowej/).
-- **Follow our actions** and join them.
+- **Follow our work** and join in.
 
 Another initiative worth supporting:
 
-- **[Pobytrack](https://t.me/pobytrack)** collects data on how long proceedings really take. It is exactly this kind of data that lets us and other initiatives talk to officials concretely about the scale of the problem — we cite figures from the project in our [Delays in residence proceedings: the problem, its impact and the changes needed](/publikacje/przewleklosc-postepowan-pobytowych/) too.
+- **[Pobytrack](https://t.me/pobytrack)** collects data on how long proceedings really take. These figures help us and other initiatives show officials the scale of the problem. We cite them in our article [Delays in residence proceedings: the problem, its impact and the changes needed](/publikacje/przewleklosc-postepowan-pobytowych/).
 
 ## Media on the protest
 

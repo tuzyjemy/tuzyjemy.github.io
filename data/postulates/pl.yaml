@@ -226,7 +226,7 @@ items:
       Inspektor miałby pełne akta, historię czynności i potrzebne dane z rejestrów w jednym miejscu. Dane trafiałyby do rejestrów bez przepisywania. Wnioskodawca widziałby, co już zrobiono, co będzie dalej i które dokumenty trzeba uzupełnić.
   formularz:
     title: "Mniej błędów w formularzu MOS"
-    short: "MOS powinien sprawdzać opłatę i wymagania techniczne zdjęcia już podczas składania wniosku."
+    short: "Już podczas składania wniosku MOS powinien sprawdzać, czy wniesiono opłatę i czy zdjęcie spełnia wymagania techniczne."
     life: "O tym, że zdjęcie ma zły format, najlepiej dowiedzieć się, kiedy wciąż można je wymienić."
     body: "Potrzebne są też czytelniejsze opisy pól, poprawione tłumaczenia, uporządkowane listy wyboru i alternatywne sposoby logowania do MOS."
   rejestry:

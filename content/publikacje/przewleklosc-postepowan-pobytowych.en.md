@@ -18,20 +18,16 @@ This initiative grew out of the experiences of people whose daily lives were dis
 
 This article develops materials prepared before the protest on 7 September 2026. Waiting-time figures relate to the periods stated in the text. Court statistics were recalculated on 27 September 2026; they do not predict the outcome of an individual case.
 
-## What our initiative concerns
+## What we want to change {#what-our-initiative-concerns}
 
-Our initiative concerns efficient residence-permit proceedings: predictable timelines,
-individual assessment of every application, full document and security checks, and
-transparent data on how the administration performs. **We do not call for changes to the
-rules for granting Polish citizenship or automatically positive decisions.**
+We want an efficient residence permit process with predictable deadlines, individual assessment of each application, full document and security checks and public data on how well offices perform. **We’re not asking for changes to the rules for granting Polish citizenship or for applications to be approved automatically.**
 
-## Why we started acting
+## Why we took action {#why-we-started-acting}
 
-Our initiative concerns the system and institutional accountability, not the assessment of
-individual office staff. The state accepts an application and a fee, and then for many
+We want to improve how the system works and hold institutions accountable. We don’t assess individual members of staff. The state accepts an application and a fee, and then for many
 months or years issues no decision and presents no credible plan for clearing the backlog.
 
-Behind the case numbers are ordinary human lives. One person cannot travel to a sick child
+Every case number represents a person. One person cannot travel to a sick child
 or to a parent's funeral, because leaving means risking not being able to return home to
 Poland. Another works, studies, raises children or runs a business, yet for years cannot
 calmly plan a trip, a change of job or the family's future.
@@ -56,13 +52,11 @@ Materials prepared in August 2026 cited observations by the [Pobytrack](https://
 
 ## The courts confirm the scale of the problem
 
-With proceedings running 26–28 months, some people — having first filed a reminder
-(*ponaglenie*) — decide to bring a complaint about inactivity or undue delay before the
-Voivodeship Administrative Court.
+Faced with waits of 26–28 months, some people file a formal request to review the delay (*ponaglenie*) and then complain to the regional administrative court (WSA) about inaction or undue delay.
 
-Among WSA Gdańsk judgments dated from 1 October 2025 to 27 September 2026 in our database and decided on the merits, **205 of 206 cases — 99.5%** had an outcome favourable to the complainant. The administrative court assesses inactivity or delay; it does not grant a residence permit.
+Of the cases in our database that the Gdańsk WSA decided on the merits between 1 October 2025 and 27 September 2026, **205 out of 206 (99.5%)** ended in the complainant’s favour. The administrative court assesses inaction or delay; it does not grant a residence permit.
 
-The calculation dated 27 September 2026 uses WSA outcomes adjusted for linked NSA judgments. Across the database, the period 1 October 2025–27 September 2026 contains **1,427 positive and 56 negative outcomes — 96.2%** of 1,483 merits decisions. Cases requiring review, negative procedural outcomes and cases without a merits decision are excluded. This describes the collected dataset, not all residence proceedings or an individual’s chances.
+Our figures as of 27 September 2026 account for any linked Supreme Administrative Court (NSA) rulings that affected the WSA outcomes. Across the database, 1,483 cases were decided on the merits between 1 October 2025 and 27 September 2026. Of these, **1,427 (96.2%) were favourable to the complainant and 56 were unfavourable**. Cases requiring review, negative procedural outcomes and cases without a merits decision are excluded. This describes the collected dataset, not all residence proceedings or an individual’s chances.
 
 The judicial route has a paradoxical effect in Pomerania, though. Once the file has been
 sent to the court, the office may suspend further steps until it is returned. The practice
@@ -71,7 +65,7 @@ keep a working copy of the file and continue every step that does not require th
 originals.
 
 Favourable rulings are not limited to Gdańsk. We have collected and analysed over 4,000
-rulings of the voivodeship administrative courts and the Supreme Administrative Court in
+rulings of the regional administrative courts and the Supreme Administrative Court in
 residence cases from across Poland. Most published entries can be checked independently in
 the Central Database of Administrative Court Rulings; cases from the Warsaw court come from
 that court's own register, are absent from that database, and are clearly marked as such on
@@ -84,13 +78,13 @@ our site.
 The data also show a clear gap between the statute in force and
 the case law of the courts. The Supreme Administrative Court refused to apply a further
 extension of the suspension of time limits, finding it incompatible with the constitutional
-right to a court. From October 2025, the rulings we analysed came to be dominated by a line
+right of access to a court. From October 2025, the rulings we analysed came to be dominated by a line
 consistent with that case law, under which art. 100d is not treated as an automatic bar to
-finding inactivity or undue delay. In our database, **96.2% of cases examined on the merits
+finding inaction or undue delay. In our database, **96.2% of cases examined on the merits
 since that point ended in the complainant's favour**.
 
-Despite this settling line of case law, art. 100d remains in the statute and is formally to
-apply until 4 March 2027. This means the courts are restoring protection against inactivity
+Despite this emerging consensus in the courts, art. 100d remains in the statute and is formally to
+apply until 4 March 2027. This means the courts are restoring protection against inaction
 in individual cases, while the legislature keeps in force a provision meant to remove that
 protection.
 
@@ -100,7 +94,7 @@ Legal sources and context checked on 27 September 2026: [RPO / MSWiA](https://bi
 
 ## Certificates: a document needed before the decision
 
-Delays also affect documents needed before a case is concluded. It is important to distinguish **two types of certificate**. A certificate requested under Article 217 of the Code of Administrative Procedure (KPA), for example confirming an application date or that proceedings are ongoing, should be issued without undue delay and within **7 days** at the latest.
+Delays also affect documents needed before a case is concluded. It is important to distinguish **two types of certificate**. A certificate requested under Article 217 of the Code of Administrative Procedure (KPA), for example to confirm the date the office received an application or that proceedings are ongoing, should be issued without undue delay and within **7 days** at the latest.
 
 Since 27 April 2026, there has also been a separate MOS certificate under Article 108, 206 or 222a of the Act on Foreigners. It replaces the passport stamp and confirms residence status once the statutory conditions are met. Part VII of the KPA, including its seven-day deadline, does not apply to it. Without a required document, a person may have difficulty demonstrating their situation to a bank, ZUS or a municipality.
 
@@ -129,7 +123,7 @@ what resources exist, how it is supervised and how the oldest cases are handled 
 
 [See the comparison of Pomerania, Lesser Poland and Lower Silesia](/publikacje/pomorskie-malopolska-dolny-slask/)
 
-## The main directions of change
+## The changes we’re calling for {#the-main-directions-of-change}
 
 ### 1. An official plan and open data
 
@@ -139,12 +133,7 @@ processing time of cases, and regular publication of real waiting times.
 
 ### 2. Efficient organisation of proceedings
 
-Adequate staffing, an account of what the FAMI project achieved, carrying out administrative
-steps without delay once an application is registered, beginning examination on the merits
-without a further wait once the required conditions are met, stating a realistic date for
-concluding the case when asking for formal defects to be remedied, coordinating the cases of
-members of one family, continuing whatever work is possible after the file has gone to the
-court, and handling formal correspondence on time.
+Offices need enough staff and should report what the FAMI project has achieved. They should start work as soon as an application is registered and assess it on its merits as soon as the conditions are met. When asking applicants to correct formal defects, they should give a realistic date for a decision. Offices should also coordinate cases within the same family, continue any work they can after sending a file to court and deal with formal correspondence on time.
 
 ### 3. Accountability of the administration and an efficient digital process
 

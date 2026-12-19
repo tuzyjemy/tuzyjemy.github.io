@@ -1,20 +1,20 @@
 
 # Compact homepage copy; the original campaign details remain available below.
-intro: "We are a grassroots civic initiative of people living in Poland. We combine residents’ experiences with data analysis, propose changes and share knowledge that helps people take action."
+intro: "We’re a grassroots initiative run by people who live in Poland. We combine residents’ experiences with data analysis, propose changes and share knowledge that helps people take action."
 meetingLabel: "After the meeting · next steps"
-meetingTitle: "How can residence proceedings be improved?"
-meetingBody: "On 4 November, we met with MP Franciszek Sterczewski and representatives of organisations. We discussed improvements in public offices and proposed legislative changes. The MP pledged parliamentary questions and interventions."
-historySummary: "7 September: a protest in Gdańsk and a petition with 11 demands delivered to the vice-voivode."
+meetingTitle: "How can we improve the residence permit process?"
+meetingBody: "On 4 November, we met with MP Franciszek Sterczewski and representatives of organisations. We discussed how public offices could improve their work and what changes to the law might help. The MP said he would table parliamentary questions and take up the issues directly with the authorities."
+historySummary: "On 7 September we protested in Gdańsk and handed over a petition with 11 demands."
 # Campaign copy — English. Structure (dates, links) lives in layout.yaml.
-kicker: "THE PROTEST TOOK PLACE · WHAT NEXT"
-heading: "Tu Żyjemy — a shared place for shared action."
+kicker: "AFTER THE PROTEST · WHAT’S NEXT?"
+heading: "Tu Żyjemy — a place to take action together."
 lead: "We call for timely, lawful decisions on temporary residence, permanent residence and EU long-term resident permits."
-boundary: "We do not call for changes to the rules for granting Polish citizenship or automatically positive decisions."
-principle: "The state has the right to examine applications thoroughly — and should decide them within a predictable time."
+boundary: "We’re not asking for changes to the rules for granting Polish citizenship or for applications to be approved automatically."
+principle: "The state has the right to examine applications thoroughly. Applicants should also be able to predict when they will get a decision."
 body: |-
-  On 7 September more than 200 people came to the Pomeranian Voivodeship Office. A petition with 11 points was handed to the first vice-voivode, new posts were promised for the department, and a working meeting was agreed.
+  On 7 September more than 200 people gathered outside the Pomeranian Voivodeship Office. We handed an 11-point petition to the First Deputy Voivode. The office announced new posts in the department and we agreed to meet to discuss the issues.
 
-  The problem has not gone away: people still wait two years and longer for a decision. We are holding the office to its promises and carrying on.
+  People still wait two years or more for a decision. We’re following up on the commitments the office made and continuing our work.
 
 meta:
   - "● Gdańsk"
@@ -23,12 +23,12 @@ meta:
 linkTitle: "How the protest went"
 
 voteHeading: "What next?"
-voteBody: "We are carrying on. Join us so you do not miss the next steps."
+voteBody: "Our work continues. Join us to hear what happens next."
 voteFacts:
   - value: "200+"
     label: "people came to the office on 7 September"
   - value: "11"
-    label: "petition points handed to the vice-voivode"
+    label: "demands in our petition to the Deputy Voivode"
   - value: "24"
     label: "new posts promised in the department"
 
@@ -36,7 +36,7 @@ calls:
   volunteer:
     status: "For volunteers"
     title: "Volunteer with us"
-    body: "Help with translations, preparing materials or organising meetings and other joint activities."
+    body: "Help us translate texts, prepare materials or organise meetings and other activities."
     linkTitle: "Let’s talk"
   organisation:
     status: "For organisations"
@@ -46,5 +46,5 @@ calls:
   story:
     status: "Community experiences"
     title: "Tell us about your case"
-    body: "Your data helps show the real scale of the problem."
+    body: "The details you share help us show how widespread the problem is."
     linkTitle: "Add your case"

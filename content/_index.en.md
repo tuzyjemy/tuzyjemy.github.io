@@ -1,4 +1,4 @@
 ---
 title: "Tu Żyjemy"
-description: "A knowledge base and shared actions for migrants' rights in Poland."
+description: "Practical resources and collective action for migrants’ rights in Poland."
 ---

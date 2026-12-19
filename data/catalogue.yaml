@@ -7,9 +7,9 @@ zaswiadczenie-w-sprawie-pobytowej:
   summary:
     pl: "Bank prosi o dokument? Sprawdź, czym różnią się UPO, zaświadczenie z MOS i zaświadczenie na wniosek."
     ru: "Банк просит документ? Разберитесь, чем отличаются UPO, справка из MOS и справка по отдельному заявлению."
-    en: "Has your bank asked for a document? Compare the UPO receipt, a MOS certificate and a certificate issued on request."
+    en: "Has your bank asked for a document? Find out how the UPO receipt, a certificate from MOS and a certificate issued on request differ."
     uk: "Банк просить документ? З’ясуйте, чим відрізняються UPO, довідка з MOS і довідка за окремою заявою."
-    be: "Банк просіць дакумент? Даведайцеся, чым адрозніваюцца UPO, даведка з MOS і даведка па асобнай заяве."
+    be: "Банк просіць дакумент? Даведайцеся, чым адрозніваюцца UPO, даведка з MOS і даведка, якую выдаюць на падставе асобнай заявы."
 
 wniosek-o-zaswiadczenie:
   related: /poradniki/zaswiadczenie-w-sprawie-pobytowej
@@ -17,9 +17,9 @@ wniosek-o-zaswiadczenie:
   keywords: banku bankowy jak wypełnić wzór wniosku 800+ банка банке запрос взор выдать справку заявление для банка
   summary:
     pl: "**A** — świadczenie wychowawcze w ZUS. **B** — bank lub inny cel. Sprawdź, co ma potwierdzać dokument."
-    ru: "**A** — для пособия świadczenie wychowawcze в ZUS. **B** — для банка или другой цели. Уточните, что должна подтвердить справка."
+    ru: "**A** — для пособия świadczenie wychowawcze в ZUS. **B** — для банка или других целей. Уточните, что должна подтвердить справка."
     en: "**A** — ZUS child benefit (świadczenie wychowawcze). **B** — a bank or another purpose. Check what the certificate should confirm."
-    uk: "**A** — для допомоги świadczenie wychowawcze у ZUS. **B** — для банку чи іншої мети. Уточніть, що має підтвердити довідка."
+    uk: "**A** — для оформлення допомоги на виховання дитини (świadczenie wychowawcze) у ZUS. **B** — для банку чи іншої мети. Уточніть, що має підтвердити довідка."
     be: "**A** — для дапамогі świadczenie wychowawcze ў ZUS. **B** — для банка ці іншай мэты. Удакладніце, што мае пацвердзіць даведка."
 
 ponaglenie-zaswiadczenie:
@@ -28,8 +28,8 @@ ponaglenie-zaswiadczenie:
   keywords: справка справки жду справку уже подал заявление нет ответа brak odpowiedzi не выдали задержка довідка даведка ponaglenia
   summary:
     pl: "Wniosek o zaświadczenie jest już w urzędzie? Sprawdź termin jego rozpatrzenia i sposób opisania bezczynności."
-    ru: "Уже подали отдельное заявление на справку? Проверьте срок его рассмотрения и узнайте, как описать бездействие."
-    en: "Already requested a certificate separately? Check the deadline for that request and how to describe inaction."
+    ru: "Уже подали отдельное заявление на справку? Проверьте срок его рассмотрения и узнайте, как описать бездействие ведомства."
+    en: "Already asked the office for a certificate? Check how long it has to respond and how to describe its failure to act."
     uk: "Уже подали окрему заяву на довідку? Перевірте строк її розгляду й дізнайтеся, як описати бездіяльність."
     be: "Ужо падалі асобную заяву на даведку? Праверце тэрмін яе разгляду і даведайцеся, як апісаць бяздзейнасць."
 
@@ -39,10 +39,10 @@ art-100d-zawieszenie-terminow:
   keywords: karta pobytu pobyt czasowy zawiadomienie nowy termin decyzja pobytowa wstrzymanie terminów уведомление новый срок перенос сроков приостановка карта побыту карта побиту ожидание waiting delay
   summary:
     pl: "Masz zawiadomienie o nowym terminie? Sprawdź, czy zawieszenie terminów obejmuje Twoją sprawę."
-    ru: "Получили уведомление о новом сроке? Проверьте, действует ли приостановка сроков в вашем деле."
+    ru: "Получили уведомление о новом сроке? Узнайте, приостановлено ли течение сроков по вашему делу."
     en: "Received a notice of a new deadline? Check whether the suspension of time limits applies to your case."
-    uk: "Отримали повідомлення про новий строк? Перевірте, чи поширюється зупинення строків на вашу справу."
-    be: "Атрымалі паведамленне пра новы тэрмін? Праверце, ці датычыцца прыпыненне тэрмінаў вашай справы."
+    uk: "Отримали повідомлення про новий строк? Перевірте, чи зупинено перебіг строків у вашій справі."
+    be: "Атрымалі паведамленне пра новы тэрмін? Праверце, ці прыпынены адлік тэрмінаў у вашай справе."
 
 ponaglenie-bezczynnosc:
   related: /poradniki/art-100d-zawieszenie-terminow
@@ -51,9 +51,9 @@ ponaglenie-bezczynnosc:
   summary:
     pl: "Czekasz na zezwolenie na pobyt czasowy? Sprawdź, kiedy można zarzucić wojewodzie bezczynność lub przewlekłość."
     ru: "Ждёте разрешение на временное пребывание? Проверьте, когда можно заявить о бездействии воеводы или затягивании дела."
-    en: "Waiting for a temporary residence permit? Check when you can challenge the voivode’s inaction or delay."
-    uk: "Чекаєте на дозвіл на тимчасове перебування? Перевірте, коли можна заявити про бездіяльність воєводи чи затягування справи."
-    be: "Чакаеце дазволу на часовае знаходжанне? Праверце, калі можна заявіць пра бяздзейнасць ваяводы ці зацягванне справы."
+    en: "Waiting for a temporary residence permit? Find out when you can challenge the voivode’s inaction or excessive delay."
+    uk: "Чекаєте на дозвіл на тимчасове перебування? Перевірте, коли можна заявити про бездіяльність воєводи чи затягування розгляду справи."
+    be: "Чакаеце дазволу на часовае знаходжанне? Праверце, калі можна заявіць пра бяздзейнасць ваяводы ці зацягванне разгляду справы."
 
 skarga-wsa-przewleklosc:
   related: /poradniki/art-100d-zawieszenie-terminow

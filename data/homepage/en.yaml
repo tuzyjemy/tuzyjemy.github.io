@@ -1,6 +1,6 @@
 headline: "Different stories."
-shared: "One shared"
-place: "home."
+shared: "We all live"
+place: "here."
 invite_title: "There’s room"
 also: "for"
 you: "you, too."
@@ -8,12 +8,12 @@ partner: "Let’s talk about working together"
 back_top: "back to top"
 footer_menu: "Footer navigation"
 actions: Get to know us
-welcome: Tu Żyjemy is a grassroots civic initiative started by people who live in Poland. Together, we work for change on issues that affect our daily lives.
+welcome: Tu Żyjemy is a grassroots initiative run by people who live in Poland. We work together for change on issues that affect our daily lives.
 drawing: Four residents sit around a table. The woman on the left speaks with one palm turned upwards. A man in a blue jumper smiles at her. A man wearing glasses takes notes and the woman on the right listens.
 issue:
   label: What are we working on?
-  title: Timely decisions on residence permits
-  text: It’s hard to plan for the future when you wait years for a decision on a residence permit. Residents, employers and public authorities all benefit when offices work efficiently and procedures are transparent.
+  title: A more efficient residence permit process
+  text: It’s hard to plan for the future when you’re waiting years for a decision on a residence permit. Residents, employers and public authorities all benefit when offices work efficiently and procedures are transparent.
   links:
     - title: Read our proposals
       path: /nasze-postulaty/
@@ -35,12 +35,12 @@ knowledge:
       image: court
       path: /orzeczenia/
     - title: Statistics and analysis
-      text: Compare waiting times and how different offices work.
+      text: Compare waiting times and see how different offices perform.
       image: analysis
       topic: Analizy
 news: What’s new?
-invitation: You can help with translations, preparing materials or organising meetings.
+invitation: You can help translate texts, prepare materials or organise meetings.
 about:
   title: Who are we?
-  text: It started with problems we faced ourselves. We met others in similar situations and decided to work together. That’s how Tu Żyjemy began, as an independent grassroots initiative of people living in Poland. Today we’re working to make the residence permit process more efficient.
+  text: When we met others facing the same problems as us, we decided to work together. That’s how we started Tu Żyjemy, an independent grassroots initiative run by people living in Poland. Today we’re working to make the residence permit process more efficient.
   more: More about us

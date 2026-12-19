@@ -54,7 +54,7 @@ Cudzoziemcy to jeden z głównych systemów Pomorskiego Urzędu Wojewódzkiego. 
 
 POBYT to system ogólnokrajowy, który gromadzi informacje o cudzoziemcach, między innymi o wizach, aktualnych podstawach pobytu i weryfikacjach prowadzonych przez Straż Graniczną, a także inne dane ogólne. Dostęp do niego mają upoważnieni pracownicy właściwych organów, w tym pracownicy urzędu wojewódzkiego.
 
-Dane z wniosków składanych przez MOS muszą również trafić do Cudzoziemcy i POBYT. Musimy jeszcze ustalić, czy odbywa się to przez automatyczny import, czy są wprowadzane ręcznie.
+Dane z wniosków składanych przez MOS muszą również trafić do systemów Cudzoziemcy i POBYT. Musimy jeszcze ustalić, czy odbywa się to przez automatyczny import, czy są wprowadzane ręcznie.
 
 {{< figure src="/img/spotkanie-10-10-2026/WSC_systems_PL.svg" link="/img/spotkanie-10-10-2026/WSC_systems_PL.svg" alt="Systemy IT Pomorskiego Urzędu Wojewódzkiego: powiązania między MOS, papierowymi aktami sprawy, EZD, Cudzoziemcy, POBYT i e-Doręczeniami." caption="Systemy IT Pomorskiego Urzędu Wojewódzkiego." >}}
 
@@ -62,7 +62,7 @@ Dane z wniosków składanych przez MOS muszą również trafić do Cudzoziemcy i
 
 Według Pani Dyrektor MSWiA jest zainteresowane rozpoczęciem rozpatrywania wniosków złożonych przez MOS. Rozważane jest rozpoczęcie pracy nad częścią takich spraw. W dniu spotkania rozwiązanie to nie było jeszcze wdrożone. Gdy poznamy szczegóły dotyczące terminów i sposobu ewentualnego wdrożenia tych zmian, poinformujemy o nich.
 
-Na 13 października zaplanowano spotkanie przedstawicieli urzędu z wykonawcą prac modernizacyjnych w systemie Cudzoziemcy. Omawiane zadania obejmują rozwój wymiany dokumentów między Cudzoziemcy a EZD oraz zapewnienie dostępu do aktualnych materiałów sprawy, aby przyspieszyć pracę inspektorów.
+Na 13 października zaplanowano spotkanie przedstawicieli urzędu z wykonawcą prac modernizacyjnych w systemie Cudzoziemcy. Omawiane zadania obejmują rozwój wymiany dokumentów między systemami Cudzoziemcy i EZD oraz zapewnienie dostępu do aktualnych materiałów sprawy, aby przyspieszyć pracę inspektorów.
 
 ## CUKR i podział pracy między pracowników
 
