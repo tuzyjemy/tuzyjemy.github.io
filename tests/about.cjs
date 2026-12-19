@@ -63,7 +63,7 @@ async function check(browser) {
     console.log(route, 'layout, translations, links, keyboard and plain version passed');
   }
   await page.goto('/');
-  assert.equal(await page.locator('.wide a[href="#o-nas"]').count(), 1);
+  assert.equal(await page.locator('.wide a[href="/o-nas/"]').count(), 1);
   await page.locator('#o-nas a[href="/o-nas/"]').click();
   await page.waitForURL('/o-nas/');
   await page.locator('.mast a[href$="#contact"]').click();

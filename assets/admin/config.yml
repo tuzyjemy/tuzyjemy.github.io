@@ -140,7 +140,7 @@ collections:
           - { name: partner, label: "Link do współpracy", widget: string, i18n: true }
           - { name: back_top, label: "Powrót na górę", widget: string, i18n: true }
           - { name: footer_menu, label: "Nawigacja w stopce", widget: string, i18n: true }
-          - { name: actions, label: "Nasze działania", widget: string, i18n: true }
+          - { name: actions, label: "Przycisk prowadzący do strony „O nas”", widget: string, i18n: true }
           - { name: welcome, label: "Wprowadzenie", widget: text, i18n: true }
           - { name: drawing, label: "Opis ilustracji", widget: text, i18n: true }
           - { name: news, label: "Nagłówek aktualności", widget: string, i18n: true }

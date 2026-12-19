@@ -1,8 +1,5 @@
-{{- $home := cond .IsHome "" .Site.Home.RelPermalink -}}
 {{- $catalogue := or (partial "catalogue/enabled.html" .) (partial "reader/enabled.html" .) -}}
-<a href="{{ $home }}#dzialania">{{ (index hugo.Data.homepage .Language.Lang).actions }}</a>
 {{ range hugo.Data.navigation.main }}
   {{ $href := partial "href.html" (printf "/%s/" .) }}
-  {{ if and $.IsHome (eq . "o-nas") }}{{ $href = "#o-nas" }}{{ end }}
-  <a href="{{ $href }}"{{ if or (and $.IsSection (eq $.Section .)) (and (eq . "o-nas") (eq $.Params.redesign_page "about")) }} aria-current="page"{{ else if and $catalogue (eq . "pomoc") }} aria-current="location"{{ end }}>{{ i18n (printf "menu_%s" .) }}</a>
+  <a href="{{ $href }}"{{ if eq $.RelPermalink $href }} aria-current="page"{{ else if and $catalogue (eq . "pomoc") }} aria-current="location"{{ end }}>{{ i18n (printf "menu_%s" .) }}</a>
 {{ end }}

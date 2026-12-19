@@ -7,11 +7,11 @@ const { chromium } = require('playwright');
 const root = path.resolve(process.argv[2] || 'public');
 const origin = 'https://tuzyjemy.pl';
 const locales = {
-  pl: ['publikacje', 'o-nas', 'orzeczenia', 'poradniki-i-wzory'],
-  ru: ['publikatsii', 'o-proekte', 'resheniya-sudov', 'instruktsii-i-obraztsy'],
-  uk: ['publikatsii', 'pro-proiekt', 'rishennya-sudiv', 'instruktsii-i-zrazky'],
-  be: ['publikatsyi', 'pra-praekt', 'rashenni-sudou', 'instruktsyi-i-uzory'],
-  en: ['publications', 'about', 'court-decisions', 'guides-and-templates']
+  pl: ['publikacje', 'o-nas', 'orzeczenia', 'poradniki-i-wzory', 'nasze-postulaty'],
+  ru: ['publikatsii', 'o-proekte', 'resheniya-sudov', 'instruktsii-i-obraztsy', 'nashi-predlozheniya'],
+  uk: ['publikatsii', 'pro-proiekt', 'rishennya-sudiv', 'instruktsii-i-zrazky', 'nashi-propozytsii'],
+  be: ['publikatsyi', 'pra-praekt', 'rashenni-sudou', 'instruktsyi-i-uzory', 'nashy-prapanovy'],
+  en: ['publications', 'about', 'court-decisions', 'guides-and-templates', 'our-proposals']
 };
 const file = url => path.join(root, decodeURIComponent(url), url.endsWith('/') ? 'index.html' : '');
 const errors = [];
@@ -20,7 +20,7 @@ async function checkLocale(context, lang) {
   const page = await context.newPage();
   page.on('pageerror', error => errors.push(page.url() + ': ' + error.message));
   const home = lang === 'pl' ? '/' : '/' + lang + '/';
-  const [archive, about, courts, guides] = locales[lang].map(slug => home + slug + '/');
+  const [archive, about, courts, guides, proposals] = locales[lang].map(slug => home + slug + '/');
   const join = home + 'dolacz/';
   const folder = path.dirname(file(archive));
   const articles = fs.readdirSync(folder, { recursive: true })
@@ -32,9 +32,7 @@ async function checkLocale(context, lang) {
   for (const url of [home, ...articles]) {
     const isHome = url === home;
     await page.goto(url);
-    const aboutLink = isHome ? '#o-nas' : about;
     const joinLink = isHome ? '#udzial' : join;
-    const actions = (isHome ? '' : home) + '#dzialania';
     const result = await page.evaluate(async isHome => {
       await document.fonts.ready;
       const links = selector => [...document.querySelectorAll(selector + ' a')].map(a => a.getAttribute('href'));
@@ -57,9 +55,7 @@ async function checkLocale(context, lang) {
     assert(result.heading && result.body, url);
     assert.equal(result.join, joinLink, url);
     for (const [i, menu] of result.menu.entries()) {
-      for (const href of [actions, archive, courts, guides, aboutLink, ...(i ? [joinLink] : [])]) {
-        assert(menu.includes(href), url + ' menu ' + i + ' missing ' + href);
-      }
+      assert.deepEqual(menu, [proposals, archive, courts, guides, about, ...(i ? [joinLink] : [])], url + ' menu ' + i);
     }
     for (const [locale, [name]] of Object.entries(locales)) {
       const base = locale === 'pl' ? '/' : '/' + locale + '/';
@@ -79,8 +75,36 @@ async function checkLocale(context, lang) {
     if (!isHome && url !== articles[0]) continue;
     if (isHome) {
       assert(result.targets.includes(about) && result.targets.includes(join), url);
-      await page.locator('.opening a[href="#dzialania"]').click();
-      assert.equal(await page.locator(':target').getAttribute('id'), 'dzialania');
+      const intro = page.locator('.opening a.button');
+      assert.equal(await intro.getAttribute('href'), about);
+      assert.equal(await intro.locator('svg.right').count(), 1);
+      if (lang === 'pl') assert.equal((await intro.innerText()).trim(), 'Poznaj nas');
+      const activity = page.locator('.issuelinks a[href*="?temat="]');
+      const label = await page.locator('.wide a').first().innerText();
+      assert.equal(await page.locator('.issuelinks a').first().getAttribute('href'), proposals);
+      assert(!(await activity.innerText()).toLowerCase().includes((await intro.innerText()).trim().toLowerCase()));
+      await page.locator('.menumob summary').click();
+      await page.locator('.menumob nav a').first().click();
+      await page.waitForURL(proposals);
+      assert.equal(await page.locator('main h1').innerText(), label);
+      assert.equal(await page.locator('.wide a[aria-current="page"]').getAttribute('href'), proposals);
+      await page.goto(home);
+      await intro.click();
+      await page.waitForURL(about);
+      assert.equal(await page.locator('.wide a[aria-current="page"]').getAttribute('href'), about);
+      await page.goto(home);
+      await activity.click();
+      const topic = 'Nasze działania';
+      const target = new URL(page.url());
+      assert.equal(target.pathname, archive);
+      assert.equal(target.searchParams.get('temat'), topic);
+      await page.locator('#filters [data-topic="Nasze działania"][aria-pressed="true"]').waitFor();
+      const posts = await page.locator('.post').evaluateAll(rows => rows.map(row => ({
+        topics: row.dataset.topics.split('|'), hidden: row.hidden
+      })));
+      assert(posts.some(post => !post.hidden) && posts.some(post => post.hidden), archive);
+      for (const post of posts) assert.equal(!post.hidden, post.topics.includes(topic));
+      await page.goto(home);
       await page.locator('.menumob summary').click();
       await page.locator('.menumob .topjoin').click();
       assert.equal(await page.locator(':target').getAttribute('id'), 'udzial');
@@ -92,8 +116,8 @@ async function checkLocale(context, lang) {
     await page.locator('.menumob summary').click();
     assert(await page.locator('.menumob nav').isVisible());
     assert.equal(await page.evaluate(() => document.documentElement.scrollWidth), 320, url + ' mobile menu');
-    await page.locator('.menumob a[href="' + aboutLink + '"]').click();
-    await page.waitForURL(isHome ? home + '#o-nas' : about);
+    await page.locator('.menumob a[href="' + about + '"]').click();
+    await page.waitForURL(about);
   }
   await page.close();
   console.log(lang, 'home and', articles.length, 'publications passed');

@@ -1,5 +1,6 @@
 # Public navigation and collection membership share one source of truth.
 main:
+  - postulaty
   - publikacje
   - orzeczenia
   - pomoc

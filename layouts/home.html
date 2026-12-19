@@ -4,7 +4,7 @@
   <div class="intro">
     <h1 id="hero-heading">{{ $copy.headline }} <em>{{ $copy.shared }} <span>{{ $copy.place }}</span></em></h1>
     <p class="welcome">{{ partial "redesign/text.html" $copy.welcome }}</p>
-    <a class="link button" href="#dzialania"><span>{{ $copy.actions }}</span>{{ partial "redesign/arrow.html" "down" }}</a>
+    <a class="link button" href="{{ partial "href.html" "/o-nas/" }}"><span>{{ $copy.actions }}</span>{{ partial "redesign/arrow.html" "right" }}</a>
   </div>
   <div class="drawing">
     {{ partial "redesign/image.html" (dict "name" "07a-stroke" "widths" (slice 420 720 960 1440)
