@@ -18,7 +18,7 @@ On 18 December, the [Parliamentary Group on Migration Policy met at the Sejm](/p
 
 The meeting focused on Polish families in which one spouse is a foreign national. We invited several families to the Sejm to tell us what it means to wait years for a decision on a residence permit.
 
-{{< article-photo src="/img/sejm-2026-12-18/dyskusja.jpg" alt="A woman speaks into a microphone as the man seated beside her listens." caption="Members of international families at the meeting." >}}
+{{< article-photo src="/img/sejm-2026-12-18/dyskusja.jpg" alt="A woman speaks into a microphone as the man seated beside her listens." caption="Members of mixed-nationality families at the meeting." >}}
 
 One story in particular stayed with us. Karina, a Polish citizen and mother of two, has been undergoing cancer treatment for several years.
 

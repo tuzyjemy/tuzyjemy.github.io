@@ -18,7 +18,7 @@ obrazek_alt: "Ksenia Naranovich i Olga Winnik z rodzinami, które zabrały głos
 
 Rozmawialiśmy o sytuacji polskich rodzin, w których jedno z małżonków nie ma polskiego obywatelstwa. Kilka z nich przyjechało na nasze zaproszenie do Sejmu, by opowiedzieć, co to znaczy latami czekać na decyzję w sprawie pobytu.
 
-{{< article-photo src="/img/sejm-2026-12-18/dyskusja.jpg" alt="Uczestniczka posiedzenia mówi do mikrofonu. Siedzący obok mężczyzna słucha." caption="Przedstawiciele rodzin międzynarodowych podczas posiedzenia." >}}
+{{< article-photo src="/img/sejm-2026-12-18/dyskusja.jpg" alt="Uczestniczka posiedzenia mówi do mikrofonu. Siedzący obok mężczyzna słucha." caption="Przedstawiciele rodzin mieszanych podczas posiedzenia." >}}
 
 Szczególnie zapadła nam w pamięć historia pani Kariny, Polki i mamy dwojga dzieci. Od kilku lat leczy się onkologicznie.
 
