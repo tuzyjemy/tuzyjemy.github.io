@@ -20,7 +20,8 @@
 {{ if and .IsHome (eq .Site.Language.Lang .Site.Home.Site.Language.Lang) }}{{ partial "cms-config.html" . }}{{ end }}
 <meta property="og:site_name" content="{{ .Site.Title }}">
 <meta property="og:title" content="{{ if .IsHome }}{{ .Site.Title }}{{ else }}{{ $displayTitle }}{{ end }}">
-<meta property="og:description" content="{{ with .Description }}{{ . }}{{ else }}{{ .Site.Params.opis }}{{ end }}">
+{{ $shareDescription := or .Description .Params.summary .Site.Params.opis }}
+<meta property="og:description" content="{{ $shareDescription }}">
 <meta property="og:type" content="{{ if .IsPage }}article{{ else }}website{{ end }}">
 <meta property="og:url" content="{{ .Permalink }}">
 <meta property="og:locale" content="{{ .Site.Language.LanguageCode }}">
@@ -37,7 +38,7 @@
 <meta property="og:image:alt" content="{{ .Params.obrazek_alt | default (printf "%s — %s" .Site.Title (i18n "topbar_slogan")) }}">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="{{ if .IsHome }}{{ .Site.Title }}{{ else }}{{ $displayTitle }}{{ end }}">
-<meta name="twitter:description" content="{{ with .Description }}{{ . }}{{ else }}{{ .Site.Params.opis }}{{ end }}">
+<meta name="twitter:description" content="{{ $shareDescription }}">
 <meta name="twitter:image" content="{{ $og | absURL }}">
 
 {{ if eq .Kind "term" }}
