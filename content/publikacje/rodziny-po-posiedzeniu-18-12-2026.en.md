@@ -1,5 +1,5 @@
 ---
-title: "How long can a Polish family afford to wait? A conversation at the Sejm"
+title: "How long can a Polish family wait? After the meeting at the Sejm"
 summary: "We invited Polish citizens and their spouses from abroad to the Sejm. We discussed the difficulties families face while waiting for a residence permit and what can be done now."
 date: 2026-12-18
 draft: false

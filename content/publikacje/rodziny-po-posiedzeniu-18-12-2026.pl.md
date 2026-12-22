@@ -1,5 +1,5 @@
 ---
-title: "Po spotkaniu w Sejmie. Jak długo polską rodzinę stać na czekanie?"
+title: "Jak długo może czekać polska rodzina? Po spotkaniu w Sejmie"
 summary: "Zaprosiliśmy do Sejmu polskie rodziny, w których jedno z małżonków nie ma polskiego obywatelstwa. Rozmawialiśmy o tym, jak czekanie na zezwolenie na pobyt wpływa na ich życie i co można zmienić już dziś."
 date: 2026-12-18
 draft: false
