@@ -36,6 +36,17 @@ odpowiedz-wojewoda-pomorski-30-11-2026:
     ru: Четыре человека вместе читают письмо
     uk: Четверо людей разом читають лист
     be: Чацвёра чалавек разам чытаюць ліст
+spotkanie-smiszek-18-11-2026:
+  kind: account
+  own: true
+  topics:
+  - Wydarzenia
+  - Współpraca
+  alt:
+    en: Two speech bubbles with the Tu Żyjemy symbol and the EU flag above the European Parliament.
+    ru: Две реплики со знаком Tu Żyjemy и флагом ЕС над зданием Европарламента.
+    uk: Дві репліки зі знаком Tu Żyjemy та прапором ЄС над будівлею Європарламенту.
+    be: Дзве рэплікі са знакам Tu Żyjemy і сцягам ЕС над будынкам Еўрапарламента.
 wyrok-tsue-c-254-25:
   kind: analysis
   own: false
